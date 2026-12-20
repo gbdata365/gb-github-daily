@@ -1,0 +1,3401 @@
+{
+  "date": "2026-12-21",
+  "baseline_date": "2026-12-20",
+  "limit_per_category": 10,
+  "created_after": "2026-01-01",
+  "categories": [
+    {
+      "name": "AI 에이전트",
+      "repos": [
+        {
+          "id": "affaan-m/ECC",
+          "name": "ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "stars": 325753,
+          "forks": 47614,
+          "language": "JavaScript",
+          "topics": [
+            "ai-agents",
+            "anthropic",
+            "claude",
+            "claude-code",
+            "developer-tools",
+            "llm",
+            "mcp",
+            "productivity"
+          ],
+          "created_at": "2026-01-18T00:51:51Z",
+          "updated_at": "2026-12-20T15:03:28Z",
+          "homepage": "https://ecc.tools",
+          "license": "MIT",
+          "stars_change": 618,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Claude Code, Codex, Cursor 등 AI 에이전트를 위한 성능 최적화 시스템으로, 코드 작성 전 계획 수립, 테스트 검증, 자체 코드 리뷰, 메모리 관리 기능을 제공한다. 반복되는 작업을 재사용 가능한 스킬과 워크플로우로 변환하여 에이전트의 엔지니어링 프로세스를 체계화한다.",
+            "features": [
+              "Claude Code 네이티브 플러그인 지원 및 Codex, Cursor, OpenCode, GitHub Copilot, Gemini, Zed 등 다중 에이전트 플랫폼 어댑터 제공",
+              "코드 작성 전 계획 수립, 테스트를 통한 변경사항 검증, 새로운 컨텍스트에서의 자체 코드 리뷰 기능",
+              "에이전트가 반복된 성공을 재사용 가능한 스킬과 워크플로우로 변환하는 메모리 시스템",
+              "Windows PowerShell 기반 가이드 설치 프로그램 및 Node.js 18 이상 환경 지원"
+            ],
+            "use_cases": [
+              "Claude Code 세션에서 /plugin list 명령으로 플러그인 활성화 후 반복적인 코드 리뷰 및 테스트 프로세스 자동화",
+              "Codex와 Claude Code를 동시에 사용하면서 각 플랫폼별 단일 설치 방법으로 에이전트 개발 워크플로우 통합"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "Claude Code 네이티브 플러그인 설치 시 수동 설치를 중복으로 진행하면 안 되며, 기존 플러그인 스코프 충돌 발생 시 2.2 가이드 설정으로 해결해야 함.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "deepseek-ai/deepseek-harness",
+          "name": "deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "description": "DeepSeek Harness: Everything is a Plugin.",
+          "stars": 297952,
+          "forks": 37537,
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "cordis",
+            "dsh",
+            "dsh-plugin"
+          ],
+          "created_at": "2026-08-13T11:56:32Z",
+          "updated_at": "2026-12-17T11:51:47Z",
+          "homepage": "https://deepseek.com/harness",
+          "license": "MIT",
+          "stars_change": 349,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "DeepSeek AI가 개발한 오픈소스 에이전트 하네스로, 플러그인 기반 아키텍처(Everything-is-a-Plugin)를 기반으로 구축되었다. Cordis 프레임워크를 활용하여 시공간 조합성을 지원하는 프로그래밍 패러다임을 제공한다.",
+            "features": [
+              "npm 설치 및 소스 코드 빌드를 통해 로컬 http://127.0.0.1:3080에서 Web UI 실행 가능",
+              "pnpm run dev:web로 소스 편집 시 클라이언트 번들 자동 재구성하는 개발 환경 제공",
+              "SSH 런칭 시 호스트 URL만 출력하고 --no-open 옵션으로 브라우저 자동 실행 비활성화 가능",
+              "에이전트 개발을 위한 AGENTS.md 문서 및 아키텍처 문서 제공"
+            ],
+            "use_cases": [
+              "Node.js 환경에서 Web UI를 통해 에이전트 작업 모니터링 및 관리",
+              "원격 SSH 호스트에서 에이전트 실행 시 로컬 포워딩 없이 호스트 URL로 접근"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 4일 전(2026-12-17)",
+              "공개 2026년"
+            ],
+            "cautions": "개발자 프리뷰 단계로 호환성 파괴 변경사항이 발생할 수 있으므로 프로젝트 실행 전 안전 공지사항 검토 필요.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "DietrichGebert/ponytail",
+          "name": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "stars": 217181,
+          "forks": 12793,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "claude-code-plugin",
+            "cursor-rules",
+            "developer-tools",
+            "llm",
+            "prompt-engineering",
+            "yagni"
+          ],
+          "created_at": "2026-06-12T00:52:37Z",
+          "updated_at": "2026-12-14T17:44:57Z",
+          "homepage": "https://ponytail.dev",
+          "license": "MIT",
+          "stars_change": 565,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "AI 에이전트가 경험 많은 시니어 개발자처럼 사고하도록 하는 스킬로, 필요한 코드만 작성하여 코드량 53% 감소, 실행 시간 41% 단축, 비용 26% 절감을 달성한다. 보안 로직의 98%가 테스트와 함께 배포되도록 보장한다.",
+            "features": [
+              "FastAPI + React 저장소 39개 작업 벤치마크에서 Opus 5.5 기준 토큰 45% 감소 및 비용 26% 절감 달성",
+              "/ponytail-review 명령으로 diff뿐 아니라 변경 코드 전체를 읽고 버그, 보안, 성능, 누락된 테스트, 삭제 가능 코드 검토",
+              "/ponytail-audit로 전체 저장소 매핑(진입점, 데이터 흐름, 예상 부하)을 통해 우선순위별 수정 항목 제시",
+              "/ponytail-task-to-pr로 티켓/이슈를 PR로 변환하며 별도 워크트리와 브랜치에서 작업 수행"
+            ],
+            "use_cases": [
+              "기존 Input 컴포넌트와 브라우저 기본 date picker를 조합하여 335줄 대신 10줄의 날짜 선택기 구현",
+              "SQL 주입, 경로 순회, 토큰 위조, 속도 제한, 형식 오류, 캐싱 등 6개 보안 작업에서 30회 연속 통과"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 6일 전(2026-12-15)",
+              "공개 2026년"
+            ],
+            "cautions": "코드 최소화는 필요성 기반이며 검증, 에러 처리, 보안, 접근성은 절대 제거하지 않음.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "stablyai/orca",
+          "name": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 198778,
+          "forks": 12866,
+          "language": "TypeScript",
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "created_at": "2026-03-17T03:28:57Z",
+          "updated_at": "2026-12-20T23:21:23Z",
+          "homepage": "https://orca.dev",
+          "license": "MIT",
+          "stars_change": 2147,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Claude Code, Codex, Grok 등 자신의 구독으로 에이전트 플릿을 실행할 수 있는 오픈소스 에이전트 IDE로, 데스크톱, 모바일, 원격 런타임에서 사용 가능하다. Slack, Linear, GitHub에서 작업을 요청하고 테스트된 PR을 받을 수 있다.",
+            "features": [
+              "Slack, Linear, GitHub에서 버그 수정 요청 시 테스트된 PR로 반환하는 Orca Bots 기능",
+              "Chat UI 또는 CLI에서 에이전트 실행 후 컨텍스트 손실 없이 두 인터페이스 간 대화 이동 가능",
+              "대규모 작업을 에이전트가 분할하여 워커 에이전트를 별도 워크스페이스에서 실행하고 결과 통합하는 Orchestrate Agents 기능",
+              "Remote Orca Server, SSH 호스트, 클라우드 VM 워크트리에서 에이전트 실행 가능하며 노트북 슬립 중에도 계속 실행"
+            ],
+            "use_cases": [
+              "모바일 앱과 페어링하여 에이전트 필요 시 알림 수신 및 원격에서 채팅으로 작업 진행",
+              "GitHub와 Linear 작업을 한 곳에서 확인하고 각 작업별 워크스페이스 시작",
+              "diff 리뷰 시 정확한 변경 라인에 노트 작성 후 에이전트에 피드백 전송"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "자신의 Claude Code 또는 Codex 구독이 필요하며, 원격 런타임 사용 시 별도 서버 설정 필요.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "Graphify-Labs/graphify",
+          "name": "graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+          "stars": 163207,
+          "forks": 15787,
+          "language": "Python",
+          "topics": [
+            "ai-agents",
+            "antigravity",
+            "ast",
+            "claude-code",
+            "code-analysis",
+            "code-search",
+            "codex",
+            "cursor",
+            "developer-tools",
+            "gemini",
+            "graphify",
+            "graphrag",
+            "knowledge-graph",
+            "leiden",
+            "llm",
+            "mcp",
+            "openclaw",
+            "rag",
+            "skills",
+            "tree-sitter"
+          ],
+          "created_at": "2026-04-03T15:49:07Z",
+          "updated_at": "2026-12-20T21:13:47Z",
+          "homepage": "graphify.com",
+          "license": "Apache-2.0",
+          "stars_change": 393,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "코드베이스, 문서, SQL 스키마, 설정, PDF를 쿼리 가능한 지식 그래프로 변환하는 도구로, Claude Code, Cursor, Codex, Gemini CLI에서 /graphify 스킬로 사용 가능하다. 벡터 스토어 없이 로컬 결정론적 AST 파싱으로 모든 엣지를 설명한다.",
+            "features": [
+              "Tree-sitter AST 기반 로컬 코드 파싱으로 LLM 없이 결정론적 분석 수행, 머신 외부로 데이터 미전송",
+              "각 연결을 EXTRACTED(소스에 명시) 또는 INFERRED(graphify 해석)로 태깅하여 직접 읽은 내용과 추론된 내용 구분",
+              "벡터 인덱스 대신 실제 그래프 순회로 graphify query로 범위 지정 부분그래프 반환, graphify path A B로 두 항목 간 연결 경로 추적",
+              "FastAPI 코드베이스 벤치마크에서 0.497 recall@10 달성, LLM 크레딧 0 사용"
+            ],
+            "use_cases": [
+              "graphify install 명령으로 프로젝트에 그래프 설치 후 Claude Code나 Codex가 자동으로 그래프 활용",
+              "코드베이스 이해가 필요한 경우 파일 탐색 대신 그래프 쿼리로 의존성 추적 및 컴포넌트 연결 이해"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "macOS, Windows, Ubuntu/Debian 별 설치 방법이 다르며, 그래프 구축 후 에이전트가 사용하도록 설정 필요.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "BaaRai/ARTEX",
+          "name": "ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "stars": 47671,
+          "forks": 17195,
+          "language": "Go",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "artex",
+            "autonomous-agents",
+            "bug-bounty",
+            "docker",
+            "golang",
+            "linux",
+            "llm",
+            "mcp",
+            "nextjs",
+            "penetration-testing",
+            "pentest",
+            "postgresql",
+            "rea",
+            "red-team",
+            "security",
+            "security-automation",
+            "sqlite",
+            "typescript"
+          ],
+          "created_at": "2026-10-08T21:14:39Z",
+          "updated_at": "2026-12-20T21:23:20Z",
+          "homepage": "",
+          "license": "AGPL-3.0",
+          "stars_change": 841,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "자체 호스팅 가능한 LLM 기반 자율 침투 테스트 플랫폼으로, 플래너가 목표를 분해하고 워커가 실제 도구를 실행하며 모든 발견사항이 증거와 함께 기록된다. 단순 스캐너 래퍼가 아닌 폐쇄 루프 실행 시스템이다.",
+            "features": [
+              "목표 분해, 의도 파견, 워커 실행, 결과 쓰기 루프로 채팅 없이 탐색하는 자율 시스템",
+              "자산 그래프(대상 존재 정보)와 작업별 탐색 그래프(시도 내용, 결과, 이유)의 이중 그래프 구조로 감사 추적 제공",
+              "MITM 프록시 녹화 및 브라우저 확장으로 실제 트래픽 캡처, 발견사항과 증거를 정확한 요청/응답에 연결",
+              "One Go 바이너리 + 임베드된 Next.js UI, PostgreSQL, Anthropic/OpenAI 호환 엔드포인트 또는 로컬 Ollama 지원"
+            ],
+            "use_cases": [
+              "System → LLM에서 다중 프로바이더 프로필 설정 후 System → Settings에서 워커 동시 실행 수 2 이상으로 설정하여 병렬 작업 실행",
+              "작업 생성 시 LLM 설정에서 두 프로필 선택 및 순서 배열 후 다중 LLM 워커 로테이션 활성화"
+            ],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "자체 호스팅 필수이며 Anthropic/OpenAI 호환 엔드포인트 또는 로컬 Ollama 설정 필요, 토큰 및 턴 예산 설정으로 비용 제어 필요.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "sickn33/agentic-awesome-skills",
+          "name": "agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "stars": 52736,
+          "forks": 7646,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "agentic-skills",
+            "ai-agent-skills",
+            "ai-agents",
+            "ai-coding",
+            "ai-workflows",
+            "antigravity",
+            "antigravity-skills",
+            "claude-code",
+            "claude-code-skills",
+            "codex-cli",
+            "codex-skills",
+            "cursor",
+            "cursor-skills",
+            "developer-tools",
+            "gemini-cli",
+            "gemini-skills",
+            "kiro",
+            "mcp",
+            "skill-library"
+          ],
+          "created_at": "2026-01-14T17:48:09Z",
+          "updated_at": "2026-12-20T21:30:14Z",
+          "homepage": "https://aaskills.tech/",
+          "license": "MIT",
+          "stars_change": 610,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Claude Code, Codex, Cursor, Gemini CLI를 위한 3,882개 이상의 재사용 가능한 AI 에이전트 스킬 라이브러리로, 각 SKILL.md 파일이 PR 리뷰부터 데이터베이스 마이그레이션 계획까지 반복 가능한 작업 방식을 제공한다. AAS Core는 로컬 카탈로그 발견, 에이전트 자체 선택, 계획 미리보기를 지원한다.",
+            "features": [
+              "3,882개 이상의 설치 가능한 스킬로 GitHub CLI를 통해 개별 스킬 설치 및 릴리스 고정 가능",
+              "Codex 및 Claude Code용 AAS Core 로컬 설정으로 모든 현재 카탈로그 스킬 개별 검색, 읽기, 에이전트 선택 가능",
+              "Codex 및 ChatGPT용 호스팅 플러그인으로 로컬 설정 없이 카탈로그 검색 및 스킬 비교 가능",
+              "주제별 또는 전체 인덱스로 스킬 탐색, 접근성 감사부터 데이터베이스 마이그레이션까지 작업별 스킬 추천"
+            ],
+            "use_cases": [
+              "Codex 또는 Claude Code에서 '웹사이트 접근성 감사에 어떤 스킬을 사용해야 하나?'라고 질문하여 적절한 스킬 선택",
+              "GitHub CLI로 gh skill install 명령으로 특정 스킬 설치 및 버전 고정"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "MIT 라이선스(원본 코드), CC BY 4.0(원본 저작)이며 제3자 조건이 적용되고, 커뮤니티 운영으로 특정 회사 미제휴.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "heygen-com/hyperframes",
+          "name": "hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "stars": 111019,
+          "forks": 10378,
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai",
+            "ai-agents",
+            "ai-video",
+            "ai-video-editor",
+            "animation",
+            "claude-code",
+            "ffmpeg",
+            "gsap",
+            "html",
+            "html-to-video",
+            "mcp",
+            "motion-graphics",
+            "puppeteer",
+            "remotion-alternative",
+            "rendering",
+            "typescript",
+            "video-editing",
+            "video-editor",
+            "video-generation"
+          ],
+          "created_at": "2026-03-10T01:51:06Z",
+          "updated_at": "2026-12-20T23:19:36Z",
+          "homepage": "https://hyperframes.studio",
+          "license": "Apache-2.0",
+          "stars_change": 435,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "HeyGen의 오픈소스 AI 비디오 편집기로, HTML을 작성하면 MP4로 렌더링하며 Claude Code, Codex, Cursor 스킬로 에이전트에 통합 가능하다. 자신의 영상을 편집하거나 Claude Code로 새 비디오를 생성할 수 있다.",
+            "features": [
+              "HTML, CSS, JavaScript, 미디어, 시킹 가능한 애니메이션을 결정론적 MP4 비디오로 변환하는 프레임워크",
+              "HyperFrames Studio 무료 플랜(최대 20,000 크레딧) 및 Pro($25/월, 25,000 크레딧/월)로 HeyGen Video 1, Seedance 2.5, Lyria 3 Pro 등 모델 지원",
+              "CLI, Claude Code/Codex 스킬, 호스팅 저작 워크플로우 백엔드로 사용 가능한 4가지 사용 방식",
+              "커뮤니티 스킬(3D 캡션, 콜라주 설명자, 핸드라이팅 애니메이션, 라이브 코딩 뮤직 비디오 등) 제공"
+            ],
+            "use_cases": [
+              "Claude Code에서 /hyperframes 스킬로 '페이드인 제목, 배경 비디오, 미묘한 배경음악이 있는 10초 제품 소개 만들기' 요청",
+              "기존 비디오 편집 시 '제목을 더 크게', '컷을 더 빠르게', '새 캡션 추가' 등 특정 부분만 변경 요청"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "Node.js 22.19 이상 및 FFmpeg 필수이며, 클라우드 렌더링은 AWS Lambda 사용, Pro 플랜은 월 $25 유료.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "HKUDS/Vibe-Trading",
+          "name": "Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "stars": 41030,
+          "forks": 6615,
+          "language": "Python",
+          "topics": [
+            "ai-agent",
+            "algorithmic-trading",
+            "backtesting",
+            "fintech",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "python",
+            "quantitative-finance",
+            "trading"
+          ],
+          "created_at": "2026-04-01T09:52:20Z",
+          "updated_at": "2026-12-20T15:57:57Z",
+          "homepage": "https://vibetrading.wiki/",
+          "license": "MIT",
+          "stars_change": 359,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "AI 에이전트에 종합적인 거래 기능을 제공하는 개인 거래 에이전트로, 금융 질문을 연구 보고서, 실행 가능한 백테스트, 종이 포트폴리오로 변환한다. 지원 브로커 승인 시 라이브 거래도 실행 가능하다.",
+            "features": [
+              "평문 영어로 백테스트 요청 또는 기존 알파 라이브러리 벤치마킹 가능한 vibe-trading init 초기화 후 터미널 명령 실행",
+              "Alpha Zoo V2에서 두 개 팩터 선택 후 6개 미국 주식을 주별로 순위 매기고 상위 2개 보유하는 일일 백테스트 실행",
+              "포트폴리오 가중치 알림 설정(예: AAPL 3% 포인트 상승 시 알림) 및 스냅샷 간 계정 비교",
+              "Telegram, Discord, 이메일로 결과 및 실패 알림 전송, 브라우저 종료 후에도 결과 수신 및 정확한 보고서 내보내기"
+            ],
+            "use_cases": [
+              "vibe-trading init 후 평문 영어로 백테스트 요청하여 거래 신호 및 성과 분석",
+              "지원 브로커 승인 후 에이전트가 설정한 위임 범위 내에서 라이브 거래 실행(자금은 브로커 보관)"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "라이브 거래 실행 시 지원 브로커 승인 필수이며, 사용자가 설정한 위임 범위와 중단 권한 필요.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "Leonxlnx/taste-skill",
+          "name": "taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "stars": 131684,
+          "forks": 8954,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "anti-slop",
+            "claude-code",
+            "codex",
+            "cursor",
+            "design-system",
+            "frontend",
+            "landing-page",
+            "ui-design",
+            "web-design"
+          ],
+          "created_at": "2026-02-19T21:44:05Z",
+          "updated_at": "2026-12-20T23:17:13Z",
+          "homepage": "https://tasteskill.dev",
+          "license": "MIT",
+          "stars_change": 324,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "AI 코딩 에이전트가 웹사이트, 포트폴리오, 대시보드를 설계하고 구축할 수 있도록 하는 스킬로, 미술 방향, 참고 이미지, 브라우저 검사를 제공하여 일반적인 AI 페이지를 벗어난다. 간단한 설명과 자산으로 레이아웃을 선택하고 복사를 작성하며 브라우저에서 결과를 확인한다.",
+            "features": [
+              "설계 가이드, 스타일 선택기, 오프라인 설계 도구, 선택적 폰트 및 라이선스를 포함한 컴팩트 ZIP 배포(Node 22+ 및 Git으로 자체 빌드 가능)",
+              "sampler로 2~5개 이미지 로드 후 fan.js defer 로드, 각 인쇄물에 .other의 매칭 버튼 배치",
+              "foldout으로 paper.css 링크 및 paper.js defer 로드, 2~12개 이미지 링크를 래퍼로 감싸기, 단일 파노라마는 한 이미지 링크 사용",
+              "공개 페이지에서 제목과 설명을 함께 유지, 게스트하우스는 한 객실 표시 후 비교 링크, 소프트웨어 페이지는 한 결과 표시 후 작동 샘플로 유도"
+            ],
+            "use_cases": [
+              "스튜디오 녹음실 예약 대시보드 구축 시 세션 이동 및 충돌 복구 기능 포함",
+              "공개 웹사이트와 내부 대시보드 등 목적에 따라 다른 설계 적용"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "전역 설치, 계정, API 키, 패키지 설치 불필요하며, 기존 2.5 키트는 전체 클론 사용 권장.",
+            "source": "ai",
+            "category": "AI 에이전트"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Python 코딩",
+      "repos": [
+        {
+          "id": "Panniantong/Agent-Reach",
+          "name": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "stars": 122481,
+          "forks": 11125,
+          "language": "Python",
+          "topics": [
+            "agent-infrastructure",
+            "ai-agent",
+            "ai-search",
+            "automation",
+            "bilibili",
+            "claude-code",
+            "cli",
+            "cursor",
+            "free-api",
+            "llm-tools",
+            "mcp",
+            "python",
+            "reddit-scraper",
+            "twitter-scraper",
+            "web-scraper",
+            "xiaohongshu",
+            "youtube-transcript"
+          ],
+          "created_at": "2026-02-24T02:10:24Z",
+          "updated_at": "2026-12-12T07:17:28Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 263,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "AI 에이전트가 Twitter, Reddit, YouTube, GitHub, Bilibili, 小红书 등 여러 플랫폼을 직접 검색하고 읽을 수 있도록 하는 CLI 도구입니다. 로그인이 필요한 기능, 비디오 자막, 중국 플랫폼 등 일반 검색 엔진이 접근하기 어려운 콘텐츠에 접근할 수 있습니다.",
+            "features": [
+              "X, Reddit, YouTube, B站, 小红书, V2EX, 雪球 등 7개 플랫폼 지원 (기본·선택·실험 단계별)",
+              "로그인 필요 콘텐츠 접근: 小红书 노트 검색, X 계정 동향, 직무 상세 정보 조회",
+              "비디오 콘텐츠 처리: B站·YouTube 자막, YouTube·小宇宙 팟캐스트 음성-텍스트 변환",
+              "구조화된 데이터 제공: 雪球 시세, V2EX 게시물·댓글, GitHub 저장소·이슈 정리"
+            ],
+            "use_cases": [
+              "시장 조사: 소셜 미디어에서 경쟁사 동향, 고객 반응, 산업 뉴스 자동 수집",
+              "콘텐츠 분석: YouTube·B站 비디오 자막을 통한 대량 영상 콘텐츠 분석 및 요약",
+              "채용 정보 수집: 직무 상세 정보와 회사 평가를 여러 플랫폼에서 통합 조회"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 9일 전(2026-12-12)",
+              "공개 2026년"
+            ],
+            "cautions": "전용 브라우저로 로그인하며 원본 브라우저는 변경되지 않으나, 플랫폼의 자동 접근 제한 정책에 따라 소계정 사용 권장",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "OpenMontageInc/OpenMontage",
+          "name": "OpenMontage",
+          "url": "https://github.com/OpenMontageInc/OpenMontage",
+          "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+          "stars": 90016,
+          "forks": 12330,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "agentic-ai",
+            "ai",
+            "claude",
+            "copilot",
+            "cursor",
+            "elevenlabs",
+            "ffmpeg",
+            "flux",
+            "image-generation",
+            "open-source",
+            "openai",
+            "python",
+            "remotion",
+            "stable-diffusion",
+            "text-to-speech",
+            "text-to-video",
+            "video-generation",
+            "video-production"
+          ],
+          "created_at": "2026-03-29T15:23:22Z",
+          "updated_at": "2026-12-18T17:19:47Z",
+          "homepage": "https://openmontage.video/",
+          "license": "AGPL-3.0",
+          "stars_change": 280,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "자연어 프롬프트를 완성된 영상으로 변환하는 오픈소스 영상 제작 시스템입니다. 스크립팅, 애니메이션, 음성, 편집, 렌더링까지 AI 에이전트가 자동으로 처리합니다.",
+            "features": [
+              "참고 영상 기반 제작: YouTube, Shorts, Reels, TikTok, 로컬 클립에서 시작하여 페이싱·장면·키프레임·스타일 분석 후 2-3개 차별화된 컨셉 생성",
+              "Backlot 스토리보드: 제작 진행 상황을 실시간 시각화하며 스크립트, 자산 생성, 비용 추적 표시",
+              "장면별 승인 게이트: 자산 생성 전 각 장면의 이미지 품질·비용·프롬프트를 검토하고 승인",
+              "비용 사전 추정: 목표 길이에서 최종 렌더링 전 정확한 비용 예측 제공"
+            ],
+            "use_cases": [
+              "마케팅 콘텐츠 제작: 기존 광고·영상을 참고하여 다양한 스타일의 프로모션 영상 자동 생성",
+              "교육 자료 제작: 스크립트 작성부터 음성·자막·편집까지 자동화된 교육 영상 제작"
+            ],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "Python 3.10+, FFmpeg, Node.js 22.23.4+ 이상 필수 설치 필요",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "rohitg00/ai-engineering-from-scratch",
+          "name": "ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "stars": 83755,
+          "forks": 15133,
+          "language": "Python",
+          "topics": [
+            "agents",
+            "ai",
+            "ai-agents",
+            "ai-engineering",
+            "computer-vision",
+            "course",
+            "deep-learning",
+            "dsh",
+            "from-scratch",
+            "generative-ai",
+            "llm",
+            "machine-learning",
+            "mcp",
+            "python",
+            "rea",
+            "reinforcement-learning",
+            "rust",
+            "transformers",
+            "tutorial",
+            "typescript"
+          ],
+          "created_at": "2026-03-18T18:38:02Z",
+          "updated_at": "2026-12-19T14:07:05Z",
+          "homepage": "https://aiengineeringfromscratch.com",
+          "license": "MIT",
+          "stars_change": 80,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "LLM 모델 내부 구조, 검색 파이프라인, 에이전트 런타임을 처음부터 구현하고 테스트하는 오픈소스 AI 엔지니어링 학습 과정입니다. 프레임워크 추상화를 걷어내고 실제 동작 원리를 이해할 수 있습니다.",
+            "features": [
+              "ReAct 루프 구현: 표준 Python으로 LLM 에이전트의 기본 루프를 작성하고 프로덕션 SDK와 비교",
+              "Retrieval Evaluation Lab: NDCG, 정밀도, 재현율 등 순위 메트릭 구현 및 쿼리별 회귀 검증",
+              "경사하강법 시각화: 학습률 조정 가능한 GD, 모멘텀, Adam 비교 실습",
+              "세 가지 프로젝트: 단계별 스타터, 참고 구현, 로컬 채점기 제공"
+            ],
+            "use_cases": [
+              "AI 엔지니어 교육: 에이전트 루프, RAG 평가, 모델 최적화의 기초 원리 학습"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 구체적 활용 사례가 제한적이므로 교육 목적 중심",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "headroomlabs-ai/headroom",
+          "name": "headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+          "stars": 82391,
+          "forks": 6544,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "anthropic",
+            "claude-code",
+            "compression",
+            "context-engineering",
+            "context-window",
+            "cursor",
+            "fastapi",
+            "langchain",
+            "llm",
+            "mcp",
+            "openai",
+            "prompt-engineering",
+            "proxy",
+            "python",
+            "rag",
+            "token-optimization",
+            "tokens",
+            "typescript"
+          ],
+          "created_at": "2026-01-07T19:58:51Z",
+          "updated_at": "2026-12-20T22:54:09Z",
+          "homepage": "https://docs.headroomlabs.ai/docs",
+          "license": "Apache-2.0",
+          "stars_change": 56,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "LLM에 도달하기 전에 도구 출력, 로그, 파일, RAG 청크를 압축하여 입력 토큰을 20-95% 감소시키는 라이브러리·프록시·MCP 서버입니다. 같은 답변을 더 적은 토큰으로 얻습니다.",
+            "features": [
+              "다중 배포 방식: Python/TypeScript 라이브러리, FastAPI 프록시, MCP 서버, 에이전트 래퍼 제공",
+              "콘텐츠 타입별 압축: JSON(90%+), 소스 코드(21-57%), 로그 라인 압축 및 프로즈 텍스트 최소 압축",
+              "역가능 압축(CCR): 원본을 로컬 캐시에 저장하고 필요시 headroom-retrieve로 전체 텍스트 복구",
+              "에이전트 호환성: Claude Code, Cursor, Copilot, Codex 등 주요 코딩 에이전트 지원"
+            ],
+            "use_cases": [
+              "코딩 에이전트 비용 절감: 도구 출력 압축으로 Claude Code·Cursor의 입력 토큰 21-57% 감소",
+              "JSON 처리 최적화: 반복되는 JSON 배열·로그 라인 90%+ 압축으로 RAG 청크 효율화",
+              "에이전트 메모리 통합: Claude, Codex, Gemini, Grok 간 공유 메모리 저장소 및 자동 중복 제거"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "압축은 로컬에서 실행되며 프롬프트·파일 내용이 외부로 전송되지 않음",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "MemPalace/mempalace",
+          "name": "mempalace",
+          "url": "https://github.com/MemPalace/mempalace",
+          "description": "The best-benchmarked open-source AI memory system. And it's free.",
+          "stars": 61051,
+          "forks": 7693,
+          "language": "Python",
+          "topics": [
+            "ai",
+            "chromadb",
+            "llm",
+            "mcp",
+            "memory",
+            "python"
+          ],
+          "created_at": "2026-04-05T01:12:07Z",
+          "updated_at": "2026-12-20T16:47:55Z",
+          "homepage": "http://mempalaceofficial.com/",
+          "license": "MIT",
+          "stars_change": 15,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "대화 기록을 축약 없이 저장하고 의미론적 검색으로 검색하는 로컬 우선 AI 메모리 시스템입니다. LongMemEval에서 96.6% R@5 성능을 달성하며 API 호출 없이 작동합니다.",
+            "features": [
+              "구조화된 인덱싱: 사람·프로젝트를 wing으로, 주제를 room으로, 원본 콘텐츠를 drawer로 조직화하여 범위 지정 검색 지원",
+              "플러그인 가능한 백엔드: ChromaDB 기본값, mempalace/backends/base.py 인터페이스로 대체 백엔드 교체 가능",
+              "Docker 지원: 멀티 아키텍처(amd64+arm64) 컨테이너로 /data 볼륨 마운트하여 모델·설정 재사용",
+              "MCP 서버: Claude Code 등 MCP 클라이언트에 stdio 서버로 연결 가능"
+            ],
+            "use_cases": [
+              "장기 대화 맥락 유지: 축약 없는 원본 저장으로 과거 대화의 정확한 세부 사항 검색 및 복구",
+              "AI 에이전트 메모리: 에이전트가 이전 작업·결정·학습 내용을 의미론적으로 검색하여 일관성 있는 행동"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "첫 임베딩 필요 시 모델 다운로드(minilm ~80MB, embeddinggemma ~300MB)로 초기 호출이 느림",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "HKUDS/Vibe-Trading",
+          "name": "Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "stars": 41030,
+          "forks": 6615,
+          "language": "Python",
+          "topics": [
+            "ai-agent",
+            "algorithmic-trading",
+            "backtesting",
+            "fintech",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "python",
+            "quantitative-finance",
+            "trading"
+          ],
+          "created_at": "2026-04-01T09:52:20Z",
+          "updated_at": "2026-12-20T15:57:57Z",
+          "homepage": "https://vibetrading.wiki/",
+          "license": "MIT",
+          "stars_change": 359,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "자연어 질문을 거래 연구 보고서, 백테스트, 종이 포트폴리오로 변환하는 개인 거래 에이전트입니다. 지원 브로커에 권한을 부여하면 실제 거래도 실행할 수 있습니다.",
+            "features": [
+              "알파 팩터 비교: Alpha Zoo에서 두 팩터를 선택하여 주간 순위 및 일일 백테스트로 신호 검증",
+              "포트폴리오 가중치 알림: 특정 종목(예: AAPL) 가중치 변화(10%→13%) 감지 및 스냅샷 비교",
+              "종이 거래 및 실거래: IBKR 등 지원 브로커와 연동하여 실거래 전 종이 거래로 검증",
+              "알림 및 내보내기: Telegram, Discord, 이메일로 결과 알림 및 검토한 정확한 보고서 내보내기"
+            ],
+            "use_cases": [
+              "정량 거래 전략 백테스트: 팩터 조합별 성과 비교 및 슬리피지 검증으로 실거래 전 검증",
+              "포트폴리오 모니터링: 종목별 가중치 변화 추적 및 리밸런싱 신호 자동 감지"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 구체적 라이선스·외부 API 의존성이 명시되지 않음",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "kajisho5/ffmpeg-skill",
+          "name": "ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "stars": 18122,
+          "forks": 1377,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "audio-processing",
+            "captions",
+            "claude-code",
+            "codex",
+            "coding-agent",
+            "cursor",
+            "ffmpeg",
+            "gemini-cli-extension",
+            "loudness-normalization",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "python",
+            "subtitles",
+            "transcoding",
+            "video",
+            "video-editing",
+            "whisper"
+          ],
+          "created_at": "2026-09-03T14:33:38Z",
+          "updated_at": "2026-12-19T14:31:18Z",
+          "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+          "license": "MIT",
+          "stars_change": 223,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Claude Code, Cursor, Codex 등 코딩 에이전트용 로컬 비디오 편집기로, 41개 FFmpeg 도구를 기계 판독 가능한 계약과 MCP 서버로 제공합니다. 클라우드·API 키 불필요합니다.",
+            "features": [
+              "41개 FFmpeg 도구: 자르기, 자막, 리프레이밍, 음량 정규화, 플랫폼별 내보내기 등 지원",
+              "리뷰 페이지: 편집 후 HTML 리뷰 페이지로 소스, 각 단계 검증, 결과를 휴대폰 프레임으로 표시",
+              "타입화된 도구 호출: --aspect 9:16, --fit pad 등 명명된 옵션으로 FFmpeg 명령 및 필터 그래프 자동 생성",
+              "출력 검증: 소스·작성 파일 프로브로 실제 길이, 프레임 크기, 오디오 확인"
+            ],
+            "use_cases": [
+              "소셜 미디어 콘텐츠 제작: 에이전트가 자동으로 영상을 9:16 비율로 리프레이밍하고 플랫폼별 내보내기",
+              "자막 및 음량 처리: 자동 음성 인식 자막 추가 및 -14 LUFS 음량 정규화로 플랫폼 규정 준수"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "소스 파일 보호: 입력과 일치하는 대상 거부, 직접 편집은 --overwrite 필수",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "gary23w/f-ck_data_brokers",
+          "name": "f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "stars": 11015,
+          "forks": 806,
+          "language": "Python",
+          "topics": [
+            "ccpa",
+            "cli",
+            "data-brokers",
+            "data-deletion",
+            "gdpr",
+            "lgpd",
+            "mcp",
+            "mcp-server",
+            "opt-out",
+            "personal-data",
+            "pipeda",
+            "privacy",
+            "privacy-tools",
+            "python"
+          ],
+          "created_at": "2026-11-26T17:53:07Z",
+          "updated_at": "2026-12-20T22:06:02Z",
+          "homepage": "https://databrokers.dev",
+          "license": "MIT",
+          "stars_change": 156,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "데이터 브로커에 자동으로 삭제 및 옵트아웃 요청을 보내는 무료 오픈소스 Python 스크립트입니다. 600개 이상의 등록된 데이터 브로커에 법적 삭제 편지를 작성하고 발송합니다.",
+            "features": [
+              "등록 데이터 브로커 목록 수집: 600개 이상의 정부 등록 데이터 브로커 자동 조회",
+              "법적 삭제·옵트아웃 편지 작성: 거주 지역 법률(CCPA, GDPR, LGPD, PIPEDA) 인용하여 개인 이름으로 편지 작성",
+              "자동 발송 및 추적: 무료 메일박스에서 발송 또는 수동 발송 준비, 브로커 회신 분석 및 대응 제안",
+              "지속적 추적: 침묵하는 브로커 추적 및 거부 브로커에 대한 불만 제출 경로 안내"
+            ],
+            "use_cases": [
+              "개인 정보 보호: 직원·고객의 개인 정보를 600개 이상 데이터 브로커에서 일괄 삭제 요청",
+              "규정 준수: CCPA, GDPR, LGPD, PIPEDA 등 지역 개인정보보호법 준수 증명"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "Python 3.8 이상 필요, 무료 도구이나 약 900개 회사의 변명·침묵·재수집에 대응하려면 지속적 추적 필요",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "51bodila/all-uncensored-ai",
+          "name": "all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "stars": 8254,
+          "forks": 893,
+          "language": "Python",
+          "topics": [
+            "abliterated",
+            "cli",
+            "gguf",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "offline-ai",
+            "ollama",
+            "privacy",
+            "python",
+            "self-hosted",
+            "uncensored",
+            "uncensored-ai"
+          ],
+          "created_at": "2026-12-10T16:25:28Z",
+          "updated_at": "2026-12-18T20:22:39Z",
+          "homepage": "https://0xcodila.com/uncensored-ai/",
+          "license": "MIT",
+          "stars_change": 114,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "컴퓨터나 휴대폰에서 검열되지 않은 로컬 AI를 한 명령으로 설치하고 튜닝하는 도구입니다. 계정·한도·거부 없이 완전히 오프라인·개인 정보 보호 상태로 작동합니다.",
+            "features": [
+              "자동 모델 선택: GPU, RAM, 여유 디스크 읽기 후 100개 이상 순위 지정 검열 해제 모델 중 최강 모델 선택",
+              "Ollama 설치 및 튜닝: 여유 메모리에 맞춘 컨텍스트 크기(8K-64K) 자동 설정으로 기본 4K 제한 극복",
+              "속도 테스트 및 검증: 설치 후 속도 테스트 및 주류 어시스턴트가 거부하는 20개 무해 질문으로 검증",
+              "휴대폰 지원: iPhone·Android별 최적 검열 해제 모델 및 4단계 설치 가이드 제공(PocketPal AI 앱)"
+            ],
+            "use_cases": [
+              "오프라인 AI 배포: 직원·학생에게 클라우드 의존 없이 로컬 AI 제공으로 데이터 유출 방지",
+              "제한된 환경 운영: 인터넷 접근 제한 지역·조직에서 완전 오프라인 AI 운영"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "휴대폰은 Linux 휠(amd64+arm64)만 지원하므로 Android는 Debian PRoot 컨테이너 필요",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "ethanplusai/sellbird",
+          "name": "sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+          "stars": 12020,
+          "forks": 2377,
+          "language": "Python",
+          "topics": [
+            "ai-agent",
+            "autonomous-agent",
+            "claude",
+            "claude-code",
+            "codex",
+            "cold-email",
+            "email-verification",
+            "grok",
+            "grok-bot",
+            "harvey",
+            "lead-generation",
+            "outreach",
+            "prospecting",
+            "python",
+            "sales-agent",
+            "sales-automation",
+            "sellbird"
+          ],
+          "created_at": "2026-03-12T01:24:50Z",
+          "updated_at": "2026-12-19T08:29:35Z",
+          "homepage": "https://sellbird.ai",
+          "license": "AGPL-3.0",
+          "stars_change": 100,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Claude 또는 ChatGPT 플랜에서 작동하는 오픈소스 아웃리치 플랫폼으로, 회사 발굴, 의사결정자 찾기, 이메일 검증, 개인화 콜드 이메일 작성·발송·회신 처리를 자동화합니다.",
+            "features": [
+              "Claude Code·Codex 통합: 에이전트 내에서 직접 작동하며 대시보드 토큰 없이 제한된 에이전트 키 사용",
+              "캠페인 관리 대시보드: Today(에이전트 작업·승인 대기), Outbound(초안·회신·캠페인), Inbound(웹 양식·텍스트), People, Calendar, Numbers 섹션",
+              "이메일 검증 및 개인화: 이메일 주소 검증 및 각 수신자별 개인화 콜드 이메일 자동 작성",
+              "파이프라인 단계별 중단: 회사 목록만 필요하면 검증 후 sellbird export로 CSV 내보내기 가능"
+            ],
+            "use_cases": [
+              "영업 자동화: 에이전트가 목표 회사 발굴, 의사결정자 찾기, 이메일 검증, 개인화 콜드 이메일 작성·발송을 자동 실행",
+              "리드 생성: 웹 양식·텍스트·소셜 멘션 수집 및 회신 자동 처리로 영업 파이프라인 자동화"
+            ],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "Claude Pro/Max 또는 ChatGPT 플랜 필수(API 키 불필요), 모든 승인·발송·구매는 사용자 클릭으로만 실행",
+            "source": "ai",
+            "category": "Python 코딩"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI 코딩 도구",
+      "repos": [
+        {
+          "id": "ccch1mneyyy/dsh-Go",
+          "name": "dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "stars": 67227,
+          "forks": 2559,
+          "language": "Dart",
+          "topics": [
+            "ai-agent",
+            "android",
+            "android-app",
+            "coding-agent",
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "dsh-tui",
+            "flutter",
+            "llm"
+          ],
+          "created_at": "2026-10-25T08:09:52Z",
+          "updated_at": "2026-12-20T23:03:46Z",
+          "homepage": "",
+          "license": "AGPL-3.0",
+          "stars_change": 1743,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "DeepSeek Harness를 Android, iOS, HarmonyOS, Windows, Linux에서 실행하는 크로스플랫폼 클라이언트입니다. 로컬 실행과 원격 제어를 모두 지원하며 Claude Code, Codex 등 다른 에이전트와 통합됩니다.",
+            "features": [
+              "DeepSeek Harness 0.3.0-rc.2를 Android(Ubuntu), iOS(NodeMobile), HarmonyOS(Node)에 로컬 번들링",
+              "Feishu, WeCom, DingTalk, Notion, Linear 커넥터와 MCP 서버 관리 지원",
+              "Android Accessibility/Shizuku, iOS CoreDevice/XCTest, HarmonyOS 시스템 액션을 통한 온디바이스 자동화",
+              "음성 입력, 라이브 음성 통화, 대화형 카드 및 HTML 미니앱 렌더링"
+            ],
+            "use_cases": [
+              "모바일 기기에서 코딩 작업 진행 중 원격 컴퓨터의 에이전트 제어",
+              "Feishu/WeCom 등 기업 협업 도구와 연동하여 에이전트 작업 결과 공유",
+              "민감한 작업(비밀번호, 결제)은 차단하면서 자동화된 개발 작업 수행"
+            ],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "AI 출력과 도구 호출이 오류를 범할 수 있으며, 전화 제어는 실제 데이터와 계정에 영향을 미치므로 민감한 기기에서는 기본 보안 설정을 유지해야 합니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "codewhale-hq/Codewhale",
+          "name": "Codewhale",
+          "url": "https://github.com/codewhale-hq/Codewhale",
+          "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+          "stars": 41297,
+          "forks": 3600,
+          "language": "Rust",
+          "topics": [
+            "agent-client-protocol",
+            "agent-orchestration",
+            "ai-agent",
+            "ai-coding",
+            "cli",
+            "coding-agent",
+            "deepseek",
+            "developer-tools",
+            "llm",
+            "local-llm",
+            "mcp",
+            "multi-agent",
+            "ollama",
+            "open-source",
+            "openai-compatible",
+            "rust",
+            "terminal",
+            "tui"
+          ],
+          "created_at": "2026-01-19T18:21:01Z",
+          "updated_at": "2026-12-20T23:17:49Z",
+          "homepage": "https://codewhale.net/",
+          "license": "MIT",
+          "stars_change": 15,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Rust로 작성된 오픈소스 코딩 에이전트로 데스크톱 앱과 터미널에서 실행됩니다. 모든 모델을 지원하며 다중 에이전트 플릿, MCP, 플러그인을 통합합니다.",
+            "features": [
+              "Anthropic, OpenAI, DeepSeek(deepseek-flash/V4.1 Flash), Google, Mistral, Moonshot, OpenRouter, xAI 등 50+ 내장 제공자 및 로컬 모델 지원",
+              "/receipts로 변경 파일, 명령, 웹/MCP 호출, 서브에이전트, 승인, 실패 기록 및 /undo로 마지막 턴 되돌리기",
+              "/goal로 다중 턴 목표 유지, 서브에이전트에 작업 위임, 역할/모델별 플릿 조율",
+              "AGENTS.md 자동 읽기, CLAUDE.md, .cursorrules, .github/copilot-instructions.md 선택적 지원"
+            ],
+            "use_cases": [
+              "여러 코딩 에이전트를 한 터미널에서 조율하여 복잡한 개발 작업 병렬 처리",
+              "세션 기록(receipts)으로 변경 사항과 도구 호출을 추적하여 감사 및 검증",
+              "로컬 모델과 클라우드 모델을 혼합하여 비용 최적화"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "macOS/Linux 데스크톱 앱만 제공되며 Windows는 터미널 앱만 지원합니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "OthmanAdi/planning-with-files",
+          "name": "planning-with-files",
+          "url": "https://github.com/OthmanAdi/planning-with-files",
+          "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
+          "stars": 28702,
+          "forks": 2369,
+          "language": "Shell",
+          "topics": [
+            "agent-skills",
+            "autonomous-agents",
+            "claude",
+            "claude-code",
+            "claude-code-skills",
+            "claude-skills",
+            "codex",
+            "coding-agent",
+            "context-engineering",
+            "context-rot",
+            "cursor",
+            "github-copilot",
+            "hermes-plugin",
+            "hermes-skill",
+            "llm-agents",
+            "long-running-agents",
+            "manus",
+            "multi-agent-systems",
+            "planning",
+            "session-recovery"
+          ],
+          "created_at": "2026-01-03T07:37:28Z",
+          "updated_at": "2026-12-19T11:42:01Z",
+          "homepage": "https://planningwithfiles.tech/",
+          "license": "MIT",
+          "stars_change": 17,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "AI 코딩 에이전트를 위한 Markdown 기반 계획 스킬로, 컨텍스트 리셋 후에도 작업을 재개할 수 있습니다. Claude Code, Codex, Cursor, GitHub Copilot 등과 호환됩니다.",
+            "features": [
+              "목표, 수정사항, 테스트 결과를 3개 Markdown 파일에 저장하여 컨텍스트 리셋 후 작업 재개 가능",
+              "선택적 검증 가드로 누락, 실패, 만료된 체크 플래그 표시",
+              "Claude Code, Codex CLI, Qoder CLI, Pi, Hermes Agent, OpenCode, DeepSeek Harness 등 60+ 에이전트 지원",
+              "병렬 작업 추적을 위해 각 작업별 독립적인 계획 파일 유지"
+            ],
+            "use_cases": [
+              "장기 실행 에이전트 작업에서 요구사항 검증 기록을 유지하여 컨텍스트 드리프트 방지",
+              "에이전트 간 작업 인수인계 시 정확한 다음 단계와 테스트 증거 제공"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 구체적인 기술 요구사항이나 외부 의존성이 명시되지 않았습니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "1jehuang/jcode",
+          "name": "jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+          "stars": 23038,
+          "forks": 2727,
+          "language": "Rust",
+          "topics": [
+            "ai",
+            "ai-agent",
+            "ai-coding-agent",
+            "claude",
+            "cli",
+            "coding-agent",
+            "llm",
+            "mcp",
+            "openai",
+            "rust",
+            "terminal",
+            "tui"
+          ],
+          "created_at": "2026-01-05T09:43:36Z",
+          "updated_at": "2026-12-20T21:01:19Z",
+          "homepage": "https://jcode.sh",
+          "license": "MIT",
+          "stars_change": 265,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Rust로 작성된 고성능 코딩 에이전트 하네스로 다중 에이전트 개발 워크플로우를 위해 최적화되었습니다. 공유 백그라운드 프로세스로 에이전트를 병렬 실행합니다.",
+            "features": [
+              "10개 세션에서 62.02 MiB 총 메모리 사용(세션당 추가 0.67 MiB 중앙값)",
+              "동일 저장소의 2개 이상 에이전트 자동 관리로 파일 편집 충돌 감지 및 알림",
+              "Claude OAuth, OpenAI Codex OAuth 지원",
+              "Self-dev 모드에서 에이전트가 자신의 소스 코드 수정, 빌드, 테스트 후 바이너리 재로드"
+            ],
+            "use_cases": [
+              "동일 저장소에서 여러 에이전트를 병렬 실행하여 충돌 자동 해결",
+              "에이전트가 자신의 코드를 반복 개선하는 자동 최적화 워크플로우"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 구체적인 라이선스, 외부 API 의존성, 유료 기능이 명시되지 않았습니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "kajisho5/ffmpeg-skill",
+          "name": "ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "stars": 18122,
+          "forks": 1377,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "audio-processing",
+            "captions",
+            "claude-code",
+            "codex",
+            "coding-agent",
+            "cursor",
+            "ffmpeg",
+            "gemini-cli-extension",
+            "loudness-normalization",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "python",
+            "subtitles",
+            "transcoding",
+            "video",
+            "video-editing",
+            "whisper"
+          ],
+          "created_at": "2026-09-03T14:33:38Z",
+          "updated_at": "2026-12-19T14:31:18Z",
+          "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+          "license": "MIT",
+          "stars_change": 223,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Claude Code, Cursor, Codex용 로컬 비디오 편집 스킬로 41개 FFmpeg 도구를 MCP 서버로 제공합니다. 클라우드나 API 키 없이 로컬에서만 실행됩니다.",
+            "features": [
+              "fit.py(종횡비 9:16 크롭), loudness.py(음량 정규화 -14 LUFS, 최대 피크 -1)를 포함한 41개 FFmpeg 도구",
+              "편집 후 로컬 HTML 리뷰 페이지 생성으로 소스, 각 단계 체크, 결과를 휴대폰 프레임으로 표시",
+              "원본 파일 보호(출력이 입력과 일치하면 거부), 기존 파일 덮어쓰기는 --overwrite 필수",
+              "소스와 작성 파일 프로브로 실제 지속시간, 프레임 크기, 오디오 검증"
+            ],
+            "use_cases": [
+              "에이전트가 자동으로 비디오 자르기, 캡션 추가, 음량 정규화 등 편집 작업 수행",
+              "리뷰 페이지에서 편집 결과를 검토하고 수정 지시사항 작성 후 에이전트에 전달"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "Python 표준 라이브러리만 사용하며 외부 API 키가 필요 없습니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "microsoft/FreeHand",
+          "name": "FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+          "stars": 13853,
+          "forks": 1152,
+          "language": "Python",
+          "topics": [
+            "agent-harness",
+            "agentopt",
+            "ai-agents",
+            "cli",
+            "coding-agent",
+            "llm-agents",
+            "terminal-agent"
+          ],
+          "created_at": "2026-11-17T09:07:41Z",
+          "updated_at": "2026-12-20T23:09:40Z",
+          "homepage": "https://microsoft.github.io/FreeHand/",
+          "license": "MIT",
+          "stars_change": 185,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "프론티어 모델을 위한 에이전트 하네스로 약 200단어 프롬프트, 하나의 bash 도구, 모델이 관리하는 컨텍스트만 제공합니다. 전통적 하네스보다 비용과 지연시간을 줄입니다.",
+            "features": [
+              "GPT-6-astra, Claude Opus 5.5, Gemini 4 Carbon 대상 11개 설정에서 최고 점수와 최저 비용 달성",
+              "첫 번째 파티 하네스 대비 5.1점 높은 점수, 45% 낮은 비용",
+              "데스크톱 앱(macOS Apple Silicon/Intel .dmg/.zip, Linux .AppImage/.deb/.rpm) 베타 제공",
+              "터미널과 데스크톱 앱 간 세션 및 설정 공유"
+            ],
+            "use_cases": [
+              "프론티어 모델(GPT-6, Claude Opus 등)을 사용하여 전통 하네스 대비 비용 45% 절감",
+              "모델이 자신의 메모리와 컨텍스트를 관리하도록 하여 약한 모델의 사전 설정 필요성 제거"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "약한 모델에서는 전통적 하네스가 더 나은 성능을 제공하므로 프론티어 모델 사용이 필수입니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "PurpleDoubleD/locally-uncensored",
+          "name": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "stars": 9994,
+          "forks": 1279,
+          "language": "TypeScript",
+          "topics": [
+            "agent",
+            "ai-chat",
+            "ai-studio",
+            "all-in-one",
+            "coding-agent",
+            "desktop-app",
+            "flux",
+            "image-generation",
+            "linux",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "open-source",
+            "privacy",
+            "self-hosted",
+            "stable-diffusion",
+            "uncensored",
+            "uncensored-ai",
+            "video-generation",
+            "windows"
+          ],
+          "created_at": "2026-03-24T21:52:47Z",
+          "updated_at": "2026-12-20T14:29:01Z",
+          "homepage": "https://locallyuncensored.com",
+          "license": "AGPL-3.0",
+          "stars_change": 81,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Windows와 Linux용 올인원 로컬 AI 스튜디오로 채팅, 이미지/비디오 생성, 코딩 에이전트를 하나의 앱에서 제공합니다. Docker나 터미널 없이 설치 후 모델을 선택하면 됩니다.",
+            "features": [
+              "Windows 10/11(setup.exe), macOS 14+(Apple Silicon .dmg), Linux(.AppImage/.deb/.rpm), Android(.apk) 지원",
+              "채팅은 8GB RAM, 이미지는 6-8GB VRAM, 비디오는 12GB 이상 VRAM 필요",
+              "선택적 LU Cloud로 호스팅 GPU 사용(€15 크레딧 팩 또는 €19/월)",
+              "로컬 모드는 완전 무료, AGPL-3.0 오픈소스"
+            ],
+            "use_cases": [
+              "터미널 없이 로컬 AI 모델로 코딩 작업 수행",
+              "개인 문서에 대한 질문 답변(메모리 및 페르소나 지원)"
+            ],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "Windows 설치 프로그램이 서명되지 않아 SmartScreen 경고가 발생하며, 일부 안티바이러스 엔진이 거짓 양성으로 플래그할 수 있습니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "INK-Q/agy-fast",
+          "name": "agy-fast",
+          "url": "https://github.com/INK-Q/agy-fast",
+          "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+          "stars": 6034,
+          "forks": 301,
+          "language": "TypeScript",
+          "topics": [
+            "ai-agent",
+            "ai-coding",
+            "antigravity",
+            "antigravity-cli",
+            "antigravity-ide",
+            "antigravity-plugins",
+            "coding-agent",
+            "context-optimization",
+            "developer-productivity",
+            "developer-tools",
+            "gemini",
+            "google-antigravity",
+            "latency-optimization",
+            "mcp",
+            "mcp-plugin",
+            "mcp-server",
+            "model-context-protocol",
+            "performance",
+            "plugin",
+            "token-optimization"
+          ],
+          "created_at": "2026-11-19T04:58:46Z",
+          "updated_at": "2026-12-20T00:03:38Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 38,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Google Antigravity용 MCP 가속 플러그인으로 LLM 턴(-34%), 토큰 할당량(-31%), 업로드 트래픽(-40%)을 감소시킵니다. 네이티브 UI나 diff에 영향을 주지 않습니다.",
+            "features": [
+              "고빈도 검색, 다중언어 심볼 아웃라인, 원자적 다중파일 편집, 빌드/테스트 체크를 배치 로컬 호출로 통합",
+              "세션당 50ms 미만 워크스페이스 스냅샷 주입",
+              "55개 실제 Antigravity 세션(8,446 LLM 턴, 17,302 도구 호출) 분석 기반 최적화",
+              "Antigravity CLI(agy), Desktop 2.0, IDE 지원 및 표준 MCP 호스트용 순수 MCP 서버 제공"
+            ],
+            "use_cases": [
+              "Google Antigravity 사용 시 토큰 할당량 31% 감소로 비용 절감",
+              "배치 처리로 LLM 턴 34% 감소하여 에이전트 응답 속도 향상"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "Antigravity 플러그인 디렉토리(~/.gemini/config/plugins/)에 직접 설치하거나 npx로 MCP 서버로 마운트해야 합니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "microsoft/TokenEconomizer",
+          "name": "TokenEconomizer",
+          "url": "https://github.com/microsoft/TokenEconomizer",
+          "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+          "stars": 9536,
+          "forks": 697,
+          "language": "Python",
+          "topics": [
+            "agentic-ai",
+            "agentic-coding",
+            "ai-coding",
+            "ai-coding-assistant",
+            "anthropic",
+            "artificial-intelligence",
+            "claude-code",
+            "codex",
+            "coding-agent",
+            "coding-agents",
+            "cost-optimization",
+            "cost-reduction",
+            "developer-tools",
+            "github-copilot",
+            "llm",
+            "open-source",
+            "openai",
+            "productivity",
+            "token-optimization"
+          ],
+          "created_at": "2026-10-13T04:16:50Z",
+          "updated_at": "2026-12-18T23:52:36Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 35,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "코딩 에이전트의 비용을 제어하는 경험 기반 블랙박스 최적화 도구입니다. 이전 세션 경험을 학습하여 다음 세션의 낭비를 줄입니다.",
+            "features": [
+              "SWE-Bench 작업에서 5개 에이전트-모델 조합 대상 평균 18.4-30.9% 비용 감소",
+              "마이크로스킬로 저장소 작동 방식 기억(빌드 단계, 명령 철자법 등)",
+              "p개 프롬프트 또는 m개 세션에서 미사용 도구 정의 제거",
+              "루프 가드로 같은 실패 반복 시 판단 모델 개입"
+            ],
+            "use_cases": [
+              "동일 저장소에서 반복 실행되는 에이전트 작업의 비용 5-40% 감소",
+              "새로운 저장소 작업에서도 6-20% 비용 절감(Web-Bench, 보안 감사)"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "에이전트 모델, 가중치, 코드는 변경하지 않으며 저장소별 경험 학습에 의존합니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "rlaope/oh-my-hermes",
+          "name": "oh-my-hermes",
+          "url": "https://github.com/rlaope/oh-my-hermes",
+          "description": "⚚ The agentic coding framework built for hermes agent",
+          "stars": 6823,
+          "forks": 575,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "ai-agent",
+            "ai-tools",
+            "claude-code",
+            "codex",
+            "coding-agent",
+            "deepseek",
+            "desktop-app",
+            "hermes-agent",
+            "hermes-skill",
+            "multi-agent",
+            "ollama",
+            "qwen",
+            "skills",
+            "tauri"
+          ],
+          "created_at": "2026-06-03T13:00:34Z",
+          "updated_at": "2026-12-20T18:25:13Z",
+          "homepage": "https://omher.app/",
+          "license": "MIT",
+          "stars_change": 29,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Hermes Agent용 에이전트 코딩 프레임워크로 각 작업 레인에 독립적인 스킬과 모델을 배치합니다. Hermes를 패치하지 않고 운영 계층으로 작동합니다.",
+            "features": [
+              "ultrabrain, deep, visual-engineering, quick 등 작업 카테고리별 모델 체인 및 추론 노력 선택",
+              "각 후보를 작성된 이유와 함께 유지/거부/연기하는 신뢰할 수 있는 장기 메모리",
+              "언어 서버에서 정의, 참조, 이름 바꾸기 제공(별칭, 재내보내기, 섀도우 이름 의미 기반 처리)",
+              "omh- 전문가 스킬 100+ 자동 로드(프론트엔드, 백엔드, Rust, 보안 검토, 검증 게이트)"
+            ],
+            "use_cases": [
+              "DAG 모드로 작업 계획, 준비된 단계 병렬 실행, 결과 검증",
+              "LSP 도구로 텍스트 검색 대신 의미 기반 이름 바꾸기 수행"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 구체적인 라이선스, 외부 API 의존성, 유료 기능이 명시되지 않았습니다.",
+            "source": "ai",
+            "category": "AI 코딩 도구"
+          }
+        }
+      ]
+    },
+    {
+      "name": "업무 자동화",
+      "repos": [
+        {
+          "id": "stablyai/orca",
+          "name": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 198778,
+          "forks": 12866,
+          "language": "TypeScript",
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "created_at": "2026-03-17T03:28:57Z",
+          "updated_at": "2026-12-20T23:21:23Z",
+          "homepage": "https://orca.dev",
+          "license": "MIT",
+          "stars_change": 2147,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Orca는 Claude Code, Codex 등 자신의 구독 서비스로 봇 플릿을 운영하는 에이전트 IDE입니다. 데스크톱, 모바일, 원격 런타임에서 작동하며 Slack, Linear, GitHub를 통해 버그 수정, 테스트된 PR 생성 등의 작업을 자동화합니다.",
+            "features": [
+              "Slack, Linear, GitHub에서 봇에 요청하면 테스트된 PR 반환",
+              "Chat UI 또는 CLI에서 에이전트 실행 및 컨텍스트 유지하며 전환",
+              "여러 에이전트를 워커로 분할하여 병렬 작업 실행 및 결과 통합",
+              "원격 Orca Server 또는 SSH 호스트에서 실행하여 노트북 슬립 중에도 에이전트 계속 작동"
+            ],
+            "use_cases": [
+              "GitHub PR 리뷰 자동화: 봇이 코드 변경사항을 검토하고 실패한 체크 또는 리뷰 의견을 받아 수정",
+              "정기 작업 자동화: 평일 9시마다 또는 PR 오픈, 체크 실패, 웹훅 발생 시 봇 자동 실행",
+              "병렬 작업 관리: 여러 에이전트가 격리된 워크트리에서 동시에 작업하여 간섭 없이 진행"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "자신의 Claude Code 또는 Codex 구독이 필요하며, 원격 런타임 사용 시 외부 서버 의존성 확인 필요",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "paperclipai/paperclip",
+          "name": "paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "stars": 123317,
+          "forks": 20597,
+          "language": "TypeScript",
+          "topics": [
+            "acpx",
+            "agent-orchestration",
+            "agent-skills",
+            "agentic-ai",
+            "ai-agents",
+            "ai-engineering",
+            "ai-governance",
+            "ai-tools",
+            "autonomous-agents",
+            "claude",
+            "claude-code",
+            "claude-skills",
+            "codex",
+            "hermes",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "openclaw",
+            "project-management",
+            "workflow-automation"
+          ],
+          "created_at": "2026-03-02T15:01:51Z",
+          "updated_at": "2026-12-20T23:19:45Z",
+          "homepage": "https://paperclip.ing",
+          "license": "MIT",
+          "stars_change": 211,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Paperclip은 팀의 AI 에이전트를 관리하는 오픈소스 오케스트레이션 플랫폼입니다. Node.js 서버와 React UI로 구성되어 있으며, 에이전트 팀의 작업, 기술, 권한, 비용을 한 대시보드에서 관리합니다.",
+            "features": [
+              "OpenClaw, Codex, Claude, Cursor 등 다양한 에이전트를 조직도에 통합하고 작업 할당",
+              "회사, 에이전트, 프로젝트별 예산 설정 및 지출 추적, 임계값 알림, 한도 도달 시 작업 일시 중지",
+              "조직별 작업, 에이전트, 권한, 활동 기록 분리하여 한 배포에서 여러 조직 관리",
+              "작업에 대화, 계획, 차단 사항, 파일, 실행 기록 첨부 및 에이전트 또는 사람에게 작업 할당"
+            ],
+            "use_cases": [
+              "자율 조직 운영: 여러 에이전트를 조직도 구조로 관리하고 목표 기반 위임 흐름 구성",
+              "비용 관리: 에이전트별 지출 모니터링 및 예산 한도 설정으로 AI 운영 비용 통제",
+              "24/7 자동화: 에이전트가 자율적으로 작동하면서도 감사 및 필요 시 개입 가능"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "Paperclip Cloud 대기열 가입이 필요하며, 여러 에이전트 플랫폼(OpenClaw, Codex, Claude 등) 연동 시 각 플랫폼의 API 키 관리 필요",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "Panniantong/Agent-Reach",
+          "name": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "stars": 122481,
+          "forks": 11125,
+          "language": "Python",
+          "topics": [
+            "agent-infrastructure",
+            "ai-agent",
+            "ai-search",
+            "automation",
+            "bilibili",
+            "claude-code",
+            "cli",
+            "cursor",
+            "free-api",
+            "llm-tools",
+            "mcp",
+            "python",
+            "reddit-scraper",
+            "twitter-scraper",
+            "web-scraper",
+            "xiaohongshu",
+            "youtube-transcript"
+          ],
+          "created_at": "2026-02-24T02:10:24Z",
+          "updated_at": "2026-12-12T07:17:28Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 263,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Agent Reach는 AI 에이전트가 X, Reddit, YouTube, 소홍서, 빌리빌리 등 인터넷 전체를 검색하고 읽을 수 있도록 하는 도구입니다. CLI 하나로 여러 플랫폼을 지원하며 API 비용이 없습니다.",
+            "features": [
+              "X, Reddit, YouTube, 소홍서, 빌리빌리, V2EX, 설구 등 플랫폼에서 로그인 필요 콘텐츠 검색 및 읽기",
+              "YouTube, 빌리빌리 비디오의 자막 및 팟캐스트 음성을 텍스트로 변환",
+              "GitHub 저장소, 이슈, 설구 행정 데이터, V2EX 게시물 등 구조화된 데이터 추출",
+              "에이전트 자체 전용 브라우저에서 로그인 실행(원본 브라우저 미변경), 사용자 전자 기기에서만 접근 가능"
+            ],
+            "use_cases": [
+              "시장 조사: 특정 주제에 대한 최근 30일간 Reddit, X, YouTube의 실제 사용자 반응 및 트렌드 수집",
+              "경쟁사 분석: 경쟁사의 최근 트윗, 팟캐스트 자막, 소홍서 게시물 등 공개 정보 종합",
+              "채용 정보 수집: 특정 회사의 채용 페이지, 직무 상세 정보 등 로그인 필요 콘텐츠 자동 수집"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 9일 전(2026-12-12)",
+              "공개 2026년"
+            ],
+            "cautions": "로그인이 필요한 플랫폼은 사용자 계정 복사를 통해 작동하므로 보안을 위해 소계정 사용 권장, 플랫폼의 반爬虫 정책 변경 시 도구 실패 가능성 있음",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "mvanhorn/last30days-skill",
+          "name": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "stars": 86172,
+          "forks": 7819,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "artificial-intelligence",
+            "automation",
+            "claude-code",
+            "claude-code-plugin",
+            "claude-code-skills",
+            "claude-skills",
+            "codex",
+            "cursor",
+            "instagram",
+            "llms",
+            "mcp-server",
+            "openclaw",
+            "osint",
+            "python3",
+            "reddit",
+            "tiktok",
+            "twitter",
+            "youtube"
+          ],
+          "created_at": "2026-01-23T20:37:37Z",
+          "updated_at": "2026-12-20T18:42:02Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 272,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "/last30days는 Reddit, X, YouTube, TikTok, HN, Polymarket 등 15개 이상의 소스에서 주제를 연구하는 에이전트 스킬입니다. 실제 사용자 참여도(업보트, 좋아요, 조회수, 실제 금액)로 순위를 매깁니다.",
+            "features": [
+              "Reddit, HN, Polymarket, GitHub 즉시 작동, X, YouTube, TikTok, arXiv, Techmeme 등은 30초 설정 마법사로 활성화",
+              "Claude Code(마켓플레이스 자동 업데이트 권장), Codex, Cursor, Copilot, Gemini CLI 등 50개 이상 에이전트 스킬 호스트 지원",
+              "Reddit 스레드 1,500 업보트, TikTok 3.6M 조회수, Polymarket $66K 거래량 등 실제 사용자 신호로 순위 매김",
+              "CEO 트윗, 팟캐스트 자막, 최근 30일 공개 정보 종합으로 회의 전 배경 조사"
+            ],
+            "use_cases": [
+              "회의 준비: 미팅 대상자의 최근 30일 트윗, 팟캐스트 자막, 공개 활동 조사",
+              "제품 개발: 실제 사용자가 겪는 문제점 파악 및 커뮤니티 피드백 수집",
+              "시장 조사: 특정 주제의 최근 트렌드를 Reddit, X 등 커뮤니티 신호로 파악"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "X, YouTube, TikTok 등 일부 플랫폼은 자격증명 필요하며, Polymarket 등 선택적 소스는 추가 설정 필요",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "HKUDS/nanobot",
+          "name": "nanobot",
+          "url": "https://github.com/HKUDS/nanobot",
+          "description": "Your lightweight open-source personal agent.",
+          "stars": 50897,
+          "forks": 8833,
+          "language": "Python",
+          "topics": [
+            "agent-framework",
+            "ai-agent",
+            "ai-agents",
+            "chatbot",
+            "chatops",
+            "discord-bot",
+            "llm-agents",
+            "llms",
+            "local-llm",
+            "mcp",
+            "model-context-protocol",
+            "multi-agent",
+            "openai-compatible",
+            "openclaw",
+            "personal-ai-assistant",
+            "python",
+            "self-hosted",
+            "telegram-bot-ai-assistant",
+            "webui",
+            "workflow-automation"
+          ],
+          "created_at": "2026-02-01T07:16:15Z",
+          "updated_at": "2026-12-20T15:50:02Z",
+          "homepage": "https://nanobot.wiki",
+          "license": "MIT",
+          "stars_change": 21,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "nanobot은 경량 오픈소스 개인 에이전트로, 브라우저, 터미널, Discord, Telegram 등 채팅 앱에서 AI 모델과 작업할 수 있습니다. 단일 Python 게이트웨이(약 149 MiB)로 8개 동시 세션을 지원합니다.",
+            "features": [
+              "브라우저 WebUI, 터미널 CLI, Discord/Telegram 봇으로 동일 에이전트 접근",
+              "4개 패널 워크벤치에서 8개 동시 라이브 세션 병렬 처리, 세션 간 @멘션 지원",
+              "라이브 분할 창 크기 조정, 네이티브 BSP 레이아웃, 스트림 중 대기열 처리",
+              "OpenAI 호환 모델 지원, MCP(Model Context Protocol) 통합"
+            ],
+            "use_cases": [
+              "다중 채널 작업 관리: 브라우저, 터미널, 채팅 앱에서 동일 에이전트로 작업 진행",
+              "병렬 작업 처리: 8개 동시 세션으로 여러 작업 동시 진행 및 결과 통합",
+              "자체 호스팅: 경량 Python 게이트웨이로 로컬 또는 서버에 배포 가능"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "README에 배포 및 릴리스 정보만 있고 구체적인 기능 세부사항 부족, 외부 LLM API 의존성 확인 필요",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "citrolabs/ego-lite",
+          "name": "ego-lite",
+          "url": "https://github.com/citrolabs/ego-lite",
+          "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+          "stars": 28888,
+          "forks": 1629,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agent",
+            "automation",
+            "browser",
+            "browser-automation",
+            "claude-code",
+            "codex",
+            "hermes-agent",
+            "skills",
+            "skills-sh"
+          ],
+          "created_at": "2026-04-16T12:51:09Z",
+          "updated_at": "2026-12-20T04:22:37Z",
+          "homepage": "https://lite.ego.app",
+          "license": "MIT",
+          "stars_change": 179,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "ego lite는 AI 에이전트를 위한 최고 속도 브라우저로, 에이전트와 사용자가 동일 브라우저에서 병렬로 작업할 수 있습니다. 에이전트는 격리된 Space에서 작업하고 사용자는 자신의 탭을 유지합니다.",
+            "features": [
+              "에이전트와 사용자가 동일 브라우저의 격리된 Space에서 병렬 작업, 제어권 충돌 없음",
+              "사용자의 로그인, 쿠키, 브라우저 데이터 유지하며 에이전트가 접근 가능",
+              "Snapshot(페이지를 구조화된 텍스트로 변환)으로 에이전트가 페이지 읽고 작업 후 보고",
+              "31개 실제 웹사이트 자동화 작업에서 다른 도구 대비 47~63% 빠른 속도, 높은 성공률, 낮은 토큰 비용"
+            ],
+            "use_cases": [
+              "웹 자동화: 에이전트가 로그인 필요 웹사이트에서 작업하는 동안 사용자는 다른 탭 사용",
+              "데이터 수집: 복잡한 웹 양식 작성, 검색 결과 추출 등을 에이전트가 자동 처리",
+              "병렬 작업: 여러 에이전트가 동시에 다른 웹사이트에서 작업 수행"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "설정 불필요하지만 Codex, Claude Code 등 특정 에이전트와의 호환성 확인 필요",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "wangzan101/Mika",
+          "name": "Mika",
+          "url": "https://github.com/wangzan101/Mika",
+          "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+          "stars": 11860,
+          "forks": 2640,
+          "language": "Kotlin",
+          "topics": [
+            "accessibility",
+            "ai-agent",
+            "android",
+            "automation",
+            "jetpack-compose",
+            "kotlin",
+            "llm",
+            "mobile-agent"
+          ],
+          "created_at": "2026-10-29T14:34:07Z",
+          "updated_at": "2026-12-20T18:25:16Z",
+          "homepage": "https://mikaphone.com",
+          "license": "Apache-2.0",
+          "stars_change": 85,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Mika는 Android 기기에서 작동하는 온디바이스 AI 에이전트로, 앱과 웹을 조작하여 작업을 자동화합니다. 백그라운드 화면에서 작동하므로 사용자는 휴대폰을 계속 사용할 수 있습니다.",
+            "features": [
+              "앱 조작: 화면을 읽고 버튼을 찾아 WeChat 메시지 요약, Meituan 음식 주문 등 자동 실행",
+              "웹 브라우징: 백그라운드 브라우저에서 로그인 유지하며 웹사이트 검색, 다운로드, 업로드",
+              "파일 처리: 녹음 전사, 스크린샷 테이블 통합, 이미지 배경 변경 등 Python/Node/Shell 샌드박스 실행",
+              "콘텐츠 생성: OpenAI/Gemini로 이미지 생성, Volcengine Ark/OpenAI로 비디오 생성"
+            ],
+            "use_cases": [
+              "음식 배달 자동화: '지난번과 같은 음식을 Meituan에서 주문'이라는 음성 명령으로 자동 처리",
+              "정보 수집: '이 화면의 상위 3개를 Dianping에서 저장'으로 자동 검색 및 저장",
+              "회의 준비: 녹음 전사 및 회의록 자동 생성"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "Android 10 이상 필요, 서버 없이 온디바이스 작동하지만 이미지/비디오 생성은 외부 API(OpenAI, Gemini, Volcengine) 의존",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "ScrapeCreators/social-media-research-skills",
+          "name": "social-media-research-skills",
+          "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+          "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
+          "stars": 9850,
+          "forks": 402,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "claude-skills",
+            "competitor-analysis",
+            "content-marketing",
+            "cursor",
+            "influencer-marketing",
+            "market-research",
+            "social-media",
+            "social-media-research",
+            "workflow-automation"
+          ],
+          "created_at": "2026-06-06T21:47:43Z",
+          "updated_at": "2026-12-11T22:12:35Z",
+          "homepage": "https://scrapecreators.com",
+          "license": "MIT",
+          "stars_change": 58,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Social Media Research Skills는 TikTok, Instagram, YouTube, Reddit, X, LinkedIn 등에서 이상 게시물, 댓글 마이닝, 경쟁사 분석, 광고 라이브러리 분석을 수행하는 AI 에이전트 스킬입니다. Claude Code, Cursor, Codex, Gemini CLI와 호환됩니다.",
+            "features": [
+              "이상 게시물 탐지: 특정 주제의 이상적으로 높은 성과 게시물 식별",
+              "댓글 마이닝: TikTok, Instagram, YouTube, Reddit 등에서 댓글 수집 및 분석",
+              "경쟁사 분석: 경쟁사의 콘텐츠 전략, 성과 지표, 광고 라이브러리 분석",
+              "광고 라이브러리 분석: Meta, TikTok 등의 광고 라이브러리에서 활성 광고 추출"
+            ],
+            "use_cases": [
+              "콘텐츠 마케팅: 특정 주제의 이상 게시물 패턴 분석으로 콘텐츠 전략 수립",
+              "인플루언서 마케팅: 크리에이터의 기본 성과 대비 이상 성과 게시물 식별",
+              "경쟁 분석: 경쟁사의 광고 전략, 콘텐츠 성과, 댓글 반응 종합 분석"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 9일 전(2026-12-12)",
+              "공개 2026년"
+            ],
+            "cautions": "공개 소셜 데이터만 추출하며 로그인/비공개 데이터는 미지원, ScrapeCreators API 의존성 있음",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "HBAI-Ltd/Toonflow-app",
+          "name": "Toonflow-app",
+          "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+          "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
+          "stars": 24908,
+          "forks": 4561,
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "ai-comic",
+            "ai-content-creation",
+            "ai-filmmaking",
+            "ai-short-drama",
+            "generative-ai",
+            "image-generation",
+            "image-to-video",
+            "infinite-canvas",
+            "libtv",
+            "motion-comics",
+            "node-based-editor",
+            "open-source",
+            "short-drama",
+            "storyboarding",
+            "tapnow",
+            "text-to-image",
+            "text-to-video",
+            "video-generation",
+            "workflow-automation"
+          ],
+          "created_at": "2026-01-29T10:25:45Z",
+          "updated_at": "2026-12-19T18:53:22Z",
+          "homepage": "https://toonflow.net",
+          "license": "MIT",
+          "stars_change": 53,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Toonflow는 오픈소스 AI 단편극, 만화극 제작 도구로, 무한 캔버스, AI 에이전트, 시각화 워크플로우를 통합합니다. 로컬 배포, 자유 모델 선택, 크로스 플랫폼 클라이언트, MCP 및 플러그인 확장을 지원합니다.",
+            "features": [
+              "무한 캔버스: 剧本 분镜, 3D 백모 예연, 카메라 배치를 한 화면에서 관리",
+              "AI 비디오 생성: Seedance, Seedream, MiniMax, Wan 등 모델 지원, 카메라별 비디오 생성",
+              "자산 관리: 64개 완성 장면 + 80,000개 소품 라이브러리, 캔버스에서 드래그로 배치",
+              "다중 렌더링: 분镜 이미지, 4시점도, 백모 비디오, 예연 샘플, 카메라 표 일괄 내보내기"
+            ],
+            "use_cases": [
+              "단편극 제작: 剧本 작성 → 분镜 → 3D 예연 → 비디오 생성 → 편집 완성",
+              "팀 협업: 다중 테넌트 모드로 팀원이 웹 로그인하여 프로젝트 분리 관리",
+              "비용 절감: MiniMax H3 768P 0.09원/초, 2K 0.15원/초 등 저가 비디오 생성 API 통합"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "MIT 오픈소스이지만 외부 비디오 생성 API(MiniMax, Seedance, Volcengine 등) 비용 발생, 로컬 ComfyUI 또는 클라우드 API 선택 필요",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "vercel-labs/agent-desktop",
+          "name": "agent-desktop",
+          "url": "https://github.com/vercel-labs/agent-desktop",
+          "description": "Computer use CLI for AI agents",
+          "stars": 29341,
+          "forks": 2207,
+          "language": "Rust",
+          "topics": [
+            "accessibility",
+            "accessibility-api",
+            "ai-agents",
+            "automation",
+            "cli",
+            "computer-use",
+            "computer-use-agent",
+            "computer-use-agents",
+            "desktop-automation",
+            "macos",
+            "mcp",
+            "rust"
+          ],
+          "created_at": "2026-02-19T18:00:49Z",
+          "updated_at": "2026-12-20T20:23:52Z",
+          "homepage": "https://agent-browser.dev/desktop",
+          "license": "Apache-2.0",
+          "stars_change": 47,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "agent-desktop은 macOS, Windows, Linux의 데스크톱 앱을 AI 에이전트가 접근성 트리를 통해 조작할 수 있게 하는 컴퓨터 사용 CLI입니다. 스크린샷이나 픽셀 매칭 없이 UI 요소를 JSON으로 반환합니다.",
+            "features": [
+              "접근성 트리 읽기: 데스크톱 앱의 UI를 JSON으로 반환, 모든 조작 가능 요소에 ref 제공",
+              "61개 명령어: desktopsnapshot, desktopclick, desktopsessionstart 등 57개 작동 명령어 지원",
+              "MCP 서버: 모든 명령어를 MCP 도구로 stdio를 통해 제공",
+              "C 라이브러리: libagentdesktopffi로 프로그램이 agent-desktop을 인프로세스 호출 가능"
+            ],
+            "use_cases": [
+              "데스크톱 자동화: 에이전트가 로컬 앱(이메일, 문서 편집기 등)을 자동 조작",
+              "크로스 플랫폼 작업: macOS, Windows, Linux 동일 에이전트 코드로 작동",
+              "보안 감사: 접근성 API를 통해 UI 요소만 읽어 민감한 픽셀 데이터 노출 방지"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "스냅샷, 클립보드, 스크린샷, 명령 출력이 개인 데이터 포함 가능하므로 공개 로그 업로드 금지, 플랫폼별 접근성 API 의존성 있음",
+            "source": "ai",
+            "category": "업무 자동화"
+          }
+        }
+      ]
+    },
+    {
+      "name": "데이터 분석",
+      "repos": [
+        {
+          "id": "hicccc77/WeFlow",
+          "name": "WeFlow",
+          "url": "https://github.com/hicccc77/WeFlow",
+          "description": "WeFlow - 一个本地的微信聊天记录导出和年度报告应用",
+          "stars": 16967,
+          "forks": 1031,
+          "language": "TypeScript",
+          "topics": [
+            "annual-report",
+            "data-analysis",
+            "data-visualization",
+            "message",
+            "wechat"
+          ],
+          "created_at": "2026-01-07T13:40:57Z",
+          "updated_at": "2026-12-20T05:20:25Z",
+          "homepage": "https://weflow.top",
+          "license": "NOASSERTION",
+          "stars_change": 26,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "WeFlow는 Windows, macOS, Linux에서 실행되는 로컬 기반 WeChat 채팅 기록 내보내기 및 연간 보고서 생성 도구입니다. 모든 데이터 분석과 통계가 로컬에서 처리되어 개인정보 보호를 보장합니다.",
+            "features": [
+              "채팅 기록 및 미디어(이미지, 음성, 비디오, 표정, 파일) 다중 형식 내보내기",
+              "개인 연간 채팅 통계 보고서 및 쌍방 상호작용 통계 보고서 생성",
+              "Windows x64, macOS Apple Silicon(arm64), Linux x64 플랫폼 지원",
+              "로컬 데이터 처리로 외부 서비스 전송 없음"
+            ],
+            "use_cases": [
+              "조직 내 팀 커뮤니케이션 분석 및 협업 현황 보고서 작성",
+              "개인 업무 메시지 기록 아카이빙 및 연간 활동 통계 정리"
+            ],
+            "facts": [
+              "라이선스 표준 외(저장소에서 확인 필요)",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "CC BY-NC-SA 4.0 라이선스로 상업적 사용 제한이 있으며, 첫 사용 시 WeChat 로그인 상태 유지 및 이미지 키 획득 필요",
+            "source": "ai",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "opengeos/GeoLibre",
+          "name": "GeoLibre",
+          "url": "https://github.com/opengeos/GeoLibre",
+          "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+          "stars": 9373,
+          "forks": 1080,
+          "language": "TypeScript",
+          "topics": [
+            "cesium",
+            "data-science",
+            "duckdb",
+            "geolibre",
+            "geospatial",
+            "gis",
+            "mapbox",
+            "maplibre",
+            "maplibre-gl-js",
+            "tauri-app"
+          ],
+          "created_at": "2026-05-27T19:34:31Z",
+          "updated_at": "2026-12-19T19:13:43Z",
+          "homepage": "https://geolibre.app",
+          "license": "MIT",
+          "stars_change": 1,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "GeoLibre는 웹 브라우저, 데스크톱, 모바일, Jupyter 노트북에서 실행되는 클라우드 네이티브 GIS 플랫폼입니다. 1,000개 이상의 지리공간 처리 도구를 WebAssembly로 로컬 실행하며 데이터 프라이버시를 보장합니다.",
+            "features": [
+              "COG, GeoParquet, PMTiles, FlatGeobuf, Zarr, STAC 등 클라우드 네이티브 형식 지원",
+              "지형, 수문학, LiDAR, 원격 감지, 벡터 분석 등 1,000+ 지리공간 처리 도구",
+              "Windows, macOS, Linux 데스크톱 앱, iOS/Android 네이티브 앱, 웹 브라우저, Python/R 패키지 제공",
+              "MapLibre GL JS, DuckDB-WASM Spatial, deck.gl 기반 3D 타일 및 시각화"
+            ],
+            "use_cases": [
+              "도시 계획 부서에서 건물 데이터 및 인프라 시설 3D 시각화 및 공간 분석",
+              "환경 영향 평가 시 지형 및 수문학 분석 도구를 활용한 데이터 처리",
+              "교육 기관에서 설치 없이 웹 브라우저로 지리공간 데이터 분석 실습"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "선택적 Python 사이드카 사용 시 외부 서버 의존성이 발생할 수 있으며, 일부 고급 도구는 자체 호스팅 필요",
+            "source": "ai",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "OpenSenseNova/SenseNova-Skills",
+          "name": "SenseNova-Skills",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Skills",
+          "description": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
+          "stars": 6113,
+          "forks": 448,
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "agent-skills",
+            "ai-agents",
+            "ai-assistant",
+            "data-analysis",
+            "document-processing",
+            "office-automation",
+            "presentation-slides"
+          ],
+          "created_at": "2026-04-14T06:21:51Z",
+          "updated_at": "2026-12-15T07:35:35Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 3,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "SenseNova-Skills는 OpenClaw, hermes-agent 등 에이전트 런타임에 통합되는 모듈식 AI 기술 모음으로, 사무 자동화 및 생산성 워크플로우를 구축합니다. 이미지 생성, PPT 생성, Excel 데이터 분석, 비디오 생성 등 엔드-투-엔드 오피스 기능을 제공합니다.",
+            "features": [
+              "Excel 데이터 분석 및 다중 파일 정제/분석 기능",
+              "PowerPoint 슬라이드 덱 자동 생성",
+              "SenseNova U1.5 모델 기반 이미지 생성 및 편집, 인포그래픽 생성",
+              "코드 기반 MP4 비디오 생성(음성, 프레임 검토, 출력 검증 포함)"
+            ],
+            "use_cases": [
+              "행정 보고서 작성 시 복잡한 데이터를 인포그래픽으로 자동 변환하여 시각화",
+              "정기 회의 자료 준비 시 Excel 데이터를 자동으로 분석하고 PPT 슬라이드 생성"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 6일 전(2026-12-15)",
+              "공개 2026년"
+            ],
+            "cautions": "Raccoon 플랫폼 통합 시 클라우드 기반 처리로 인한 외부 API 의존성 및 환경 변수·API 키 설정 필요",
+            "source": "ai",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "aipoch/medical-research-skills",
+          "name": "medical-research-skills",
+          "url": "https://github.com/aipoch/medical-research-skills",
+          "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
+          "stars": 2163,
+          "forks": 218,
+          "language": "Python",
+          "topics": [
+            "ai",
+            "bioinformatics",
+            "biology",
+            "cancer-genomics",
+            "computational-biology",
+            "data-analysis",
+            "data-visualization",
+            "differential-expression",
+            "genomics",
+            "medical",
+            "medical-research",
+            "science",
+            "single-cell"
+          ],
+          "created_at": "2026-02-04T07:50:06Z",
+          "updated_at": "2026-11-20T06:00:50Z",
+          "homepage": "https://aipoch.com/agent-skills",
+          "license": "MIT",
+          "stars_change": 3,
+          "rank": 4,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Medical Research Agent Skills는 Claude Code, Codex 등 에이전트 플랫폼과 호환되는 550개 이상의 의료 연구 기술 라이브러리입니다. 문헌 검색, 프로토콜 설계, 데이터 분석, 학술 저술 등 의료 연구 워크플로우 전체를 지원합니다.",
+            "features": [
+              "PubMed 및 다중 데이터베이스 정밀 검색 전략 및 Boolean 쿼리 빌더",
+              "질병 메커니즘 증거 매핑, 바이오마커 검증 수준별 분석, 약물/타겟 증거 정리",
+              "차등 발현 분석, 단일 세포 분석, 암 유전체학 등 생물정보학 데이터 분석",
+              "문헌 스크리닝, 방법론 역공학, 증거 수준 평가 등 구조화된 논문 읽기 도구"
+            ],
+            "use_cases": [
+              "의료 연구팀이 PubMed 및 bioRxiv/medRxiv에서 체계적 문헌 검색 및 증거 지도 작성",
+              "임상 연구 프로토콜 설계 시 기존 증거 격차 식별 및 연구 필요성 검증"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 31일 전(2026-11-20)",
+              "공개 2026년"
+            ],
+            "cautions": "MedSkillAudit 도메인 특화 감사 프레임워크를 통해 검증되지만, 의료 연구 전문 지식 필요",
+            "source": "ai",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "ChartGPU/ChartGPU",
+          "name": "ChartGPU",
+          "url": "https://github.com/ChartGPU/ChartGPU",
+          "description": "Beautiful, open source, WebGPU-based charting library",
+          "stars": 3288,
+          "forks": 112,
+          "language": "TypeScript",
+          "topics": [
+            "awesome-list",
+            "candlestick-chart",
+            "chart",
+            "chart-library",
+            "charting-library",
+            "charts",
+            "data-analysis",
+            "data-visualization",
+            "financial-charts",
+            "gpu",
+            "high-performance",
+            "open-source",
+            "scatter-plot",
+            "shaders",
+            "typescript",
+            "webgpu",
+            "wgsl"
+          ],
+          "created_at": "2026-01-17T00:52:00Z",
+          "updated_at": "2026-10-18T15:07:17Z",
+          "homepage": "https://chartgpu.io",
+          "license": "MIT",
+          "stars_change": 0,
+          "rank": 5,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "ChartGPU는 WebGPU 기반의 고성능 오픈소스 차트 라이브러리로, 대규모 데이터셋과 실시간 스트리밍 데이터 시각화에 최적화되어 있습니다. MIT 라이선스이며 npm 런타임 의존성이 없습니다.",
+            "features": [
+              "수백만 포인트 시계열 데이터 및 실시간 스트리밍 업데이트(appendData, 선택적 링 용량)",
+              "LTTB/min/max 샘플링 및 GPU 기반 소수점 처리, 다중 차트 대시보드에서 단일 GPUDevice 공유",
+              "2D 시리즈 및 cartesian3d(pointCloud3d, surface3d) 3D 시각화",
+              "줌, 팬, 다중 축 Y 스케일, 다크/라이트/커스텀 테마, 주석 기능"
+            ],
+            "use_cases": [
+              "금융 거래 데이터 실시간 모니터링 대시보드에서 촛대 차트 및 다중 지표 동시 표시",
+              "센서 데이터 분석 시스템에서 백만 개 이상의 시계열 포인트를 저지연으로 시각화"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 63일 전(2026-10-19)",
+              "공개 2026년"
+            ],
+            "cautions": "WebGPU 지원 브라우저 필요하며, 3개 이상 차트 사용 시 단일 GPUDevice 공유로 성능 최적화 권장",
+            "source": "ai",
+            "category": "데이터 분석"
+          }
+        }
+      ]
+    },
+    {
+      "name": "LLM·RAG",
+      "repos": [
+        {
+          "id": "Graphify-Labs/graphify",
+          "name": "graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+          "stars": 163207,
+          "forks": 15787,
+          "language": "Python",
+          "topics": [
+            "ai-agents",
+            "antigravity",
+            "ast",
+            "claude-code",
+            "code-analysis",
+            "code-search",
+            "codex",
+            "cursor",
+            "developer-tools",
+            "gemini",
+            "graphify",
+            "graphrag",
+            "knowledge-graph",
+            "leiden",
+            "llm",
+            "mcp",
+            "openclaw",
+            "rag",
+            "skills",
+            "tree-sitter"
+          ],
+          "created_at": "2026-04-03T15:49:07Z",
+          "updated_at": "2026-12-20T21:13:47Z",
+          "homepage": "graphify.com",
+          "license": "Apache-2.0",
+          "stars_change": 393,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "코드베이스, 문서, SQL 스키마, 설정, PDF를 쿼리 가능한 지식 그래프로 변환하는 도구입니다. Claude Code, Cursor, Codex, Gemini CLI에서 /graphify 명령으로 사용 가능하며, 로컬 AST 파싱으로 벡터 스토어 없이 결정론적 그래프를 구축합니다.",
+            "features": [
+              "Tree-sitter AST 기반 로컬 코드 파싱 (LLM 불필요, 기계 외부 전송 없음)",
+              "EXTRACTED/INFERRED 태그로 각 연결의 신뢰도 표시 (명시적 추출 vs 추론 구분)",
+              "벡터 임베딩 없는 실제 그래프 순회 (쿼리, 경로 추적, 개념 설명 가능)",
+              "FastAPI 등 대규모 코드베이스에서 0.497 recall@10 달성 (LLM 크레딧 0)"
+            ],
+            "use_cases": [
+              "대규모 코드베이스 의존성 추적 및 컴포넌트 연결 관계 파악",
+              "기술 문서와 코드 간 연관성 검색으로 온보딩 시간 단축",
+              "AI 코딩 에이전트에 세션 간 재사용 가능한 프로젝트 컨텍스트 제공"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "코드는 로컬에서 파싱되지만, 문서/PDF/이미지/비디오는 설정된 API 키 또는 어시스턴트 모델을 사용하므로 외부 API 의존성 확인 필요",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "headroomlabs-ai/headroom",
+          "name": "headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+          "stars": 82391,
+          "forks": 6544,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "anthropic",
+            "claude-code",
+            "compression",
+            "context-engineering",
+            "context-window",
+            "cursor",
+            "fastapi",
+            "langchain",
+            "llm",
+            "mcp",
+            "openai",
+            "prompt-engineering",
+            "proxy",
+            "python",
+            "rag",
+            "token-optimization",
+            "tokens",
+            "typescript"
+          ],
+          "created_at": "2026-01-07T19:58:51Z",
+          "updated_at": "2026-12-20T22:54:09Z",
+          "homepage": "https://docs.headroomlabs.ai/docs",
+          "license": "Apache-2.0",
+          "stars_change": 56,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "LLM에 도달하기 전에 도구 출력, 로그, 파일, RAG 청크를 압축하여 입력 토큰을 21~57% 감소시키는 라이브러리입니다. 코딩 에이전트에서 20%, JSON에서 60~95% 토큰 감소를 측정했으며, 압축은 로컬에서 실행되어 콘텐츠가 외부로 전송되지 않습니다.",
+            "features": [
+              "Python/TypeScript 라이브러리로 인라인 압축 (HEADROOMOFFLINE=1로 네트워크 없이 실행 가능)",
+              "FastAPI 프록시 (headroom proxy --port 8787)로 코드 변경 없이 모든 언어 지원",
+              "Claude Code, Codex, Cursor, Copilot, Aider 등 에이전트 래핑 (headroom wrap 명령)",
+              "MCP 서버로 headroom-compress, headroom-retrieve, headroom-stats 제공"
+            ],
+            "use_cases": [
+              "코딩 에이전트의 도구 출력 및 로그 압축으로 컨텍스트 윈도우 효율화",
+              "JSON 배열, 반복 로그 등 구조화된 데이터 90% 이상 압축으로 토큰 비용 절감",
+              "RAG 시스템에서 검색된 청크 압축으로 관련성 유지하며 토큰 사용량 감소"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "사용자 메시지는 기본적으로 압축되지 않으며, 압축 실행은 로컬이지만 외부 API 사용 시 해당 API의 이용 약관 확인 필요",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "virgiliojr94/book-to-skill",
+          "name": "book-to-skill",
+          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+          "stars": 40631,
+          "forks": 4371,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "book-to-skill",
+            "context-engineering",
+            "document-processing",
+            "edtech",
+            "knowledge-base",
+            "knowledge-management",
+            "llm",
+            "pdf-to-markdown",
+            "rag",
+            "self-study",
+            "study-tools"
+          ],
+          "created_at": "2026-05-01T02:09:39Z",
+          "updated_at": "2026-12-20T21:22:31Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 36,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "기술 서적, 문서, PDF를 구조화된 에이전트 스킬로 변환하여 GitHub Copilot CLI, Claude Code, Codex 등에서 참조 및 활용 가능하게 합니다. 프레임워크, 의사결정 규칙, 안티패턴을 추출하여 요약이 아닌 구조화된 지식을 제공합니다.",
+            "features": [
+              "파일/폴더 지정 또는 MCP를 통한 원격 검색으로 책 입력 (로컬 모드 또는 MCP 검색)",
+              "책을 프레임워크, 의사결정 규칙, 안티패턴, 장별 파일로 구조화된 스킬로 변환",
+              "생성된 스킬을 ~/.agents/skills/ 디렉토리에 저장하여 Copilot CLI, Codex, OpenCode, OpenClaw가 자동 발견",
+              "Claude Code, Hermes Agent, OpenClaw 등 여러 에이전트 플랫폼의 스킬 디렉토리 지원"
+            ],
+            "use_cases": [
+              "기술 서적을 에이전트가 필요할 때 특정 장을 로드하여 참조하는 온디맨드 지식 베이스로 활용",
+              "내부 문서(아키텍처 결정 기록, 런북, 온보딩 가이드)를 구조화된 스킬로 변환하여 팀 전체 접근성 향상"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "README에 답변 정확도 측정이 아직 없다고 명시되어 있으므로 생성된 스킬의 정확성 검증 필요",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "xerj-org/xerj",
+          "name": "xerj",
+          "url": "https://github.com/xerj-org/xerj",
+          "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+          "stars": 27900,
+          "forks": 1357,
+          "language": "Rust",
+          "topics": [
+            "agent-memory",
+            "ai-agents",
+            "bm25",
+            "claude-code",
+            "cli",
+            "code-search",
+            "cursor",
+            "database",
+            "elasticsearch",
+            "full-text-search",
+            "hybrid-search",
+            "jsonl",
+            "local-first",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "rag",
+            "rust",
+            "search-engine",
+            "vector-search"
+          ],
+          "created_at": "2026-06-30T04:32:45Z",
+          "updated_at": "2026-12-20T22:29:04Z",
+          "homepage": "https://xerj.org",
+          "license": "Apache-2.0",
+          "stars_change": 234,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Rust 바이너리 하나로 코드, 문서, 로그, JSONL/CSV, PDF를 BM25 전문 검색, 벡터 검색, 하이브리드 검색으로 인덱싱하는 AI 네이티브 검색 엔진입니다. Elasticsearch 호환 API와 MCP 서버를 제공하며, XERJ Query-1.5 모델로 사실 기반 질의를 처리합니다.",
+            "features": [
+              "XERJ Query-1.5 모델: 질문을 사실 기반 프로그램으로 변환하여 처리 (298개 질문 테스트에서 Query-1 대비 오류 47→13개 감소)",
+              "BM25 전문 검색, 벡터 검색, 하이브리드 검색으로 코드/문서/로그/JSONL/CSV/PDF 인덱싱",
+              "Elasticsearch 호환 API로 Claude Code, Cursor 등 MCP 클라이언트 지원",
+              "로컬 우선 검색 엔진으로 폴더 자동 인덱싱, 그렙 대신 정확한 코드 구절 추출"
+            ],
+            "use_cases": [
+              "오픈소스 저장소를 자동 인덱싱하여 에이전트가 전체 파일 읽기 대신 필요한 코드 구절만 추출 (1.06M 토큰 → 필요 부분만)",
+              "내부 로그, 문서, 설정을 통합 인덱싱하여 에이전트의 컨텍스트 윈도우 효율화"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "모델은 바이너리 번들로 배포되며 학습/평가 데이터는 공개되지 않음; 기부 기반 개발 모델이므로 지속성 확인 필요",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "rocketride-org/rocketride-server",
+          "name": "rocketride-server",
+          "url": "https://github.com/rocketride-org/rocketride-server",
+          "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+          "stars": 19831,
+          "forks": 8532,
+          "language": "Python",
+          "topics": [
+            "agent-framework",
+            "agent-harness",
+            "agent-orchestration",
+            "agentic-ai",
+            "ai-agents",
+            "ai-observability",
+            "cpp",
+            "document-processing",
+            "llm",
+            "llmops",
+            "mcp",
+            "mcp-server",
+            "meta-harness",
+            "model-context-protocol",
+            "open-source",
+            "rag",
+            "self-hosted",
+            "visual-programming",
+            "vscode-extension",
+            "workflow-engine"
+          ],
+          "created_at": "2026-02-11T17:02:53Z",
+          "updated_at": "2026-12-20T22:40:12Z",
+          "homepage": "https://rocketride.ai",
+          "license": "MIT",
+          "stars_change": 0,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "C++ 기반 엔터프라이즈급 런타임을 갖춘 오픈소스 AI 메타 하네스로, 프로덕션 규모의 내구성 있는 에이전트를 구축, 테스트, 배포합니다. MCP, CLI, IDE 확장, SDK를 통해 모든 모델과 도구를 지원합니다.",
+            "features": [
+              "C++ 기반 고처리량 엔진으로 파이프라인을 별도 엔진 프로세스에서 실행",
+              "VS Code 확장, Docker, RocketRide Cloud에서 로컬/자체 호스팅/클라우드 실행 지원 (.pipe 파일 형식 통일)",
+              "MCP를 통한 코딩 에이전트 연동 (Claude Code, Cursor, VS Code 등)",
+              "pytest 가이드, 디버깅, 버전 관리 등 테스트 및 관찰성 지원"
+            ],
+            "use_cases": [
+              "다중 에이전트 시스템을 하나의 파이프라인으로 구축하여 에이전트 간 핸드오프 관리",
+              "프로덕션 환경에서 AI 기능 배포 시 엔진의 고처리량 C++ 런타임으로 안정성 확보"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "엔진 중단 후 재개 또는 사람의 일시 중지 기능은 아직 미지원이며, 웹훅은 재시도 없이 단일 요청-응답만 지원",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "ConardLi/garden-skills",
+          "name": "garden-skills",
+          "url": "https://github.com/ConardLi/garden-skills",
+          "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+          "stars": 16995,
+          "forks": 1878,
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "claude",
+            "gpt-image-2",
+            "rag",
+            "skills",
+            "web-design"
+          ],
+          "created_at": "2026-04-21T11:56:17Z",
+          "updated_at": "2026-12-13T17:20:38Z",
+          "homepage": "https://github.com/ConardLi/garden-skills",
+          "license": "MIT",
+          "stars_change": 29,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Claude Code, Cursor, Codex 등 AI 코딩 에이전트용 프로덕션 준비 완료 스킬 모음으로, 웹 디자인, 모션 그래픽, 다이어그램, 사운드 생성 등을 포함합니다.",
+            "features": [
+              "motion-showreel: 결정론적 render(t) 파이프라인으로 MP4 생성 (5~60초 쇼릴, 최대 20분 장편 지원, 프레임 단위 캡처)",
+              "motion-showreel: 단일 오디오/영상 타임라인으로 음악 합성(내장 신스 또는 Tone.js), 사용자 트랙 편집, 음성 타이밍 자동 동기화",
+              "motion-showreel: 43가지 스타일 라이브러리 (스위스 에디토리얼, 잉크 워시, 리소그래프, 신스웨이브, 소프트 3D 등)",
+              "motion-showreel: 기술 검수 분리 (크기, fps, 지속시간, 프레임 수, 검은 프레임, 음량, 루프 심 결정론성 검증)"
+            ],
+            "use_cases": [
+              "제품 영상, UI 모션, 키네틱 타이포그래피, 로고/타이틀 시퀀스를 결정론적 렌더링으로 재현 가능하게 생성",
+              "사용자 스크립트 또는 녹음을 기반으로 음성 타이밍에 맞춘 영상 편집으로 설명 영상 자동 제작"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 7일 전(2026-12-14)",
+              "공개 2026년"
+            ],
+            "cautions": "README에 구체적인 라이선스, 외부 API 의존성, 유료 기능 정보가 명시되지 않음",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "NVIDIA/skills",
+          "name": "skills",
+          "url": "https://github.com/NVIDIA/skills",
+          "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+          "stars": 4563,
+          "forks": 643,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "agentic-ai",
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "cuda",
+            "developer-tools",
+            "llm",
+            "omniverse",
+            "physical-ai",
+            "rag",
+            "robotics",
+            "simulation"
+          ],
+          "created_at": "2026-02-25T21:54:05Z",
+          "updated_at": "2026-12-19T04:57:20Z",
+          "homepage": "https://docs.nvidia.com/skills",
+          "license": "Apache-2.0",
+          "stars_change": 24,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Claude Code, Codex 등 코딩 에이전트에 설치 가능한 NVIDIA 공식 검증 에이전트 스킬 및 플러그인으로, Physical AI, 로봇공학, 시뮬레이션, CUDA, RAG 워크플로우를 지원합니다.",
+            "features": [
+              "Physical AI, 로봇공학, 시뮬레이션, CUDA-X 라이브러리, RAG, AI 블루프린트용 스킬 제공",
+              "플러그인은 제품 스킬과 로컬 MCP 서버를 번들로 제공하여 Claude Code, Codex, Cursor 등에 단일 설치",
+              "모든 스킬과 NVIDIA 검증 플러그인은 배포 전 서명, 스캔, 평가 수행",
+              "npx skills list로 설치된 스킬 확인, npx skills check로 업데이트 확인 및 제거된/통합된 스킬 감지"
+            ],
+            "use_cases": [
+              "NVIDIA Omniverse, CUDA 라이브러리를 활용한 시뮬레이션 및 물리 AI 워크플로우를 에이전트에서 직접 실행",
+              "RAG 및 AI 블루프린트 스킬로 NVIDIA 제품 기반 검색 증강 생성 구현"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "스킬은 각 제품 저장소에서 유지되며 일일 자동 동기화되므로, 최신 버전 확인을 위해 정기적으로 npx skills check 실행 필요",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "yilewang/llm-for-zotero",
+          "name": "llm-for-zotero",
+          "url": "https://github.com/yilewang/llm-for-zotero",
+          "description": "An open-source research agent system for your Zotero library.",
+          "stars": 3783,
+          "forks": 231,
+          "language": "TypeScript",
+          "topics": [
+            "academic-paper",
+            "codex",
+            "literature-analysis",
+            "llm-agent",
+            "mcp",
+            "rag",
+            "research-tool",
+            "zotero",
+            "zotero-plugin"
+          ],
+          "created_at": "2026-01-29T00:13:12Z",
+          "updated_at": "2026-12-20T17:37:31Z",
+          "homepage": "https://yilewang.github.io/llm-for-zotero",
+          "license": "AGPL-3.0",
+          "stars_change": 7,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Zotero 라이브러리용 오픈소스 연구 에이전트 시스템으로, LLM을 Zotero 리더에 통합하여 논문 질의, 요약, 그림 검사, 출처 비교를 라이브러리 내에서 수행합니다.",
+            "features": [
+              "Zotero 내 현재 PDF, 선택 텍스트, 그림, 스크린샷, 업로드 문서와 직접 채팅",
+              "인용과 함께 근거 있는 답변 제공 (출처 구절로 점프 가능)",
+              "여러 논문 비교 또는 외부 파일을 추가 컨텍스트로 활용",
+              "에이전트 모드로 라이브러리 전체 읽기, 검색, 태깅, 메타데이터, 임포트, 노트 편집, 조직 워크플로우 지원"
+            ],
+            "use_cases": [
+              "논문 읽기 중 특정 개념이나 방법론에 대해 즉시 질의하고 인용 출처로 검증",
+              "여러 논문을 비교 분석하여 문헌 리뷰 작성 시 근거 제시",
+              "에이전트 모드로 Zotero 라이브러리 전체를 자동 태깅, 메타데이터 정리, 노트 생성"
+            ],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "Codex App Server는 ChatGPT Plus 사용자용 권장 경로이며, Claude Code 모드는 별도 로그인 필요; Tavily 웹 검색은 외부 API 의존",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "WenyuChiou/awesome-agentic-ai-zh",
+          "name": "awesome-agentic-ai-zh",
+          "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+          "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
+          "stars": 9313,
+          "forks": 1145,
+          "language": "Python",
+          "topics": [
+            "agentic-ai",
+            "agentic-workflows",
+            "ai-agent",
+            "ai-agents",
+            "awesome-list",
+            "chinese-llm",
+            "claude-code",
+            "claude-skills",
+            "cli",
+            "learning-roadmap",
+            "llm",
+            "llm-agents",
+            "mcp",
+            "model-context-protocol",
+            "multi-agent-systems",
+            "prompt-engineering",
+            "rag",
+            "trilingual",
+            "tutorial"
+          ],
+          "created_at": "2026-05-04T22:18:51Z",
+          "updated_at": "2026-12-20T14:15:32Z",
+          "homepage": "https://wenyuchiou.github.io/awesome-agentic-ai-zh/",
+          "license": "MIT",
+          "stars_change": 6,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "LLM 기초부터 멀티 에이전트 시스템까지 AI 에이전트 학습 로드맵으로, 240개 이상의 큐레이션된 자료와 실습 예제를 삼언어(繁中/English/简中)로 제공합니다.",
+            "features": [
+              "Stage 0~8 단계별 학습 경로 (기초 준비 → 프롬프트 설계 → 도구 사용 → 워크플로우 → Claude Code 생태 → 메모리/RAG → 휴먼인더루프)",
+              "Track A(기성 앱 사용)와 Track B(에이전트 직접 구축) 두 가지 학습 경로 제공",
+              "각 단계별 실습 예제 (날씨 조회, 기록 정리, 비교 도구 등) 및 자체 검사 항목",
+              "Claude Code, Cursor, Codex, Hermes Agent, Meta Muse, Grok Bot 등 도구별 설정 가이드"
+            ],
+            "use_cases": [
+              "행정 업무에서 AI 에이전트를 활용한 자동화 (회의 기록 → 待辦 목록, 보고서 작성)",
+              "문헌 리뷰 시 에이전트로 숫자와 출처 추출하여 원문 대조 검증",
+              "내부 문서(런북, 온보딩 가이드)를 RAG 기반 에이전트 스킬로 변환하여 팀 접근성 향상"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "학습 로드맥이지만 실제 프로덕션 배포 시 각 도구의 라이선스, API 비용, 보안 정책 별도 확인 필요",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "KnockOutEZ/wigolo",
+          "name": "wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo",
+          "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+          "stars": 5733,
+          "forks": 496,
+          "language": "TypeScript",
+          "topics": [
+            "agent",
+            "ai",
+            "ai-agent",
+            "claude",
+            "developer-tools",
+            "exa-alternative",
+            "firecrawl-alternative",
+            "local-first",
+            "mcp",
+            "mcp-server",
+            "metasearch",
+            "model-context-protocol",
+            "privacy",
+            "rag",
+            "search",
+            "search-engine",
+            "tavily-alternative",
+            "web-crawler",
+            "web-scraping",
+            "web-search"
+          ],
+          "created_at": "2026-04-12T15:04:11Z",
+          "updated_at": "2026-12-20T10:46:44Z",
+          "homepage": "https://wigolo.app",
+          "license": "NOASSERTION",
+          "stars_change": 6,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "AI 코딩 에이전트용 로컬 우선 웹 인텔리전스 도구로, API 키 없이 검색, 페치, 크롤, 추출, 캐싱, 유사 검색을 MCP 서버로 제공합니다. 모든 데이터는 ~/.wigolo/에 로컬 저장되며 쿼리당 비용이 없습니다.",
+            "features": [
+              "검색, 페치, 크롤, 추출, 캐싱, 유사 검색은 API 키 불필요 (로컬 실행)",
+              "research, agent, search format=answer는 LLM으로 인용 포함 종합 답변 생성 (무료 Gemini 키 또는 로컬 모델 지원)",
+              "MCP 서버로 Claude Code, Cursor, Codex, Gemini CLI, OpenCode, VS Code, Windsurf, Zed, Antigravity 지원",
+              "각 검색 결과에 제목, URL, 스니펫, 점수 포함; read: N으로 상위 N개 페이지 읽기 및 증거 추출 (인용 ID 포함)"
+            ],
+            "use_cases": [
+              "에이전트가 웹 검색 결과를 근거 있는 답변으로 종합하여 보고서 작성 시 출처 명시",
+              "로컬 캐시로 반복 검색 시 API 비용 없이 빠른 응답 제공",
+              "RAG 시스템에서 웹 콘텐츠를 동적으로 검색하여 최신 정보 포함"
+            ],
+            "facts": [
+              "라이선스 표준 외(저장소에서 확인 필요)",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "research, agent, search format=answer 기능은 외부 LLM 또는 로컬 모델 필요 (Gemini, OpenAI, Groq, Ollama 지원); 로컬 모드에서도 WIGOLOLLMPROVIDER 설정 필요",
+            "source": "ai",
+            "category": "LLM·RAG"
+          }
+        }
+      ]
+    },
+    {
+      "name": "문서·보고서 자동화",
+      "repos": [
+        {
+          "id": "virgiliojr94/book-to-skill",
+          "name": "book-to-skill",
+          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+          "stars": 40631,
+          "forks": 4371,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "book-to-skill",
+            "context-engineering",
+            "document-processing",
+            "edtech",
+            "knowledge-base",
+            "knowledge-management",
+            "llm",
+            "pdf-to-markdown",
+            "rag",
+            "self-study",
+            "study-tools"
+          ],
+          "created_at": "2026-05-01T02:09:39Z",
+          "updated_at": "2026-12-20T21:22:31Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 36,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "기술 서적과 문서를 AI 에이전트가 사용 가능한 구조화된 스킬로 변환하는 도구입니다. GitHub Copilot CLI, Claude Code, Codex 등 다양한 에이전트 환경에서 즉시 활용할 수 있습니다.",
+            "features": [
+              "PDF/폴더 입력을 구조화된 에이전트 스킬로 변환 (프레임워크, 의사결정 규칙, 안티패턴, 장별 파일 생성)",
+              "MCP 기반 원격 검색 지원 (예: 'Pro Git' 도서 검색)",
+              "크로스 에이전트 스킬 디렉토리(~/.agents/skills/)에 자동 배포 - Copilot CLI, Amp, Codex, OpenCode, OpenClaw 네이티브 지원",
+              "내부 문서(아키텍처 결정 기록, 런북, 온보딩 가이드) 등 구조화된 산문 입력 지원"
+            ],
+            "use_cases": [
+              "기술 서적을 에이전트 기반 학습 자료로 변환하여 필요시 특정 장 내용 즉시 참조",
+              "내부 아키텍처 문서와 운영 가이드를 에이전트 스킬화하여 팀 전체가 일관된 정보 접근",
+              "복잡한 기술 문서를 구조화하여 AI 에이전트의 환각 방지 및 정확도 향상"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "답변 정확도 측정이 아직 구현되지 않았으므로 도입 전 생성된 스킬의 품질 검증 필요",
+            "source": "ai",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "storytold/pdfcraft",
+          "name": "pdfcraft",
+          "url": "https://github.com/storytold/pdfcraft",
+          "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+          "stars": 24077,
+          "forks": 8149,
+          "language": "Rust",
+          "topics": [
+            "document-processing",
+            "documents",
+            "pdf",
+            "pdf-generation",
+            "pdf-processing",
+            "pdf-tools",
+            "pdf-viewer",
+            "rust"
+          ],
+          "created_at": "2026-09-30T13:39:37Z",
+          "updated_at": "2026-12-20T23:11:44Z",
+          "homepage": "https://getartcraft.com/apps/pdfcraft",
+          "license": "Apache-2.0",
+          "stars_change": 88,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Rust로 처음부터 작성된 오픈소스 PDF 리더 및 에디터입니다. macOS, Windows, Linux, FreeBSD 및 웹에서 PDF를 읽고, 정렬하고, 결합하고, 분할하고, 보안 처리할 수 있습니다.",
+            "features": [
+              "고급 텍스트 렌더링: 커닝, 리거처, 우측-좌측 및 복잡한 스크립트, 수직 CJK, 색상 이모지, 음영, 혼합 모드, 소프트 마스크 지원",
+              "손상된 PDF 자동 복구 - xref와 헤더 생성 불일치 시 전체 재작성으로 참조 유지",
+              "원자적 쓰기와 깊은 실행 취소 - 실수로 종료해도 데이터 손실 없음",
+              "문서 검색 및 텍스트 선택 - 열, 우측-좌측 실행, CJK에서도 올바른 읽기 순서 유지"
+            ],
+            "use_cases": [
+              "국제 기술 문서(다국어, 수직 텍스트 포함)를 정확하게 렌더링하여 보고서 작성 시 참조",
+              "손상된 스캔 PDF를 자동 복구하여 아카이빙 및 문서 관리 프로세스 안정화",
+              "대용량 문서를 두 페이지 보기로 열어 장시간 검토 작업 시 눈 피로 감소"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "라이선스 정보가 발췌에 명시되지 않았으므로 도입 전 라이선스 확인 필요",
+            "source": "ai",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "rocketride-org/rocketride-server",
+          "name": "rocketride-server",
+          "url": "https://github.com/rocketride-org/rocketride-server",
+          "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+          "stars": 19831,
+          "forks": 8532,
+          "language": "Python",
+          "topics": [
+            "agent-framework",
+            "agent-harness",
+            "agent-orchestration",
+            "agentic-ai",
+            "ai-agents",
+            "ai-observability",
+            "cpp",
+            "document-processing",
+            "llm",
+            "llmops",
+            "mcp",
+            "mcp-server",
+            "meta-harness",
+            "model-context-protocol",
+            "open-source",
+            "rag",
+            "self-hosted",
+            "visual-programming",
+            "vscode-extension",
+            "workflow-engine"
+          ],
+          "created_at": "2026-02-11T17:02:53Z",
+          "updated_at": "2026-12-20T22:40:12Z",
+          "homepage": "https://rocketride.ai",
+          "license": "MIT",
+          "stars_change": 0,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "C++ 기반 엔터프라이즈급 런타임을 갖춘 오픈소스 AI 메타 하네스로, 프로덕션 규모의 내구성 있는 AI 에이전트를 구축, 테스트, 배포합니다. MCP, CLI, IDE 확장을 통해 에이전트와 멀티 에이전트 시스템을 관리합니다.",
+            "features": [
+              "MCP 기반 코딩 에이전트 연동 (Claude Code, Cursor, VS Code 등 클라이언트 지원)",
+              "Python 3.10+ CLI 환경에서 에이전트 실행 - 로그인 시 ROCKETRIDEURI, ROCKETRIDEAPIKEY를 .env에 저장",
+              "VS Code 확장을 통한 IDE 통합 - 로컬, 자체 호스팅, RocketRide Cloud 중 선택 가능한 엔진 배포",
+              "파이프라인 포맷 호환성 - 로컬, 자체 호스팅, 클라우드에서 동일한 .pipe 파일 사용 가능"
+            ],
+            "use_cases": [
+              "복잡한 문서 처리 워크플로우를 에이전트 파이프라인으로 구성하여 자동화",
+              "내부 도구와 API를 MCP로 연결하여 에이전트가 기존 시스템과 통합된 작업 수행",
+              "pytest 기반 테스트와 디버깅으로 프로덕션 배포 전 에이전트 동작 검증"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "엔진 중단 후 재개 및 사람의 개입을 위한 일시 중지 기능이 아직 미구현 상태",
+            "source": "ai",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "run-llama/liteparse",
+          "name": "liteparse",
+          "url": "https://github.com/run-llama/liteparse",
+          "description": "A fast, helpful, and open-source document parser",
+          "stars": 13766,
+          "forks": 986,
+          "language": "Rust",
+          "topics": [
+            "document-ocr",
+            "document-processing",
+            "ocr",
+            "ocr-recognition",
+            "pdf",
+            "pdf-parser",
+            "text-extraction"
+          ],
+          "created_at": "2026-02-09T22:16:30Z",
+          "updated_at": "2026-12-20T08:00:09Z",
+          "homepage": "https://developers.llamaindex.ai/liteparse/",
+          "license": "Apache-2.0",
+          "stars_change": 7,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Rust로 작성된 경량 오픈소스 PDF 파서로, 클라우드 의존 없이 로컬에서 빠른 공간 텍스트 파싱을 제공합니다. 복잡한 문서는 LlamaParse 클라우드 서비스로 라우팅 가능합니다.",
+            "features": [
+              "고속 텍스트 파싱: PDFium 기반 공간 텍스트 파싱, 페이지당 약 2-5ms 처리",
+              "유연한 OCR 시스템 - Tesseract 내장(별도 설정 불필요), OCRia-nano 선택 가능(라인 감지기, 스크립트 라우터, 4개 h=48 인식기, 다중모달 LayoutNet 포함)",
+              "복잡도 감지 - 문서가 OCR이나 고급 파싱이 필요한지 저비용으로 사전 확인하여 라우팅 또는 비용 추정",
+              "스크린샷 생성 - LLM 에이전트용 고품질 페이지 스크린샷 생성"
+            ],
+            "use_cases": [
+              "과학 논문과 기술 문서의 테이블, 수식, 레이아웃을 보존하며 마크다운으로 변환",
+              "스캔 PDF와 이미지 기반 문서를 OCR 처리하여 검색 가능한 텍스트로 변환",
+              "문서 복잡도를 사전 판단하여 로컬 처리 또는 클라우드 서비스로 효율적 라우팅"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 1일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "스캔된 페이지의 수식 인식은 아직 미지원(oldscansmath = 0.0%)이므로 수식 밀집 문서 처리 시 주의 필요",
+            "source": "ai",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "OpenSenseNova/SenseNova-Skills",
+          "name": "SenseNova-Skills",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Skills",
+          "description": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
+          "stars": 6113,
+          "forks": 448,
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "agent-skills",
+            "ai-agents",
+            "ai-assistant",
+            "data-analysis",
+            "document-processing",
+            "office-automation",
+            "presentation-slides"
+          ],
+          "created_at": "2026-04-14T06:21:51Z",
+          "updated_at": "2026-12-15T07:35:35Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 3,
+          "rank": 5,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "OpenClaw, Hermes Agent 등 에이전트 런타임에 직접 연동되는 모듈식 SenseNova 스킬로, 이미지 생성, PPT 생성, Excel 분석, 비디오 제작 등 사무 자동화 기능을 제공합니다.",
+            "features": [
+              "슬라이드 덱(PPT) 생성 - 다중 파일 분석 기반 프레젠테이션 자동 생성",
+              "Excel 데이터 분석 - 데이터 정제 및 분석 기능",
+              "이미지 생성 및 시각화 - SenseNova U1.5 모델 기반 이미지 생성 및 편집",
+              "코드 기반 비디오 생성 - MP4 생성, 음성 포함, 프레임 검토 및 출력 검증"
+            ],
+            "use_cases": [
+              "복잡한 데이터와 보고서를 인포그래픽으로 압축하여 경영진 보고 자료 작성",
+              "다중 소스 문서를 분석하여 자동으로 프레젠테이션 슬라이드 생성",
+              "팀 협업 및 프로젝트 추적을 에이전트 기반으로 자동화"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 6일 전(2026-12-15)",
+              "공개 2026년"
+            ],
+            "cautions": "Raccoon 클라우드 서비스 이용 시 엔터프라이즈급 보안이 적용되며, 로컬 환경 변수 및 API 키 설정이 필요",
+            "source": "ai",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "shadcn-labs/pdfcn",
+          "name": "pdfcn",
+          "url": "https://github.com/shadcn-labs/pdfcn",
+          "description": "Beautiful pdf components, built on Takumi and Forme. 100% Free, Zero config, one command setup.",
+          "stars": 3263,
+          "forks": 156,
+          "language": "TypeScript",
+          "topics": [
+            "forme",
+            "html-to-pdf",
+            "jsx",
+            "pdf",
+            "pdf-generation",
+            "pdf-generator",
+            "react",
+            "rust",
+            "shadcn",
+            "takumi",
+            "typescript",
+            "wasm"
+          ],
+          "created_at": "2026-08-11T11:55:41Z",
+          "updated_at": "2026-12-18T20:38:42Z",
+          "homepage": "https://pdfcn.dev",
+          "license": "MIT",
+          "stars_change": 2,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "React 기반 재사용 가능한 PDF 컴포넌트 라이브러리로, Takumi 또는 Forme 렌더링 엔진을 사용하여 PDF를 생성합니다. 설정 없이 즉시 사용 가능하며 shadcn/ui 호환입니다.",
+            "features": [
+              "두 가지 렌더링 기반 지원 - Takumi 또는 Forme로 PDF 생성",
+              "제로 설정 - 합리적인 기본값으로 즉시 작동",
+              "shadcn/ui 호환 - 동일한 레지스트리 형식 및 CLI 워크플로우 사용",
+              "테이블, 양식, 차트, 송장, 보고서 등 다양한 컴포넌트 및 블록 제공"
+            ],
+            "use_cases": [
+              "React 컴포넌트로 송장, 보고서, 계약서 등 비즈니스 문서 자동 생성",
+              "데이터 기반 테이블과 차트를 포함한 PDF 보고서 동적 생성",
+              "기존 shadcn/ui 프로젝트에 PDF 생성 기능 추가"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "보안 취약점은 공개 이슈로 보고하지 말고 SECURITY.md를 통해 비공개로 보고해야 함",
+            "source": "ai",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "wxyhgk/retain-pdf",
+          "name": "retain-pdf",
+          "url": "https://github.com/wxyhgk/retain-pdf",
+          "description": "在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档",
+          "stars": 2795,
+          "forks": 306,
+          "language": "Python",
+          "topics": [
+            "document-ai",
+            "document-processing",
+            "layout-preserving",
+            "ocr",
+            "pdf",
+            "scientific-papers",
+            "translation",
+            "typst"
+          ],
+          "created_at": "2026-03-29T10:55:41Z",
+          "updated_at": "2026-12-11T11:30:14Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 2,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "PDF의 레이아웃, 수식, 구조를 보존하면서 번역하는 도구로, 과학 논문과 기술 문서 번역에 특화되어 있습니다. 데스크톱, Docker, 웹 환경에서 사용 가능합니다.",
+            "features": [
+              "원문과 번역문 대조 읽기 - 원본 PDF와 번역 PDF를 동일 페이지에 나란히 표시",
+              "마크다운 읽기 - PDF와 마크다운을 동시 화면에서 읽으며 수식과 이미지 보존",
+              "도서관 기능 - 논문, 도서, 스캔 문서를 한 곳에서 관리하며 번역 상태, 컬렉션, 수집 현황 확인",
+              "SCI 논문, 스캔 PDF, 도서 교재 등 다양한 문서 유형 지원"
+            ],
+            "use_cases": [
+              "국제 학술지 논문을 번역하면서 원문의 공식, 그래프, 인용 위치 확인",
+              "스캔된 기술 문서나 교과서를 번역하여 내부 지식 자산화",
+              "번역된 과학 논문을 마크다운으로 변환하여 연구 데이터베이스에 통합"
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 10일 전(2026-12-11)",
+              "공개 2026년"
+            ],
+            "cautions": "Windows 실행 시 '보호된 PC' 경고가 나타나면 '추가 정보' → '실행' 클릭 필요하며, Docker 배포 시 추가 설정 확인 필요",
+            "source": "ai",
+            "category": "문서·보고서 자동화"
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "methodology": "2026-01-01 이후 만들어진 저장소 중 스타 2,000개 이상만 분야별 최대 10개(모자라면 스타 순으로 최소 5개). 그중 절반은 누적 스타 상위, 나머지는 직전 수집일 대비 스타 증가 상위(비교 자료 없으면 누적 인기 보충). 설명은 README 발췌를 근거로 Claude가 한국어로 요약(키가 없으면 README 원문 발췌)."
+}
