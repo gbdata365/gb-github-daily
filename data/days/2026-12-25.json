@@ -1,0 +1,3238 @@
+{
+  "date": "2026-12-25",
+  "baseline_date": "2026-12-24",
+  "limit_per_category": 10,
+  "created_after": "2026-01-01",
+  "categories": [
+    {
+      "name": "AI 에이전트",
+      "repos": [
+        {
+          "id": "affaan-m/ECC",
+          "name": "ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "stars": 328098,
+          "forks": 47832,
+          "language": "JavaScript",
+          "topics": [
+            "ai-agents",
+            "anthropic",
+            "claude",
+            "claude-code",
+            "developer-tools",
+            "llm",
+            "mcp",
+            "productivity"
+          ],
+          "created_at": "2026-01-18T00:51:51Z",
+          "updated_at": "2026-12-23T12:51:01Z",
+          "homepage": "https://ecc.tools",
+          "license": "MIT",
+          "stars_change": 629,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "features": [
+              "Install Node.js 18 or newer, Git, and Claude Code.",
+              "Open PowerShell from the Windows Start menu.",
+              "Confirm that each prerequisite is available",
+              "Run the guided installer",
+              "For a typical personal setup, choose Global user, choose Standard hooks, and confirm."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-23)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "deepseek-ai/deepseek-harness",
+          "name": "deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "description": "DeepSeek Harness: Everything is a Plugin.",
+          "stars": 299823,
+          "forks": 37797,
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "cordis",
+            "dsh",
+            "dsh-plugin"
+          ],
+          "created_at": "2026-08-13T11:56:32Z",
+          "updated_at": "2026-12-23T13:48:56Z",
+          "homepage": "https://deepseek.com/harness",
+          "license": "MIT",
+          "stars_change": 545,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "DeepSeek Harness: Everything is a Plugin.",
+            "features": [],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-23)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 기능 목록을 찾지 못함 — 저장소에서 직접 확인 필요.",
+            "source": "metadata",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "DietrichGebert/ponytail",
+          "name": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "stars": 219292,
+          "forks": 12985,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "claude-code-plugin",
+            "cursor-rules",
+            "developer-tools",
+            "llm",
+            "prompt-engineering",
+            "yagni"
+          ],
+          "created_at": "2026-06-12T00:52:37Z",
+          "updated_at": "2026-12-14T17:44:57Z",
+          "homepage": "https://ponytail.dev",
+          "license": "MIT",
+          "stars_change": 462,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "features": [],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 10일 전(2026-12-15)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 기능 목록을 찾지 못함 — 저장소에서 직접 확인 필요.",
+            "source": "metadata",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "stablyai/orca",
+          "name": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 210682,
+          "forks": 13673,
+          "language": "TypeScript",
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "created_at": "2026-03-17T03:28:57Z",
+          "updated_at": "2026-12-24T23:19:17Z",
+          "homepage": "https://orca.dev",
+          "license": "MIT",
+          "stars_change": 2994,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+            "features": [
+              "Bot Schedules &amp; Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
+              "Bot Memory in Markdown: a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit.",
+              "Drag Files to Agents: drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
+              "Jump Anywhere: one shortcut jumps to any workspace or tab across every repo and host.",
+              "Rich Previews: open images, PDFs, and Markdown right in the workspace, next to the agent that made them."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "Graphify-Labs/graphify",
+          "name": "graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+          "stars": 164670,
+          "forks": 15912,
+          "language": "Python",
+          "topics": [
+            "ai-agents",
+            "antigravity",
+            "ast",
+            "claude-code",
+            "code-analysis",
+            "code-search",
+            "codex",
+            "cursor",
+            "developer-tools",
+            "gemini",
+            "graphify",
+            "graphrag",
+            "knowledge-graph",
+            "leiden",
+            "llm",
+            "mcp",
+            "openclaw",
+            "rag",
+            "skills",
+            "tree-sitter"
+          ],
+          "created_at": "2026-04-03T15:49:07Z",
+          "updated_at": "2026-12-23T23:33:17Z",
+          "homepage": "graphify.com",
+          "license": "Apache-2.0",
+          "stars_change": 305,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "features": [
+              "Code maps for free, fully local. Code is parsed with tree-sitter AST: deterministic, no LLM, nothing leaves your machine. (Docs, PDFs, images and video use your assistant's model, or a configured API key, for a semantic ",
+              "Every edge is explained. Each connection is tagged EXTRACTED (explicit in the source) or INFERRED (resolved by graphify), so you can tell what was read directly from what was inferred.",
+              "Not a vector index. No embeddings, no vector store: a real graph you traverse. Ask a question, trace the path between two things, or explain one concept."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "BaaRai/ARTEX",
+          "name": "ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "stars": 51635,
+          "forks": 18628,
+          "language": "Go",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "artex",
+            "autonomous-agents",
+            "bug-bounty",
+            "docker",
+            "golang",
+            "linux",
+            "llm",
+            "mcp",
+            "nextjs",
+            "penetration-testing",
+            "pentest",
+            "postgresql",
+            "rea",
+            "red-team",
+            "security",
+            "security-automation",
+            "sqlite",
+            "typescript"
+          ],
+          "created_at": "2026-10-08T21:14:39Z",
+          "updated_at": "2026-12-24T22:51:24Z",
+          "homepage": "",
+          "license": "AGPL-3.0",
+          "stars_change": 880,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+            "features": [
+              "It explores, it doesn't chat. Goal decomposition, intent dispatch, worker execution and write-back form a closed loop that keeps advancing until the goal is proven.",
+              "Two graphs, one audit trail. The shared asset graph says what exists; the per-task exploration graph says what was tried, what it produced, and why. Anchors link the two.",
+              "Findings with evidence. A recording MITM proxy and a browser extension capture real traffic; findings, evidence quotes and retests are tied to the exact request/response.",
+              "Autonomy with brakes. Human-in-the-loop approvals, argv-prefix rules, scope/deny gates, token and turn budgets, a target noise governor, and prompt-injection framing on tool output.",
+              "Self-hosted and model-agnostic. One Go binary with the Next.js UI embedded, PostgreSQL, your own Anthropic/OpenAI-compatible endpoint, or a local Ollama."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "wrong-nebula/sculta",
+          "name": "sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 37516,
+          "forks": 2890,
+          "language": "Rust",
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf",
+            "mcp",
+            "rust",
+            "step"
+          ],
+          "created_at": "2026-12-02T18:09:07Z",
+          "updated_at": "2026-12-24T04:58:10Z",
+          "homepage": "",
+          "license": "GPL-3.0",
+          "stars_change": 695,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+            "features": [
+              "Declarative Sculta-Pipe Language: Chain primitives and ops cleanly (box | bevel | shell | cut) with semantic selectors (vertical, toprim, bottomrim, outerrim, top, sides), comparisons, conditionals, comprehension filters",
+              "Fast, Watertight Pure-Rust Kernel: Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH4-accelerated localized booleans with reusable split buffers, compact triangle welding, certified op",
+              "Declarative assert Spatial & Kinematic Contracts, Feature Queries & Deterministic Lint: Relational placement (| on(base), | align(axis, min|center|max, val)), inline assert [, \"msg\"] contracts (== != >=, auto-rolling bac",
+              "Zero-GPU Rendering & Blueprints: Built-in 4-view (quad) or single-view (front|back|right|left|top|iso) studio PNG renderer with incremental scene/preview invalidation, cached per-part normals/topology/draw commands, fast",
+              "Universal 3D & 2D↔3D Format Converter, Import & Export: Pure-Rust, zero-new-dependency import and conversion across 20 formats: .glb, .gltf (embedded data URIs & external .bin), .obj (multi-part o/g), .stl (binary & ASCI"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 GPL-3.0",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "heygen-com/hyperframes",
+          "name": "hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "stars": 113412,
+          "forks": 10711,
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai",
+            "ai-agents",
+            "ai-video",
+            "ai-video-editor",
+            "animation",
+            "claude-code",
+            "ffmpeg",
+            "gsap",
+            "html",
+            "html-to-video",
+            "mcp",
+            "motion-graphics",
+            "puppeteer",
+            "remotion-alternative",
+            "rendering",
+            "typescript",
+            "video-editing",
+            "video-editor",
+            "video-generation"
+          ],
+          "created_at": "2026-03-10T01:51:06Z",
+          "updated_at": "2026-12-24T23:19:24Z",
+          "homepage": "https://hyperframes.studio",
+          "license": "Apache-2.0",
+          "stars_change": 550,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+            "features": [
+              "HTML-native: make videos programmatically with HTML, CSS and JavaScript; compositions are HTML files with data attributes. No React requirement, no proprietary timeline format.",
+              "Agent-friendly: agents already write HTML, and the CLI is non-interactive by default.",
+              "Deterministic: same input, same frames, same output. Built for CI, regression tests, and automated rendering.",
+              "No build step: an index.html composition plays as-is and can be previewed directly in the browser.",
+              "Adapter-based animation: bring GSAP, CSS animations, Lottie, Three.js, Anime.js, WAAPI, or a custom runtime."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "Leonxlnx/taste-skill",
+          "name": "taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "stars": 133262,
+          "forks": 9062,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "anti-slop",
+            "claude-code",
+            "codex",
+            "cursor",
+            "design-system",
+            "frontend",
+            "landing-page",
+            "ui-design",
+            "web-design"
+          ],
+          "created_at": "2026-02-19T21:44:05Z",
+          "updated_at": "2026-12-24T22:57:13Z",
+          "homepage": "https://tasteskill.dev",
+          "license": "MIT",
+          "stars_change": 362,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+            "features": [
+              "For sampler, put two to five images or pictures inside and load fan.js with defer. Give each print a matching button in .other, in order. Put the initial choice last. A tap on an exposed print or its button brings it for",
+              "For foldout, link paper.css and defer paper.js. Wrap 2–12 image links in . For a single panorama, use one image link in . Give every image its size and alternative text. Check the folds at phone width.",
+              "For ledger-room, give the scroll area an accessible name. Use table headers and a caption. If there are controls in the cells, defer table.js so they stay in view when you tab past the first column.",
+              "Read sequence.txt as a plan. Replace guesses with things the visitor can actually see or use. Write the public copy separately.",
+              "For a site, adapt body.html and body.css after the opening. The builder draws from 40 layouts. It compares picture sizes on wide screens and reading order on phones. Use sequence.txt to check what each section shows. Ful"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        },
+        {
+          "id": "yetone/magpie",
+          "name": "magpie",
+          "url": "https://github.com/yetone/magpie",
+          "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+          "stars": 51959,
+          "forks": 4956,
+          "language": "Go",
+          "topics": [
+            "ai-agents",
+            "chatgpt",
+            "claude",
+            "claude-code",
+            "codex",
+            "deepseek",
+            "gemini-cli",
+            "github-copilot",
+            "glm",
+            "kimi",
+            "linux",
+            "llm",
+            "llm-gateway",
+            "macos",
+            "windows"
+          ],
+          "created_at": "2026-09-23T16:22:35Z",
+          "updated_at": "2026-12-24T23:10:15Z",
+          "homepage": "https://usemagpie.ai",
+          "license": "MIT",
+          "stars_change": 335,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+            "features": [
+              "Pool every plan you pay for: the Claude, ChatGPT, Copilot, Gemini or Grok plan you're signed in to, a coding plan sold as a key (GLM, Kimi Code, Volcengine, Bailian, StepFun), pay-as-you-go keys and local models. Every a",
+              "Pick any model for any agent from one list. magpie edits the one key that matters in the agent's own config.",
+              "Keep going when a quota runs out: a provider's next account takes over, and a routing group moves on to another model or provider, so the agent never sees the error. With one account and no group there is nothing to move",
+              "Keep your secrets off the vendor's servers: once you turn masking on in Settings → Privacy & Security (it's off by default), keys, passwords and emails in a prompt are masked on your computer before the request leaves it"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 에이전트"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Python 코딩",
+      "repos": [
+        {
+          "id": "Panniantong/Agent-Reach",
+          "name": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "stars": 123427,
+          "forks": 11228,
+          "language": "Python",
+          "topics": [
+            "agent-infrastructure",
+            "ai-agent",
+            "ai-search",
+            "automation",
+            "bilibili",
+            "claude-code",
+            "cli",
+            "cursor",
+            "free-api",
+            "llm-tools",
+            "mcp",
+            "python",
+            "reddit-scraper",
+            "twitter-scraper",
+            "web-scraper",
+            "xiaohongshu",
+            "youtube-transcript"
+          ],
+          "created_at": "2026-02-24T02:10:24Z",
+          "updated_at": "2026-12-24T13:38:02Z",
+          "homepage": "https://agent-reach.ai",
+          "license": "MIT",
+          "stars_change": 225,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+            "features": [
+              "要登录才看得全的内容：小红书笔记与评论、职场招聘 JD、社交平台动态。",
+              "视频和播客里的干货：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。",
+              "中文社区和垂直站点：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。",
+              "干净的结构化信息：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。",
+              "「帮我搜一下小红书上大家对 XX 产品的真实避坑评价，顺便看看高赞评论怎么说。」"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "OpenMontageInc/OpenMontage",
+          "name": "OpenMontage",
+          "url": "https://github.com/OpenMontageInc/OpenMontage",
+          "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+          "stars": 90870,
+          "forks": 12432,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "agentic-ai",
+            "ai",
+            "claude",
+            "copilot",
+            "cursor",
+            "elevenlabs",
+            "ffmpeg",
+            "flux",
+            "image-generation",
+            "open-source",
+            "openai",
+            "python",
+            "remotion",
+            "stable-diffusion",
+            "text-to-speech",
+            "text-to-video",
+            "video-generation",
+            "video-production"
+          ],
+          "created_at": "2026-03-29T15:23:22Z",
+          "updated_at": "2026-12-24T17:43:12Z",
+          "homepage": "https://openmontage.video/",
+          "license": "AGPL-3.0",
+          "stars_change": 204,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+            "features": [
+              "Paste a reference video",
+              "The agent analyzes transcript, pacing, scenes, keyframes, and style",
+              "You get 2-3 differentiated concepts, an honest tool path, cost estimates, and a sample before full production",
+              "What it keeps from the reference: pacing, hook style, structure, tone",
+              "What it changes: topic, visual treatment, angle, narration approach"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "rohitg00/ai-engineering-from-scratch",
+          "name": "ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "stars": 84067,
+          "forks": 15204,
+          "language": "Python",
+          "topics": [
+            "agent-swarm",
+            "agents",
+            "ai",
+            "ai-agents",
+            "ai-engineering",
+            "computer-vision",
+            "course",
+            "deep-learning",
+            "dsh",
+            "from-scratch",
+            "genai",
+            "llm",
+            "machine-learning",
+            "mcp",
+            "python",
+            "rea",
+            "reinforcement-learning",
+            "rust",
+            "tutorial",
+            "typescript"
+          ],
+          "created_at": "2026-03-18T18:38:02Z",
+          "updated_at": "2026-12-23T13:10:48Z",
+          "homepage": "https://aiengineeringfromscratch.com",
+          "license": "MIT",
+          "stars_change": 68,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+            "features": [
+              "01 · THE PROBLEM: An LLM returns text. It cannot act.",
+              "02 · BUILD IT: A ReAct loop in stdlib Python.",
+              "03 · USE IT: Where agent SDKs run the same loop.",
+              "04 · SHIP IT: skill-agent-loop.md, ready for your agent."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-23)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "headroomlabs-ai/headroom",
+          "name": "headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+          "stars": 82553,
+          "forks": 6563,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "anthropic",
+            "claude-code",
+            "compression",
+            "context-engineering",
+            "context-window",
+            "cursor",
+            "fastapi",
+            "langchain",
+            "llm",
+            "mcp",
+            "openai",
+            "prompt-engineering",
+            "proxy",
+            "python",
+            "rag",
+            "token-optimization",
+            "tokens",
+            "typescript"
+          ],
+          "created_at": "2026-01-07T19:58:51Z",
+          "updated_at": "2026-12-24T20:06:04Z",
+          "homepage": "https://docs.headroomlabs.ai/docs",
+          "license": "Apache-2.0",
+          "stars_change": 38,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+            "features": [
+              "Library — compress(messages) in Python or TypeScript, inline in any app.",
+              "Proxy — headroom proxy --port 8787, zero code changes, any language.",
+              "Agent wrap — headroom wrap claude|codex|grok|copilot|cursor|aider|opencode|cline|continue|goose|openhands|openclaw|vibe|omp|droid|zcode in one command; undo with headroom unwrap .",
+              "MCP server — headroomcompress, headroomretrieve, headroomstats for any MCP client.",
+              "Cross-agent memory — one shared store across Claude, Codex, Gemini and Grok, with automatic dedup."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "MemPalace/mempalace",
+          "name": "mempalace",
+          "url": "https://github.com/MemPalace/mempalace",
+          "description": "The best-benchmarked open-source AI memory system. And it's free.",
+          "stars": 61135,
+          "forks": 7707,
+          "language": "Python",
+          "topics": [
+            "ai",
+            "chromadb",
+            "llm",
+            "mcp",
+            "memory",
+            "python"
+          ],
+          "created_at": "2026-04-05T01:12:07Z",
+          "updated_at": "2026-12-24T23:16:22Z",
+          "homepage": "http://mempalaceofficial.com/",
+          "license": "MIT",
+          "stars_change": 15,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "The best-benchmarked open-source AI memory system. And it's free.",
+            "features": [
+              "Python 3.10+",
+              "A vector-store backend (ChromaDB by default)",
+              "~300 MB disk for the embedding model. Pick it with mempalace init --embedding-model: embeddinggemma (embeddinggemma-300m, multilingual, 100+ languages, recommended) or minilm (all-MiniLM-L6-v2, English-only, ~30 MB). See",
+              "Optional — compute embeddings on a server instead of locally. Set embeddingmodel: \"openai-compat\" in ~/.mempalace/config.json together with embeddingapiurl / embeddingapimodel (and embeddingapikey if the server needs aut"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "Thysrael/Horizon",
+          "name": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "stars": 16900,
+          "forks": 2454,
+          "language": "Python",
+          "topics": [
+            "aggregator",
+            "feishu-bot",
+            "llm",
+            "mcp",
+            "news",
+            "openclaw",
+            "personal-assistant",
+            "python",
+            "webhook"
+          ],
+          "created_at": "2026-02-20T08:22:45Z",
+          "updated_at": "2026-12-24T12:58:41Z",
+          "homepage": "https://www.horizon1123.top",
+          "license": "MIT",
+          "stars_change": 529,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+            "features": [
+              "📡 Bring Your Sources Together — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place.",
+              "🎯 Decide What's Worth Reading — Define custom 0–10 rubrics with profiles, set individual score cutoffs, and merge repeated coverage per profile.",
+              "🧩 Give Every Read the Right Treatment — Customize summaries, background, solutions, or takeaways with plain Markdown prompts and JSON block definitions.",
+              "💬 Go Beyond the Headline — Pull in past-briefing context (historysearch), web background, and community discussion where they add clarity.",
+              "⚖️ Make Room for All Your Interests — Cap total digest length and per-category or per-profile quotas so one noisy topic doesn't crowd out the rest."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "HKUDS/Vibe-Trading",
+          "name": "Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "stars": 43413,
+          "forks": 6832,
+          "language": "Python",
+          "topics": [
+            "ai-agent",
+            "algorithmic-trading",
+            "backtesting",
+            "fintech",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "python",
+            "quantitative-finance",
+            "trading"
+          ],
+          "created_at": "2026-04-01T09:52:20Z",
+          "updated_at": "2026-12-24T16:55:41Z",
+          "homepage": "https://vibetrading.wiki/",
+          "license": "MIT",
+          "stars_change": 288,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+            "features": [
+              "2026-12-25 🔎 Ask about a price without leaving the chart. Switch from Chat to Research workspace, open a holding and select a daily close or a date range to draft a question. Drag panels side by side and resize the works",
+              "Markets and news. The home page pairs daily index candles with the three latest headlines. Open the globe for market hours, company news and SEC filings. Select Market news in the sidebar to read a summary and open the o",
+              "Voice. In Web and Desktop, turn on Listen to news under Settings → Market pulse to hear the latest three headlines and new arrivals in a local system voice. Playback is off by default. With Whisper installed on the API s",
+              "Research and options. Compare sector ETFs on shared dates, vary earnings per share and P/E assumptions, and collect evidence for and against a thesis. Compare call and put activity by strike, rotate the implied volatilit",
+              "Results and schedules. Check the latest linked backtest on each project, break down returns by account and pause new scheduled research while deliveries and system jobs continue."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "gary23w/f-ck_data_brokers",
+          "name": "f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "stars": 11707,
+          "forks": 852,
+          "language": "Python",
+          "topics": [
+            "ccpa",
+            "cli",
+            "data-brokers",
+            "data-deletion",
+            "gdpr",
+            "lgpd",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "opt-out",
+            "personal-data",
+            "pipeda",
+            "privacy",
+            "privacy-tools",
+            "python"
+          ],
+          "created_at": "2026-11-26T17:53:07Z",
+          "updated_at": "2026-12-24T22:49:41Z",
+          "homepage": "https://databrokers.dev",
+          "license": "MIT",
+          "stars_change": 168,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+            "features": [
+              "Gets the list of registered data brokers. All 600 and more.",
+              "Writes each one a real legal deletion and opt-out letter in your name, quoting the law where you live.",
+              "Sends the letters from your own free mailbox, or hands them to you ready to send.",
+              "Reads what they write back and tells you which excuse it is and what to answer.",
+              "Chases the ones that go quiet and tells you where to file a complaint about the ones that refuse."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "ethanplusai/sellbird",
+          "name": "sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+          "stars": 12591,
+          "forks": 2474,
+          "language": "Python",
+          "topics": [
+            "ai-agent",
+            "autonomous-agent",
+            "claude",
+            "claude-code",
+            "codex",
+            "cold-email",
+            "email-verification",
+            "grok",
+            "grok-bot",
+            "harvey",
+            "lead-generation",
+            "outreach",
+            "prospecting",
+            "python",
+            "sales-agent",
+            "sales-automation",
+            "sellbird"
+          ],
+          "created_at": "2026-03-12T01:24:50Z",
+          "updated_at": "2026-12-23T16:46:47Z",
+          "homepage": "https://sellbird.ai",
+          "license": "AGPL-3.0",
+          "stars_change": 159,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+            "features": [
+              "On first run Sellbird renames harvey.local.yaml to sellbird.local.yaml and data/harvey.db (and its log) to data/sellbird.. It never overwrites a file that already exists under the new name, and waits if a Harvey process ",
+              "HARVEY environment variables still work when the SELLBIRD one isn't set; rename them when convenient.",
+              "The harvey command and python -m harvey still work for now and say they moved. They will be removed in a later release.",
+              "If you edited the tracked harvey.yaml directly, git pull stops with \"your local changes would be overwritten\". Run git stash, git pull, then git stash pop. Git carries your edits into sellbird.yaml. If it reports a confl",
+              "Docker: the service is now sellbird. Run docker compose down, git pull, docker compose build, then docker compose up -d. HARVEYUID/HARVEYGID are still read."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        },
+        {
+          "id": "51bodila/all-uncensored-ai",
+          "name": "all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "stars": 8605,
+          "forks": 962,
+          "language": "Python",
+          "topics": [
+            "abliterated",
+            "cli",
+            "gguf",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "offline-ai",
+            "ollama",
+            "privacy",
+            "python",
+            "self-hosted",
+            "uncensored",
+            "uncensored-ai"
+          ],
+          "created_at": "2026-12-10T16:25:28Z",
+          "updated_at": "2026-12-21T07:18:02Z",
+          "homepage": "https://0xcodila.com/uncensored-ai/",
+          "license": "MIT",
+          "stars_change": 77,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+            "features": [
+              "It reads your GPU, RAM and free disk, then picks the strongest uncensored model that fits, or tells you if the one you chose fits.",
+              "It installs Ollama and the model, then builds my-ai with a context sized to your free memory (8K to 64K).",
+              "It tests the speed, and uai test asks 20 harmless questions that mainstream assistants often refuse."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 4일 전(2026-12-21)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "Python 코딩"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI 코딩 도구",
+      "repos": [
+        {
+          "id": "ccch1mneyyy/dsh-Go",
+          "name": "dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "stars": 75278,
+          "forks": 3094,
+          "language": "Dart",
+          "topics": [
+            "ai-agent",
+            "android",
+            "android-app",
+            "coding-agent",
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "dsh-tui",
+            "flutter",
+            "llm"
+          ],
+          "created_at": "2026-10-25T08:09:52Z",
+          "updated_at": "2026-12-24T19:10:15Z",
+          "homepage": "go.chimneys.ai",
+          "license": "AGPL-3.0",
+          "stars_change": 3936,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+            "features": [
+              "Local or remote: Bundles DSH 0.3.0-rc.2 locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linux), and HarmonyOS (Node + optional Linux), plus Windows / macOS / Linux Desktop (bundled Node 22 and an encrypted",
+              "Native chat: Steer or queue messages mid-run, flip between the native UI and official Web UI on the same session, render interactive cards and HTML mini-apps, or use voice input and live voice calls.",
+              "Plugins and MCP: Built-in Plugin Market, connectors for Feishu, WeCom, DingTalk, Notion, and Linear, plus native MCP server management (with import from Codex and Claude Code).",
+              "Phone control: Optional on-device automation (Android Accessibility / Shizuku, iOS CoreDevice / XCTest, HarmonyOS system actions). Sensitive steps like passwords and payments stay blocked by default.",
+              "Sharing, Tavern, and 6 languages: Share cards, end-to-end encrypted web replays, a SillyTavern-compatible Tavern, and native UI in English, 简体中文, 日本語, Русский, 한국어, and Español."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "codewhale-hq/Codewhale",
+          "name": "Codewhale",
+          "url": "https://github.com/codewhale-hq/Codewhale",
+          "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
+          "stars": 41319,
+          "forks": 3612,
+          "language": "Rust",
+          "topics": [
+            "agent-client-protocol",
+            "agent-orchestration",
+            "ai-agent",
+            "ai-coding",
+            "cli",
+            "coding-agent",
+            "deepseek",
+            "developer-tools",
+            "llm",
+            "local-llm",
+            "mcp",
+            "multi-agent",
+            "ollama",
+            "open-source",
+            "openai-compatible",
+            "rust",
+            "terminal",
+            "tui"
+          ],
+          "created_at": "2026-01-19T18:21:01Z",
+          "updated_at": "2026-12-24T22:45:21Z",
+          "homepage": "https://codewhale.net/",
+          "license": "MIT",
+          "stars_change": 5,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
+            "features": [
+              "50+ built-in providers and local models: Anthropic, OpenAI, DeepSeek (deepseek-flash / V4.1 Flash by default; details), Google, Mistral, Moonshot, OpenRouter, xAI, any OpenAI-compatible endpoint, and local runtimes via O",
+              "Receipts and rollback: /receipts (or codewhale receipts --last after exiting) records changed files, commands, web/MCP calls, sub-agents, approvals, and failures. /undo reverts the last turn in one step; /restore rolls t",
+              "Sub-agents, Fleets, and workflows: Carry multi-turn objectives with /goal, delegate work to sub-agents, coordinate role- and model-specific Fleets, or run repository-checked workflows.",
+              "MCP, skills, hooks, and plugins: Attach MCP servers, skills, plugins, and lifecycle hooks. Experimental code mode (executetools) batches multiple MCP/plugin calls under your normal approval rules. Optional macOS Computer",
+              "Drop-in compatibility: Reads AGENTS.md automatically. Opt into CLAUDE.md, .cursorrules, or .github/copilot-instructions.md via projectinstructionimports in config.example.toml. Import Claude Code settings and MCP servers"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "OthmanAdi/planning-with-files",
+          "name": "planning-with-files",
+          "url": "https://github.com/OthmanAdi/planning-with-files",
+          "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
+          "stars": 28781,
+          "forks": 2373,
+          "language": "Shell",
+          "topics": [
+            "agent-skills",
+            "autonomous-agents",
+            "claude",
+            "claude-code",
+            "claude-code-skills",
+            "claude-skills",
+            "codex",
+            "coding-agent",
+            "context-engineering",
+            "context-rot",
+            "cursor",
+            "github-copilot",
+            "hermes-plugin",
+            "hermes-skill",
+            "llm-agents",
+            "long-running-agents",
+            "manus",
+            "multi-agent-systems",
+            "planning",
+            "session-recovery"
+          ],
+          "created_at": "2026-01-03T07:37:28Z",
+          "updated_at": "2026-12-23T11:58:54Z",
+          "homepage": "https://planningwithfiles.tech/",
+          "license": "MIT",
+          "stars_change": 15,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
+            "features": [],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 2일 전(2026-12-23)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 기능 목록을 찾지 못함 — 저장소에서 직접 확인 필요.",
+            "source": "metadata",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "1jehuang/jcode",
+          "name": "jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+          "stars": 24007,
+          "forks": 2798,
+          "language": "Rust",
+          "topics": [
+            "ai",
+            "ai-agent",
+            "ai-coding-agent",
+            "claude",
+            "cli",
+            "coding-agent",
+            "llm",
+            "mcp",
+            "openai",
+            "rust",
+            "terminal",
+            "tui"
+          ],
+          "created_at": "2026-01-05T09:43:36Z",
+          "updated_at": "2026-12-24T19:57:29Z",
+          "homepage": "https://jcode.sh",
+          "license": "MIT",
+          "stars_change": 51,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+            "features": [
+              "Token optimization",
+              "KV cache",
+              "Hill-climbable measurements"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "kajisho5/ffmpeg-skill",
+          "name": "ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "stars": 18675,
+          "forks": 1418,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "audio-processing",
+            "captions",
+            "claude-code",
+            "codex",
+            "coding-agent",
+            "cursor",
+            "ffmpeg",
+            "gemini-cli-extension",
+            "loudness-normalization",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "python",
+            "subtitles",
+            "transcoding",
+            "video",
+            "video-editing",
+            "whisper"
+          ],
+          "created_at": "2026-09-03T14:33:38Z",
+          "updated_at": "2026-12-24T14:30:37Z",
+          "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+          "license": "MIT",
+          "stars_change": 62,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+            "features": [
+              "The contract's inputschema for every tool is generated from the live parser directly.",
+              "SKILL.md is two-tier (1.11.0): the file the agent loads every session keeps the workflow, the request→script table and one line per gotcha; the long-form detail lives in references/gotchas.md and the other references/ fi",
+              "The MCP server (mcp/server.py) carries no schema of its own; tools/list is translated straight from the contract, inputschema included.",
+              "The docs (docs/contract.md's field reference, this README's tool table) describe the same shape. tests/testcontract.py runs on every CI run and fails the build if any of them drift out of sync with what the code actually"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "microsoft/FreeHand",
+          "name": "FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+          "stars": 14539,
+          "forks": 1226,
+          "language": "Python",
+          "topics": [
+            "agent-harness",
+            "agentopt",
+            "ai-agents",
+            "cli",
+            "coding-agent",
+            "llm-agents",
+            "terminal-agent"
+          ],
+          "created_at": "2026-11-17T09:07:41Z",
+          "updated_at": "2026-12-24T20:17:20Z",
+          "homepage": "https://microsoft.github.io/FreeHand/",
+          "license": "MIT",
+          "stars_change": 150,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+            "features": [
+              "[2026.12] 🪟 Native Windows support is now in preview. Run the CLI, web interface and x64 desktop app without WSL. Build from source.",
+              "[2026.12] ⭐ Thank you to everyone who starred Freehand! See them all on the stargazers page.",
+              "[2026.12] 📄 Released the Freehand paper and open-sourced freehand-ai on PyPI."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "PurpleDoubleD/locally-uncensored",
+          "name": "locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "stars": 10272,
+          "forks": 1310,
+          "language": "TypeScript",
+          "topics": [
+            "agent",
+            "ai-chat",
+            "ai-studio",
+            "all-in-one",
+            "coding-agent",
+            "desktop-app",
+            "flux",
+            "image-generation",
+            "linux",
+            "llm",
+            "local-ai",
+            "local-llm",
+            "open-source",
+            "privacy",
+            "self-hosted",
+            "stable-diffusion",
+            "uncensored",
+            "uncensored-ai",
+            "video-generation",
+            "windows"
+          ],
+          "created_at": "2026-03-24T21:52:47Z",
+          "updated_at": "2026-12-23T13:06:29Z",
+          "homepage": "https://locallyuncensored.com",
+          "license": "AGPL-3.0",
+          "stars_change": 119,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+            "features": [
+              "What it is: one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open source (AGPL-3.0), no account needed for local use.",
+              "Who it is for: anyone who wants local AI without a terminal, Docker or config files, from first try to daily use.",
+              "Download: Windows 10 and 11 (setup.exe), macOS 14 or newer on Apple Silicon (.dmg), Linux (.AppImage, .deb, .rpm) and Android (.apk). The files are in the Download table.",
+              "Your hardware: chat runs on most PCs with 8 GB of RAM. Images want a graphics card with 6 to 8 GB of VRAM, the bigger video models 12 GB or more.",
+              "Not enough GPU? Optional LU Cloud runs the big models on hosted GPUs from the same app, with the Cloud switch: a credit pack for €15 with no subscription, or Hosted for €19 a month. Plans and packs. Local mode stays free"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 AGPL-3.0",
+              "마지막 커밋 2일 전(2026-12-23)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "ccch1mneyyy/dsh-TUI",
+          "name": "dsh-TUI",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+          "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+          "stars": 9437,
+          "forks": 449,
+          "language": "TypeScript",
+          "topics": [
+            "claude-code",
+            "coding-agent",
+            "deepseek",
+            "deepseek-harness",
+            "dsh-plugin",
+            "ink",
+            "react",
+            "terminal",
+            "tui"
+          ],
+          "created_at": "2026-08-13T12:49:31Z",
+          "updated_at": "2026-12-24T22:50:21Z",
+          "homepage": "https://tui.chimneys.ai/",
+          "license": "MIT",
+          "stars_change": 102,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+            "features": [],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 기능 목록을 찾지 못함 — 저장소에서 직접 확인 필요.",
+            "source": "metadata",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "INK-Q/agy-fast",
+          "name": "agy-fast",
+          "url": "https://github.com/INK-Q/agy-fast",
+          "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+          "stars": 6298,
+          "forks": 319,
+          "language": "TypeScript",
+          "topics": [
+            "ai-agent",
+            "ai-coding",
+            "antigravity",
+            "antigravity-cli",
+            "antigravity-ide",
+            "antigravity-plugins",
+            "coding-agent",
+            "context-optimization",
+            "developer-productivity",
+            "developer-tools",
+            "gemini",
+            "google-antigravity",
+            "latency-optimization",
+            "mcp",
+            "mcp-plugin",
+            "mcp-server",
+            "model-context-protocol",
+            "performance",
+            "plugin",
+            "token-optimization"
+          ],
+          "created_at": "2026-11-19T04:58:46Z",
+          "updated_at": "2026-12-24T04:36:55Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 55,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+            "features": [
+              "0 disk spills across 134 consecutive v0.2.x MCP calls — strict ≤8.8 KB UTF-8 inline cap prevents Antigravity's output.txt spill-to-disk extra turns.",
+              "+75% effective throughput (35.1 → 61.5 tok/s) and >60s stall turns reduced from 31.2% → 7.4% in a same-session before/after v0.2.1 comparison (99 vs. 374 turns) once multimodal screenshots were isolated out of >180k-toke",
+              "0 lazy-load schema-read turns — compact schemas are inlined directly in rules/AGENTS.md.",
+              "Logical action normalization: One batchsearch with 5 queries counts as 5 actions, one applyedits touching 6 hunks + verify counts as 7 actions, and one built-in readfile/editfile/runcommand counts as 1 action—ensuring ap",
+              "Quota weighting sensitivity: Standard weighting (1.0× uncached input, 0.1× cache read, 5.0× output) yields -31.5% on main sessions (-36.5% on ≥150k sessions). Results hold under conservative cache discounts (1 : 0.25 : 4"
+            ],
+            "use_cases": [
+              "Always-on prompt overhead (~11.5 KB / ~3k tokens): rules/AGENTS.md (~6.3 KB) + 5 eager MCP schemas (~5.2 KB) stay in system context. If you use Antigravity mainly for casual Q&A or writing rather than coding, install per",
+              "Read-only least-privilege option: Don't want an MCP server that writes files or runs shell commands? Expose only read-only tools with --tools batchsearch,quickoutline,readslices (via AGYFASTTOOLS or mcp-config --tools).",
+              "Heuristic outlines vs. AST/LSP & log folding: quickoutline is a fast 0-dep regex/lexical index (not a full AST/LSP—pair with readfile for complex macros/coupling); when runchecks/verify/batchsearch exceeds the 8.8 KB inl",
+              "No silent auto-updates: Updates default to notify-only; nothing remote replaces local code unless you run update or explicitly opt in with config --auto-update auto."
+            ],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        },
+        {
+          "id": "BytePioneer-AI/codex-host",
+          "name": "codex-host",
+          "url": "https://github.com/BytePioneer-AI/codex-host",
+          "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+          "stars": 4405,
+          "forks": 471,
+          "language": "TypeScript",
+          "topics": [
+            "agent-orchestration",
+            "ai-coding",
+            "antigravity",
+            "claude-code",
+            "codex",
+            "codex-desktop",
+            "codex-host",
+            "codexhost",
+            "coding-agent",
+            "group-chat",
+            "multi-agent",
+            "pi-agent"
+          ],
+          "created_at": "2026-07-24T08:06:43Z",
+          "updated_at": "2026-12-24T22:39:13Z",
+          "homepage": "https://chost.dev",
+          "license": "LGPL-3.0",
+          "stars_change": 31,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+            "features": [
+              "Multi-Machine Mesh & Cross-Node Delegation: Bring Macs, Linux servers, and Windows workstations into one unified sidebar over LAN, Tailscale, or encrypted Relay with bidirectional peering.",
+              "Scan-to-Connect Mobile Access: Connect with zero port forwarding and keep approving or steering from your phone; deploy a Self-Hosted Relay whenever compliance requires it.",
+              "Local-First Privacy: Your code, threads, and local CLI credentials stay on your own machines and connect directly to official providers—never proxied through third-party servers.",
+              "macOS / Linux (SSH Remote): run codexhost remote install && codexhost remote start on the remote host — see SSH Remote Guide →",
+              "Windows (Remote Control · Experimental): reuses official Remote Control pairing without opening public ports — see Remote Control Guide →"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 LGPL-3.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "AI 코딩 도구"
+          }
+        }
+      ]
+    },
+    {
+      "name": "업무 자동화",
+      "repos": [
+        {
+          "id": "stablyai/orca",
+          "name": "orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 210683,
+          "forks": 13673,
+          "language": "TypeScript",
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "created_at": "2026-03-17T03:28:57Z",
+          "updated_at": "2026-12-24T23:21:02Z",
+          "homepage": "https://orca.dev",
+          "license": "MIT",
+          "stars_change": 2995,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+            "features": [
+              "Bot Schedules &amp; Triggers: run a bot every weekday at 9, or when a pull request opens, a check fails, or a webhook fires.",
+              "Bot Memory in Markdown: a bot's soul and memory are plain Markdown files (SOUL.md, MEMORY.md) you can read and edit.",
+              "Drag Files to Agents: drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
+              "Jump Anywhere: one shortcut jumps to any workspace or tab across every repo and host.",
+              "Rich Previews: open images, PDFs, and Markdown right in the workspace, next to the agent that made them."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "paperclipai/paperclip",
+          "name": "paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "stars": 124166,
+          "forks": 20739,
+          "language": "TypeScript",
+          "topics": [
+            "acpx",
+            "agent-orchestration",
+            "agent-skills",
+            "agentic-ai",
+            "ai-agents",
+            "ai-engineering",
+            "ai-governance",
+            "ai-tools",
+            "autonomous-agents",
+            "claude",
+            "claude-code",
+            "claude-skills",
+            "codex",
+            "hermes",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "openclaw",
+            "project-management",
+            "workflow-automation"
+          ],
+          "created_at": "2026-03-02T15:01:51Z",
+          "updated_at": "2026-12-24T23:20:57Z",
+          "homepage": "https://paperclip.ing",
+          "license": "MIT",
+          "stars_change": 215,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "The open-source app everyone uses to manage agents at work",
+            "features": [
+              "✅ You want to build autonomous AI organizations",
+              "✅ You coordinate many different agents (OpenClaw, Codex, Claude, Cursor) toward a common goal",
+              "✅ You have 20 simultaneous Claude Code terminals open and lose track of what everyone is doing",
+              "✅ You want agents running autonomously 24/7, but still want to audit work and chime in when needed",
+              "✅ You want to monitor costs and enforce budgets"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "Panniantong/Agent-Reach",
+          "name": "Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "stars": 123427,
+          "forks": 11228,
+          "language": "Python",
+          "topics": [
+            "agent-infrastructure",
+            "ai-agent",
+            "ai-search",
+            "automation",
+            "bilibili",
+            "claude-code",
+            "cli",
+            "cursor",
+            "free-api",
+            "llm-tools",
+            "mcp",
+            "python",
+            "reddit-scraper",
+            "twitter-scraper",
+            "web-scraper",
+            "xiaohongshu",
+            "youtube-transcript"
+          ],
+          "created_at": "2026-02-24T02:10:24Z",
+          "updated_at": "2026-12-24T13:38:02Z",
+          "homepage": "https://agent-reach.ai",
+          "license": "MIT",
+          "stars_change": 225,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+            "features": [
+              "要登录才看得全的内容：小红书笔记与评论、职场招聘 JD、社交平台动态。",
+              "视频和播客里的干货：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。",
+              "中文社区和垂直站点：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。",
+              "干净的结构化信息：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。",
+              "「帮我搜一下小红书上大家对 XX 产品的真实避坑评价，顺便看看高赞评论怎么说。」"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "mvanhorn/last30days-skill",
+          "name": "last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "stars": 87355,
+          "forks": 7768,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "artificial-intelligence",
+            "automation",
+            "claude-code",
+            "claude-code-plugin",
+            "claude-code-skills",
+            "claude-skills",
+            "codex",
+            "cursor",
+            "instagram",
+            "llms",
+            "mcp-server",
+            "openclaw",
+            "osint",
+            "python3",
+            "reddit",
+            "tiktok",
+            "twitter",
+            "youtube"
+          ],
+          "created_at": "2026-01-23T20:37:37Z",
+          "updated_at": "2026-12-24T06:27:57Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 263,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+            "features": [
+              "Before you buy: ask about a product and the report adds Amazon (amazon.com) ratings, prices, and written reviews to what Reddit, YouTube, and TikTok say.",
+              "Before a meeting: a person run (--employer, --linkedin, or --email) reads their LinkedIn profile, role history, and recent posts, next to what their company is doing.",
+              "One sign-in: first-run setup offers treg login --github --source last30days (a GitHub sign-in) right after the ScrapeCreators step. With that key, LinkedIn is on by default, and Amazon runs only for product and shopping ",
+              "Cost: calls are billed to your treg team balance. At catalog prices, approximately $0.001-0.004 per LinkedIn people lookup, $0.002-0.004 per LinkedIn post search, $0.0135 per Amazon product search, and $0.00015 per revie",
+              "Already have a treg key: your first v5 run asks once. The answer is saved as TREGDISCLOSURE (accepted or declined) in ~/.config/last30days/.env; edit that line to change it. Declining keeps v4 behavior."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "HKUDS/nanobot",
+          "name": "nanobot",
+          "url": "https://github.com/HKUDS/nanobot",
+          "description": "Your lightweight open-source personal agent.",
+          "stars": 50980,
+          "forks": 8851,
+          "language": "Python",
+          "topics": [
+            "agent-framework",
+            "ai-agent",
+            "ai-agents",
+            "chatbot",
+            "chatops",
+            "discord-bot",
+            "llm-agents",
+            "llms",
+            "local-llm",
+            "mcp",
+            "model-context-protocol",
+            "multi-agent",
+            "openai-compatible",
+            "openclaw",
+            "personal-ai-assistant",
+            "python",
+            "self-hosted",
+            "telegram-bot-ai-assistant",
+            "webui",
+            "workflow-automation"
+          ],
+          "created_at": "2026-02-01T07:16:15Z",
+          "updated_at": "2026-12-24T18:52:15Z",
+          "homepage": "https://nanobot.wiki",
+          "license": "MIT",
+          "stars_change": 29,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Your lightweight open-source personal agent.",
+            "features": [],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 기능 목록을 찾지 못함 — 저장소에서 직접 확인 필요.",
+            "source": "metadata",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "citrolabs/ego-lite",
+          "name": "ego-lite",
+          "url": "https://github.com/citrolabs/ego-lite",
+          "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+          "stars": 29655,
+          "forks": 1683,
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agent",
+            "automation",
+            "browser",
+            "browser-automation",
+            "claude-code",
+            "codex",
+            "hermes-agent",
+            "skills",
+            "skills-sh"
+          ],
+          "created_at": "2026-04-16T12:51:09Z",
+          "updated_at": "2026-12-24T22:00:39Z",
+          "homepage": "https://lite.ego.app",
+          "license": "MIT",
+          "stars_change": 159,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+            "features": [],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 기능 목록을 찾지 못함 — 저장소에서 직접 확인 필요.",
+            "source": "metadata",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "phone-harness/phone-harness",
+          "name": "phone-harness",
+          "url": "https://github.com/phone-harness/phone-harness",
+          "description": "let your agent control your phone",
+          "stars": 7840,
+          "forks": 803,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "automation",
+            "developer-tools",
+            "mobile-ai",
+            "mobile-development"
+          ],
+          "created_at": "2026-08-07T22:28:53Z",
+          "updated_at": "2026-12-24T01:55:05Z",
+          "homepage": "phone-harness.com",
+          "license": "MIT",
+          "stars_change": 102,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "let your agent control your phone",
+            "features": [
+              "Android phones on demand: a fresh one per session, or a saved phone that keeps its apps and logins.",
+              "Dedicated real iPhones, driven over HTTPS from any OS.",
+              "A live view of the phone in your browser while the agent works."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "HBAI-Ltd/Toonflow-app",
+          "name": "Toonflow-app",
+          "url": "https://github.com/HBAI-Ltd/Toonflow-app",
+          "description": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
+          "stars": 25189,
+          "forks": 4606,
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "ai-comic",
+            "ai-content-creation",
+            "ai-filmmaking",
+            "ai-short-drama",
+            "generative-ai",
+            "image-generation",
+            "image-to-video",
+            "infinite-canvas",
+            "libtv",
+            "motion-comics",
+            "node-based-editor",
+            "open-source",
+            "short-drama",
+            "storyboarding",
+            "tapnow",
+            "text-to-image",
+            "text-to-video",
+            "video-generation",
+            "workflow-automation"
+          ],
+          "created_at": "2026-01-29T10:25:45Z",
+          "updated_at": "2026-12-19T18:53:22Z",
+          "homepage": "https://toonflow.net",
+          "license": "MIT",
+          "stars_change": 71,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
+            "features": [
+              "Windows：Intel / AMD 选 toonflow-版本号-Setup.exe，ARM64 选 toonflow-版本号-win-arm64-Setup.exe。打开闪退请手动安装 WebView2。",
+              "macOS：按架构选 toonflow-版本号-macos-arm64.pkg 或 -macos-x64.pkg，双击安装，安装时需联网准备运行时。旧版 Intel Mac 客户端须下载完整 PKG 覆盖安装，安装前先退出应用并备份数据目录。",
+              "Linux：需要 glibc 2.39 及以上的系统，例如 Ubuntu 24.04、Debian 13；Ubuntu 22.04、Debian 12 暂不支持。按架构下载 .deb，执行 sudo apt install ./安装包文件名.deb，安装需联网。",
+              "Android：仅支持 ARM64，内置本地后端可独立运行，也可在首页「设备互联」连接电脑或远程后端。"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 5일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "n8n-io/nod",
+          "name": "nod",
+          "url": "https://github.com/n8n-io/nod",
+          "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+          "stars": 8010,
+          "forks": 1204,
+          "language": "TypeScript",
+          "topics": [
+            "agents",
+            "ai-agent",
+            "ai-assistant",
+            "anthropic",
+            "automation",
+            "browser-automation",
+            "computer-use",
+            "electron",
+            "llm",
+            "local-first",
+            "mcp",
+            "n8n",
+            "openai",
+            "personal-agent",
+            "personal-assistant",
+            "privacy",
+            "self-hosted",
+            "telegram-bot",
+            "typescript",
+            "whatsapp-bot"
+          ],
+          "created_at": "2026-09-25T13:46:42Z",
+          "updated_at": "2026-12-24T22:49:42Z",
+          "homepage": "https://nod.n8n.io/",
+          "license": "Apache-2.0",
+          "stars_change": 60,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+            "features": [
+              "Runs on your computer or server. Files, memory, and saved logins stay there. Your model provider gets what each task needs.",
+              "Uses the model you choose. OpenAI, Anthropic, Gemini, OpenRouter, Bedrock, Vertex AI, Azure, 20+ more, or your own server. Or sign in with ChatGPT Plus or Pro.",
+              "Follows your rules. The server checks each app action, and each website step that can change something, against your request and rules. Anything they don't cover waits for your yes.",
+              "Keeps secrets out of the model. Vault enters passwords, codes, and cards privately on the website.",
+              "Shows what it did. Every action and sign-in is in Usage, with costs and a monthly limit on API models."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        },
+        {
+          "id": "Tencent/LoopForge",
+          "name": "LoopForge",
+          "url": "https://github.com/Tencent/LoopForge",
+          "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+          "stars": 7090,
+          "forks": 1019,
+          "language": "Go",
+          "topics": [
+            "agent-orchestration",
+            "agentic-workflow",
+            "ai-agents",
+            "ai-coding",
+            "claude-code",
+            "code-review",
+            "codebuddy",
+            "codex",
+            "coding-agents",
+            "cursor",
+            "developer-tools",
+            "human-on-the-loop",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "sdlc",
+            "self-hosted",
+            "sop",
+            "workflow-automation",
+            "workflow-engine"
+          ],
+          "created_at": "2026-07-28T03:51:01Z",
+          "updated_at": "2026-12-24T07:28:02Z",
+          "homepage": "https://loopforge.cn",
+          "license": "NOASSERTION",
+          "stars_change": 54,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+            "features": [
+              "Repeatable. Same LOOP, same stages, same checks for every requirement. Start from built-in backend, frontend, bug-fix and product LOOPs.",
+              "Separated roles. Planning, implementation, review and testing each get their own prompt, executor, model, rules, Skills and MCP tools. A role works as a LOOP node or as a subagent in chat.",
+              "Human on the loop. Agents run on their own while you supervise. Pause, steer or take over anytime, and approval gates stop the run where a human must decide: approve, or send the work back to a chosen step.",
+              "Observable and resumable. Node status, tool traces, logs and artifacts in one place. Pause, retry a failed step, or rerun from any node.",
+              "Your stack, your servers. Ten coding-agent CLIs as executors, from CodeBuddy, Codex and Claude Code to OpenCode, Cursor CLI and more. GitHub, Skills and MCP as tools. Docker sandboxes or your own machine as the runtime."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 표준 외(저장소에서 확인 필요)",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "업무 자동화"
+          }
+        }
+      ]
+    },
+    {
+      "name": "데이터 분석",
+      "repos": [
+        {
+          "id": "hicccc77/WeFlow",
+          "name": "WeFlow",
+          "url": "https://github.com/hicccc77/WeFlow",
+          "description": "WeFlow - 一个本地的微信聊天记录导出和年度报告应用",
+          "stars": 17154,
+          "forks": 1064,
+          "language": "TypeScript",
+          "topics": [
+            "annual-report",
+            "data-analysis",
+            "data-visualization",
+            "message",
+            "wechat"
+          ],
+          "created_at": "2026-01-07T13:40:57Z",
+          "updated_at": "2026-12-20T05:20:25Z",
+          "homepage": "https://weflow.top",
+          "license": "NOASSERTION",
+          "stars_change": 45,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "WeFlow - 一个本地的微信聊天记录导出和年度报告应用",
+            "features": [
+              "多格式聊天与媒体导出：支持聊天记录导出，以及图片、语音、视频、表情和文件等媒体内容的本地整理与导出。",
+              "年度报告与双人报告：生成个人年度聊天统计报告与双人互动统计报告。",
+              "全本地隐私保护：数据解析与存储均留在本机，无需把聊天内容传给外部服务。"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 표준 외(저장소에서 확인 필요)",
+              "마지막 커밋 5일 전(2026-12-20)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "opengeos/GeoLibre",
+          "name": "GeoLibre",
+          "url": "https://github.com/opengeos/GeoLibre",
+          "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+          "stars": 9441,
+          "forks": 1093,
+          "language": "TypeScript",
+          "topics": [
+            "cesium",
+            "data-science",
+            "duckdb",
+            "geolibre",
+            "geospatial",
+            "gis",
+            "mapbox",
+            "maplibre",
+            "maplibre-gl-js",
+            "tauri-app"
+          ],
+          "created_at": "2026-05-27T19:34:31Z",
+          "updated_at": "2026-12-24T12:29:42Z",
+          "homepage": "https://geolibre.app",
+          "license": "MIT",
+          "stars_change": 11,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+            "features": [
+              "Launch GeoLibre Web — the full app in your browser, nothing to install",
+              "Download the desktop app — Windows, macOS, and Linux installers",
+              "Get it on the Mac App Store — the sandboxed macOS build",
+              "Get it on the App Store — the native iOS app for iPhone and iPad",
+              "Get it on Google Play — the native Android app"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "OpenSenseNova/SenseNova-Skills",
+          "name": "SenseNova-Skills",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Skills",
+          "description": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
+          "stars": 6142,
+          "forks": 454,
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "agent-skills",
+            "ai-agents",
+            "ai-assistant",
+            "data-analysis",
+            "document-processing",
+            "office-automation",
+            "presentation-slides"
+          ],
+          "created_at": "2026-04-14T06:21:51Z",
+          "updated_at": "2026-12-15T07:35:35Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 4,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
+            "features": [
+              "2026-12-04: Image to Layers is now available: split a single image into editable layers and a composite preview, with optional PPTX delivery and a local editing interface.",
+              "2026-11-13: Image Studio is now available: browse bilingual style cases, edit prompts, and generate or edit U1.5 images, with optional ACP-assisted prompt adaptation through Codex, Claude Code, or Hermes.",
+              "2026-10-29: Code Video adds code-driven MP4 creation with sound, frame review, and output verification.",
+              "2026-10-09: Proactive Agent adds OpenClaw Gateway integration alongside Hermes, with accepted suggestions continuing in the original session."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 10일 전(2026-12-15)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "aipoch/medical-research-skills",
+          "name": "medical-research-skills",
+          "url": "https://github.com/aipoch/medical-research-skills",
+          "description": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
+          "stars": 2173,
+          "forks": 221,
+          "language": "Python",
+          "topics": [
+            "ai",
+            "bioinformatics",
+            "biology",
+            "cancer-genomics",
+            "computational-biology",
+            "data-analysis",
+            "data-visualization",
+            "differential-expression",
+            "genomics",
+            "medical",
+            "medical-research",
+            "science",
+            "single-cell"
+          ],
+          "created_at": "2026-02-04T07:50:06Z",
+          "updated_at": "2026-11-20T06:00:50Z",
+          "homepage": "https://aipoch.com/agent-skills",
+          "license": "MIT",
+          "stars_change": 4,
+          "rank": 4,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Hundreds of agent skills for medical research, including protocol design, data analysis, evidence insights, and academic writing.",
+            "features": [
+              "Literature ​authenticity constraints​: Implementing hard rules",
+              "​Research type identification​: We first determine the study type, then execute different logical pathways",
+              "Medical-specific prompt logic"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 35일 전(2026-11-20)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "ChartGPU/ChartGPU",
+          "name": "ChartGPU",
+          "url": "https://github.com/ChartGPU/ChartGPU",
+          "description": "Beautiful, open source, WebGPU-based charting library",
+          "stars": 3289,
+          "forks": 112,
+          "language": "TypeScript",
+          "topics": [
+            "awesome-list",
+            "candlestick-chart",
+            "chart",
+            "chart-library",
+            "charting-library",
+            "charts",
+            "data-analysis",
+            "data-visualization",
+            "financial-charts",
+            "gpu",
+            "high-performance",
+            "open-source",
+            "scatter-plot",
+            "shaders",
+            "typescript",
+            "webgpu",
+            "wgsl"
+          ],
+          "created_at": "2026-01-17T00:52:00Z",
+          "updated_at": "2026-10-18T15:07:17Z",
+          "homepage": "https://chartgpu.io",
+          "license": "MIT",
+          "stars_change": 1,
+          "rank": 5,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Beautiful, open source, WebGPU-based charting library",
+            "features": [
+              "Dense time series and multi-million-point series",
+              "Streaming updates (appendData with optional ring capacity)",
+              "Shared-device multi-chart dashboards",
+              "2D series plus cartesian3d (pointCloud3d, surface3d)"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 67일 전(2026-10-19)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "데이터 분석"
+          }
+        },
+        {
+          "id": "Zafer-Liu/Data-Analysis-Agent",
+          "name": "Data-Analysis-Agent",
+          "url": "https://github.com/Zafer-Liu/Data-Analysis-Agent",
+          "description": "Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts, statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs. Apache-2.0.",
+          "stars": 2685,
+          "forks": 234,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "ai-agent",
+            "ai-agents",
+            "ai-tools",
+            "analytics",
+            "business-intelligence",
+            "charts",
+            "chat-with-your-data",
+            "data-analysis",
+            "data-analytics",
+            "data-visualization",
+            "datavisualization",
+            "llm",
+            "nl2sql",
+            "ollama",
+            "self-hosted",
+            "sql",
+            "text-to-sql",
+            "text2sql"
+          ],
+          "created_at": "2026-04-21T06:04:19Z",
+          "updated_at": "2026-12-24T09:49:38Z",
+          "homepage": "https://sage-agent.online/",
+          "license": "Apache-2.0",
+          "stars_change": null,
+          "rank": 6,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts, statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs. Apache-2.0.",
+            "features": [
+              "Multi-sheet inter-table logic optimization — How do you intelligently map dependencies and calculations across dozens of sheets?",
+              "Visualization dashboard interactivity & performance — Making data stories flow more smoothly, intuitively, and powerfully.",
+              "Model capability enhancement for specialized business scenarios — The edge cases that general-purpose tools can't handle.",
+              "Remote server invocation — Building a framework for remote GPU calls."
+            ],
+            "use_cases": [
+              "SQL query",
+              "Trend line chart",
+              "Sales growth analysis"
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "데이터 분석"
+          }
+        }
+      ]
+    },
+    {
+      "name": "LLM·RAG",
+      "repos": [
+        {
+          "id": "Graphify-Labs/graphify",
+          "name": "graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+          "stars": 164670,
+          "forks": 15912,
+          "language": "Python",
+          "topics": [
+            "ai-agents",
+            "antigravity",
+            "ast",
+            "claude-code",
+            "code-analysis",
+            "code-search",
+            "codex",
+            "cursor",
+            "developer-tools",
+            "gemini",
+            "graphify",
+            "graphrag",
+            "knowledge-graph",
+            "leiden",
+            "llm",
+            "mcp",
+            "openclaw",
+            "rag",
+            "skills",
+            "tree-sitter"
+          ],
+          "created_at": "2026-04-03T15:49:07Z",
+          "updated_at": "2026-12-23T23:33:17Z",
+          "homepage": "graphify.com",
+          "license": "Apache-2.0",
+          "stars_change": 305,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "features": [
+              "Code maps for free, fully local. Code is parsed with tree-sitter AST: deterministic, no LLM, nothing leaves your machine. (Docs, PDFs, images and video use your assistant's model, or a configured API key, for a semantic ",
+              "Every edge is explained. Each connection is tagged EXTRACTED (explicit in the source) or INFERRED (resolved by graphify), so you can tell what was read directly from what was inferred.",
+              "Not a vector index. No embeddings, no vector store: a real graph you traverse. Ask a question, trace the path between two things, or explain one concept."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "headroomlabs-ai/headroom",
+          "name": "headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+          "stars": 82553,
+          "forks": 6563,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "anthropic",
+            "claude-code",
+            "compression",
+            "context-engineering",
+            "context-window",
+            "cursor",
+            "fastapi",
+            "langchain",
+            "llm",
+            "mcp",
+            "openai",
+            "prompt-engineering",
+            "proxy",
+            "python",
+            "rag",
+            "token-optimization",
+            "tokens",
+            "typescript"
+          ],
+          "created_at": "2026-01-07T19:58:51Z",
+          "updated_at": "2026-12-24T20:06:04Z",
+          "homepage": "https://docs.headroomlabs.ai/docs",
+          "license": "Apache-2.0",
+          "stars_change": 38,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+            "features": [
+              "Library — compress(messages) in Python or TypeScript, inline in any app.",
+              "Proxy — headroom proxy --port 8787, zero code changes, any language.",
+              "Agent wrap — headroom wrap claude|codex|grok|copilot|cursor|aider|opencode|cline|continue|goose|openhands|openclaw|vibe|omp|droid|zcode in one command; undo with headroom unwrap .",
+              "MCP server — headroomcompress, headroomretrieve, headroomstats for any MCP client.",
+              "Cross-agent memory — one shared store across Claude, Codex, Gemini and Grok, with automatic dedup."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "virgiliojr94/book-to-skill",
+          "name": "book-to-skill",
+          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+          "stars": 40852,
+          "forks": 4397,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "book-to-skill",
+            "context-engineering",
+            "document-processing",
+            "edtech",
+            "knowledge-base",
+            "knowledge-management",
+            "llm",
+            "pdf-to-markdown",
+            "rag",
+            "self-study",
+            "study-tools"
+          ],
+          "created_at": "2026-05-01T02:09:39Z",
+          "updated_at": "2026-12-23T22:00:02Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 61,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+            "features": [
+              "Point or Search — give it a file or folder on disk, file mode with no MCP (/book-to-skill ./my-book.pdf) or search remotely via MCP (/book-to-skill search \"Pro Git\").",
+              "It distills the book into a skill — frameworks, decision rules, anti-patterns, and per-chapter files. Structure, not a summary.",
+              "Your agent loads it on demand — ask /my-book replication and it reads the right chapter and answers from the chapter text it loads. Answer accuracy is not measured yet."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "xerj-org/xerj",
+          "name": "xerj",
+          "url": "https://github.com/xerj-org/xerj",
+          "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+          "stars": 27994,
+          "forks": 1353,
+          "language": "Rust",
+          "topics": [
+            "agent-memory",
+            "ai-agents",
+            "bm25",
+            "claude-code",
+            "cli",
+            "code-search",
+            "cursor",
+            "database",
+            "elasticsearch",
+            "full-text-search",
+            "hybrid-search",
+            "jsonl",
+            "local-first",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "rag",
+            "rust",
+            "search-engine",
+            "vector-search"
+          ],
+          "created_at": "2026-06-30T04:32:45Z",
+          "updated_at": "2026-12-24T22:29:37Z",
+          "homepage": "https://xerj.org",
+          "license": "Apache-2.0",
+          "stars_change": 0,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+            "features": [
+              "Reference coding: index the OSS projects nearest your problem and retrieve how they solved it before writing code (the measured use case above).",
+              "Codebase Q&A and RAG: index a repo, ask for the mechanism, get the passage with file:line instead of a directory listing.",
+              "Security audits: index a target tree and query for sink patterns, secrets and dangerous calls across every file type at once.",
+              "Log and incident analysis: mixed formats become typed indices with the aggregations you would expect from Elasticsearch.",
+              "Agent long-term memory: /memory/{namespace} stores what an agent learns and recalls it by meaning next session."
+            ],
+            "use_cases": [
+              "Reference coding: your coding agent retrieves how peer projects already solved it instead of re-deriving. Measured on four purpose-built libraries: 2.7x fewer output tokens than grep-driven coding (26x vs memory alone, w",
+              "AI search and RAG: full-text, vector and hybrid retrieval in one query, with no separate vector database.",
+              "Agent memory: durable recall with a knowledge graph over your own documents."
+            ],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "rocketride-org/rocketride-server",
+          "name": "rocketride-server",
+          "url": "https://github.com/rocketride-org/rocketride-server",
+          "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+          "stars": 19803,
+          "forks": 8514,
+          "language": "Python",
+          "topics": [
+            "agent-framework",
+            "agent-harness",
+            "agent-orchestration",
+            "agentic-ai",
+            "ai-agents",
+            "ai-observability",
+            "cpp",
+            "document-processing",
+            "llm",
+            "llmops",
+            "mcp",
+            "mcp-server",
+            "meta-harness",
+            "model-context-protocol",
+            "open-source",
+            "rag",
+            "self-hosted",
+            "visual-programming",
+            "vscode-extension",
+            "workflow-engine"
+          ],
+          "created_at": "2026-02-11T17:02:53Z",
+          "updated_at": "2026-12-24T21:30:39Z",
+          "homepage": "https://rocketride.ai",
+          "license": "MIT",
+          "stars_change": 0,
+          "rank": 5,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+            "features": [
+              "Engine: pipelines run in a separate engine process; the VS Code extension starts one, docker run or RocketRide Cloud host it.",
+              "Agents: they plan, call tools and hand off to other agents. Not yet: resuming after the engine stops, or pausing for a person (How agents run).",
+              "Portable: a .pipe file uses the same format locally, self-hosted and on Cloud; a few nodes work on only one side (Portability).",
+              "Webhooks: one request, one answer, no retries; read failures in the response body.",
+              "Testing, debugging, status: pytest guide, debugging, versioning, CHANGELOG."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "ConardLi/garden-skills",
+          "name": "garden-skills",
+          "url": "https://github.com/ConardLi/garden-skills",
+          "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+          "stars": 17112,
+          "forks": 1889,
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "claude",
+            "gpt-image-2",
+            "rag",
+            "skills",
+            "web-design"
+          ],
+          "created_at": "2026-04-21T11:56:17Z",
+          "updated_at": "2026-12-13T17:20:38Z",
+          "homepage": "https://github.com/ConardLi/garden-skills",
+          "license": "MIT",
+          "stars_change": 35,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+            "features": [
+              "Deterministic render(t) pipeline: stills, contact sheets, three-direction boards, proxies and masters all come from the same page. Motion blur, supersampling and film grain are render flags.",
+              "One timeline for picture and sound: cuts, hits and SFX share the same numbers. Music can be synthesized (a zero-dependency built-in synth, or Tone.js with a sampled piano), or cut to the user's own track with beat and dr",
+              "A 43-style library as a starting point: swiss-editorial, ink-wash, risograph, synthwave, soft 3D, cinematic title, pixel game, comic panels, guochao patterns, painterly strokes, whiteboard explainers, concept morphs, ill",
+              "A sound direction, not a default song: the brief sets a sound benchmark, groove, harmony, palette and dramatic arc, plus a list of audio defaults to avoid.",
+              "Two checkpoints: confirm requirements, then style frames (three distinct directions when unspecified), followed by autonomous production. Creative freedom remains available."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 11일 전(2026-12-14)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "didilili/ai-agents-from-zero",
+          "name": "ai-agents-from-zero",
+          "url": "https://github.com/didilili/ai-agents-from-zero",
+          "description": "🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化",
+          "stars": 6502,
+          "forks": 908,
+          "language": "Python",
+          "topics": [
+            "agent",
+            "agent-framework",
+            "agentic-ai",
+            "ai-agent",
+            "aigc",
+            "coze",
+            "cursor",
+            "deepagents",
+            "dify",
+            "gpt",
+            "langchain",
+            "langgraph",
+            "llm",
+            "mcp",
+            "rag",
+            "skills",
+            "tutorial"
+          ],
+          "created_at": "2026-01-29T02:49:11Z",
+          "updated_at": "2026-11-06T09:59:44Z",
+          "homepage": "https://didilili.github.io/ai-agents-from-zero/",
+          "license": "MIT",
+          "stars_change": 22,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化",
+            "features": [
+              "真面经，抓高频：按公司、岗位看真实问法，重点练面试官反复问的题。",
+              "好题解，讲透彻：结合原理、代码、图解与追问，帮你接住「展开讲讲」。",
+              "项目面，有底气：拆架构、看选型、读源码，配简历示例与场景化答法。"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 49일 전(2026-11-06)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "poco-ai/Agentero",
+          "name": "Agentero",
+          "url": "https://github.com/poco-ai/Agentero",
+          "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+          "stars": 3361,
+          "forks": 257,
+          "language": "TypeScript",
+          "topics": [
+            "academic",
+            "ai-agents",
+            "citations",
+            "desktop-app",
+            "dsh-plugin",
+            "knowledge-base",
+            "literature-review",
+            "llm",
+            "mcp",
+            "pdf",
+            "rag",
+            "research",
+            "research-assistant",
+            "tauri",
+            "typescript",
+            "writing-assistant"
+          ],
+          "created_at": "2026-07-07T06:55:12Z",
+          "updated_at": "2026-12-24T17:05:46Z",
+          "homepage": "https://agentero.app",
+          "license": "MIT",
+          "stars_change": 17,
+          "rank": 8,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+            "features": [],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README에서 기능 목록을 찾지 못함 — 저장소에서 직접 확인 필요.",
+            "source": "metadata",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "melgarafael/DeskcommCRM",
+          "name": "DeskcommCRM",
+          "url": "https://github.com/melgarafael/DeskcommCRM",
+          "description": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
+          "stars": 5815,
+          "forks": 1800,
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "chatbot",
+            "crm",
+            "customer-support",
+            "kommo-alternative",
+            "lgpd",
+            "mcp",
+            "nextjs",
+            "nuvemshop",
+            "open-source",
+            "open-source-crm",
+            "rag",
+            "sales-automation",
+            "self-hosted",
+            "supabase",
+            "waha",
+            "whatsapp",
+            "whatsapp-api",
+            "whatsapp-crm"
+          ],
+          "created_at": "2026-04-28T20:00:33Z",
+          "updated_at": "2026-12-24T23:06:09Z",
+          "homepage": "https://deskcomm.com.br",
+          "license": "MIT",
+          "stars_change": 16,
+          "rank": 9,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
+            "features": [
+              "Gera todos os segredos técnicos sozinho (você não inventa senha nenhuma).",
+              "Cria as extensões do Postgres e aplica o schema completo (supabase/baseline.sql).",
+              "Cria o primeiro admin com o e-mail e a senha que você escolheu.",
+              "Sobe a stack inteira com HTTPS automático e confere a saúde no fim.",
+              "Instala o cron das automações (sem ele, as regras QUANDO/SE/ENTÃO ficam paradas na fila) e o agente de atualização, que é o que faz o botão \"Atualizar agora\" existir na tela."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        },
+        {
+          "id": "chrisryugj/kordoc",
+          "name": "kordoc",
+          "url": "https://github.com/chrisryugj/kordoc",
+          "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+          "stars": 3396,
+          "forks": 593,
+          "language": "TypeScript",
+          "topics": [
+            "cli",
+            "document-conversion",
+            "document-parser",
+            "docx",
+            "hancom",
+            "hwp",
+            "hwp-parser",
+            "hwpx",
+            "korean",
+            "llm",
+            "markdown",
+            "mcp",
+            "mcp-server",
+            "ocr",
+            "office",
+            "parser",
+            "pdf",
+            "pdf-to-markdown",
+            "rag",
+            "xlsx"
+          ],
+          "created_at": "2026-03-28T08:33:25Z",
+          "updated_at": "2026-12-24T23:03:51Z",
+          "homepage": "https://pubax.org/kordoc/",
+          "license": "MIT",
+          "stars_change": 14,
+          "rank": 10,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+            "features": [
+              "읽기: 문서 → Markdown·IR·쪽별 본문·RAG 청크, 로컬 OCR(손글씨 인식 포함), 그림 속 QR 값(--qr-codes), 그림 형식 통일(--image-format png|webp), 차트 값은 표로·SmartArt는 목록으로(--charts, HWP·HWPX·DOCX·PPTX·XLSX·ODT), 차트 그림을 PNG·WebP 로(--chart-images, HWP·HWPX, ",
+              "비교·편집: 블록·셀 단위 비교, HWPX·HWP 서식 보존 패치, 견본 서식 그대로 새 내용 쓰기",
+              "작성: Markdown → HWPX·HWP(HWP는 npm install @rhwp/core 뒤 -o 문서.hwp), 공문서 프리셋·부서 서식 견본(--template)·보고서 PDF 모양 따르기(--layout), 목차 쪽 번호, 표·수식·차트",
+              "변환: HWP 5.x → HWPX 서식 그대로(글꼴·문단 모양·표·그림·도형·수식·머리말·각주·차트, 배포용·변경 추적 문서 포함). PDF·DOCX 등은 -o 문서.hwpx로 읽은 내용을 HWPX로",
+              "기관팩: 우리 기관 문서 몇 건으로 서식 묶음(.kpack)을 만들어 그 서식대로 새 문서 작성"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "LLM·RAG"
+          }
+        }
+      ]
+    },
+    {
+      "name": "문서·보고서 자동화",
+      "repos": [
+        {
+          "id": "virgiliojr94/book-to-skill",
+          "name": "book-to-skill",
+          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+          "stars": 40852,
+          "forks": 4397,
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "book-to-skill",
+            "context-engineering",
+            "document-processing",
+            "edtech",
+            "knowledge-base",
+            "knowledge-management",
+            "llm",
+            "pdf-to-markdown",
+            "rag",
+            "self-study",
+            "study-tools"
+          ],
+          "created_at": "2026-05-01T02:09:39Z",
+          "updated_at": "2026-12-23T22:00:02Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 61,
+          "rank": 1,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+            "features": [
+              "Point or Search — give it a file or folder on disk, file mode with no MCP (/book-to-skill ./my-book.pdf) or search remotely via MCP (/book-to-skill search \"Pro Git\").",
+              "It distills the book into a skill — frameworks, decision rules, anti-patterns, and per-chapter files. Structure, not a summary.",
+              "Your agent loads it on demand — ask /my-book replication and it reads the right chapter and answers from the chapter text it loads. Answer accuracy is not measured yet."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 1일 전(2026-12-24)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "storytold/pdfcraft",
+          "name": "pdfcraft",
+          "url": "https://github.com/storytold/pdfcraft",
+          "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+          "stars": 24387,
+          "forks": 8201,
+          "language": "Rust",
+          "topics": [
+            "document-processing",
+            "documents",
+            "pdf",
+            "pdf-generation",
+            "pdf-processing",
+            "pdf-tools",
+            "pdf-viewer",
+            "rust"
+          ],
+          "created_at": "2026-09-30T13:39:37Z",
+          "updated_at": "2026-12-24T21:14:31Z",
+          "homepage": "https://getartcraft.com/apps/pdfcraft",
+          "license": "Apache-2.0",
+          "stars_change": 62,
+          "rank": 2,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+            "features": [
+              "Deep zoom stays sharp. Large pages render in tiles, so text stays crisp at any magnification.",
+              "Built to survive bad files. Every page renders in isolation and damaged documents are repaired. Across the 983-file pdf.js test corpus the result is 0 crashes.",
+              "Layouts for every task: continuous, single page, two-up, view rotation, full screen and a distraction-free Read mode.",
+              "Light and dark themes, both designed to be easy on the eyes for long sessions."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "rocketride-org/rocketride-server",
+          "name": "rocketride-server",
+          "url": "https://github.com/rocketride-org/rocketride-server",
+          "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+          "stars": 19803,
+          "forks": 8514,
+          "language": "Python",
+          "topics": [
+            "agent-framework",
+            "agent-harness",
+            "agent-orchestration",
+            "agentic-ai",
+            "ai-agents",
+            "ai-observability",
+            "cpp",
+            "document-processing",
+            "llm",
+            "llmops",
+            "mcp",
+            "mcp-server",
+            "meta-harness",
+            "model-context-protocol",
+            "open-source",
+            "rag",
+            "self-hosted",
+            "visual-programming",
+            "vscode-extension",
+            "workflow-engine"
+          ],
+          "created_at": "2026-02-11T17:02:53Z",
+          "updated_at": "2026-12-24T21:30:39Z",
+          "homepage": "https://rocketride.ai",
+          "license": "MIT",
+          "stars_change": 0,
+          "rank": 3,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+            "features": [
+              "Engine: pipelines run in a separate engine process; the VS Code extension starts one, docker run or RocketRide Cloud host it.",
+              "Agents: they plan, call tools and hand off to other agents. Not yet: resuming after the engine stops, or pausing for a person (How agents run).",
+              "Portable: a .pipe file uses the same format locally, self-hosted and on Cloud; a few nodes work on only one side (Portability).",
+              "Webhooks: one request, one answer, no retries; read failures in the response body.",
+              "Testing, debugging, status: pytest guide, debugging, versioning, CHANGELOG."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "run-llama/liteparse",
+          "name": "liteparse",
+          "url": "https://github.com/run-llama/liteparse",
+          "description": "A fast, helpful, and open-source document parser",
+          "stars": 13786,
+          "forks": 989,
+          "language": "Rust",
+          "topics": [
+            "document-ocr",
+            "document-processing",
+            "ocr",
+            "ocr-recognition",
+            "pdf",
+            "pdf-parser",
+            "text-extraction"
+          ],
+          "created_at": "2026-02-09T22:16:30Z",
+          "updated_at": "2026-12-24T22:22:53Z",
+          "homepage": "https://developers.llamaindex.ai/liteparse/",
+          "license": "Apache-2.0",
+          "stars_change": 3,
+          "rank": 4,
+          "selection": "누적 인기",
+          "analysis": {
+            "summary": "A fast, helpful, and open-source document parser",
+            "features": [
+              "Fast Text Parsing: Spatial text parsing using PDFium, ~2-5ms per page",
+              "Flexible OCR System",
+              "Built-in: Tesseract (zero setup, bundled with the library)",
+              "OCRia-nano (opt-in): LiteParse's own CPU models (line detector, script router, four h=48 recognizers, and multimodal LayoutNet with axial table attention). lit models pull ocria-nano once, then it is the OCR backend (det",
+              "HTTP Servers: Plug in any OCR server (EasyOCR, PaddleOCR, custom)"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 Apache-2.0",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "OpenSenseNova/SenseNova-Skills",
+          "name": "SenseNova-Skills",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Skills",
+          "description": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
+          "stars": 6142,
+          "forks": 454,
+          "language": "JavaScript",
+          "topics": [
+            "agent",
+            "agent-skills",
+            "ai-agents",
+            "ai-assistant",
+            "data-analysis",
+            "document-processing",
+            "office-automation",
+            "presentation-slides"
+          ],
+          "created_at": "2026-04-14T06:21:51Z",
+          "updated_at": "2026-12-15T07:35:35Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 4,
+          "rank": 5,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
+            "features": [
+              "2026-12-04: Image to Layers is now available: split a single image into editable layers and a composite preview, with optional PPTX delivery and a local editing interface.",
+              "2026-11-13: Image Studio is now available: browse bilingual style cases, edit prompts, and generate or edit U1.5 images, with optional ACP-assisted prompt adaptation through Codex, Claude Code, or Hermes.",
+              "2026-10-29: Code Video adds code-driven MP4 creation with sound, frame review, and output verification.",
+              "2026-10-09: Proactive Agent adds OpenClaw Gateway integration alongside Hermes, with accepted suggestions continuing in the original session."
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 10일 전(2026-12-15)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "wxyhgk/retain-pdf",
+          "name": "retain-pdf",
+          "url": "https://github.com/wxyhgk/retain-pdf",
+          "description": "在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档",
+          "stars": 2803,
+          "forks": 308,
+          "language": "Python",
+          "topics": [
+            "document-ai",
+            "document-processing",
+            "layout-preserving",
+            "ocr",
+            "pdf",
+            "scientific-papers",
+            "translation",
+            "typst"
+          ],
+          "created_at": "2026-03-29T10:55:41Z",
+          "updated_at": "2026-12-24T22:47:15Z",
+          "homepage": "",
+          "license": "MIT",
+          "stars_change": 3,
+          "rank": 6,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "在保留版面、公式与结构的前提下进行 PDF 翻译，适用于科研与技术文档",
+            "features": [
+              "Windows：Setup.exe（提示「Windows 已保护你的电脑」时点「更多信息」→「仍要运行」）",
+              "macOS：.dmg（Apple 芯片，已签名公证）",
+              "Linux：.deb（sudo apt install ./RetainPDF-Linux-.deb）"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 오늘(2026-12-25)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "문서·보고서 자동화"
+          }
+        },
+        {
+          "id": "shadcn-labs/pdfcn",
+          "name": "pdfcn",
+          "url": "https://github.com/shadcn-labs/pdfcn",
+          "description": "Beautiful pdf components, built on Takumi and Forme. 100% Free, Zero config, one command setup.",
+          "stars": 3269,
+          "forks": 158,
+          "language": "TypeScript",
+          "topics": [
+            "forme",
+            "html-to-pdf",
+            "jsx",
+            "pdf",
+            "pdf-generation",
+            "pdf-generator",
+            "react",
+            "rust",
+            "shadcn",
+            "takumi",
+            "typescript",
+            "wasm"
+          ],
+          "created_at": "2026-08-11T11:55:41Z",
+          "updated_at": "2026-12-18T20:38:42Z",
+          "homepage": "https://pdfcn.dev",
+          "license": "MIT",
+          "stars_change": 2,
+          "rank": 7,
+          "selection": "급상승",
+          "analysis": {
+            "summary": "Beautiful pdf components, built on Takumi and Forme. 100% Free, Zero config, one command setup.",
+            "features": [
+              "⚡ Two rendering bases — Generate PDFs with Takumi or Forme",
+              "🎯 Zero config — Works out of the box with sensible defaults",
+              "👀 Live previews — Render every component and block directly in the documentation",
+              "🎨 Fully customizable — Sensible props and shared themes; you own the code",
+              "📦 shadcn/ui compatible — Uses the same registry format and CLI workflow"
+            ],
+            "use_cases": [],
+            "facts": [
+              "라이선스 MIT",
+              "마지막 커밋 6일 전(2026-12-19)",
+              "공개 2026년"
+            ],
+            "cautions": "README 원문에서 뽑은 내용(영문)임.",
+            "source": "readme",
+            "category": "문서·보고서 자동화"
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "methodology": "2026-01-01 이후 만들어진 저장소 중 스타 2,000개 이상만 분야별 최대 10개(모자라면 스타 순으로 최소 5개). 그중 절반은 누적 스타 상위, 나머지는 직전 수집일 대비 스타 증가 상위(비교 자료 없으면 누적 인기 보충). 설명은 README 발췌를 근거로 Claude가 한국어로 요약(키가 없으면 README 원문 발췌)."
+}
